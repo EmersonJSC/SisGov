@@ -1,0 +1,53 @@
+- [Fundação acima de tudo (18/nov)](feedback_fundacao_acima.md) — esquecer código e "nosso jogo é assim"; tudo antes de 18/nov é acervo; conhecimento monta o ambiente, não o resultado
+- [GDD congelado](project_gdd_congelado.md) — 15/nov até a V1; ideia nova vai a docs/jogo/depois-da-v1.md; só "descongelar" do autor libera
+- [GDD sem números](feedback_gdd_sem_numeros.md) — balanceamento mora no código; só ideia nova pede descongelar
+- [Divertido antes de bonito](feedback_divertido_antes_de_bonito.md) — simples, feio e funcional vale mais; próximo passo sai de jogar e achar o ponto sem graça
+- [GDD antes de responder](feedback_gdd_antes_de_responder.md) — ler a parte da mecânica no docs/jogo/gdd.md (por mecânica, 14/nov) antes de opinar; ideia nova vai ao "Em aberto"
+- [O GPT saiu](feedback_gpt_estagiario.md) — autor banido em 28/out; lote braçal volta ao Claude, em pedaços
+- [Foco numa frente só](feedback_foco_uma_frente.md) — autor tem TDAH e pediu limite: fechar uma mecânica antes de abrir outra; achado novo vai para o PLANO
+- [Onde parei](feedback_onde_parei.md) — atualizar RETOMAR.md antes de encerrar cada rodada
+- [Economizar token](feedback_economizar_tokens.md) — fluxo enxuto, sem spec/plano/revisor salvo pedido
+- [Check só com a mecânica inteira](feedback_check_uma_vez_dia.md) — Grupos todo, não por camada
+- [Ministros](project_ministros_no_final.md) — básico feito em 13/nov; o que falta (fatos, custo da caixa) não passa na frente das 3 mecânicas
+- [Jogo não se sente](project_jogo_nao_sente.md) — dilemas/eventos/grafo genéricos, jogador não sente efeito; M9 e turno de 2 meses decididos em 30/out
+- [Sem teste em mecânica instável](feedback_sem_teste_instavel.md) — economia em redesenho: teste vermelho fica, não gastar cota
+- [Módulos independentes](feedback_modulos_independentes.md) — população/leis/economia funcionam sozinhas; ligações vêm depois no JSON das leis
+- [Líder técnico](feedback_lider_tecnico.md) — escopo é regra; medir no código antes de opinar; discordar do autor
+- [Simulador de governo](feedback_simulador_de_governo.md) — medir por decisão/lei, não por programa de personalidade
+- [Leis se dividem](feedback_leis_se_dividem.md) — nenhuma lei é slider único com efeito grande; tema vira várias leis jogáveis
+- [Jogável não é demorado](feedback_jogavel_nao_demorado.md) — decisão no turno, esperar é opção; nenhum efeito neutro
+- [Lei é bolha](feedback_lei_e_bolha.md) — toda lei aparece como bolha no mapa; nada de painel de gestão; dados antes da narrativa
+- [Órgãos e verba](feedback_orgaos_e_verba.md) — jogador não escolhe fazenda/fábrica; leis dão verba aos órgãos; excesso vira corrupção
+- [Lei ou processo (aposentada)](feedback_lei_ou_processo.md) — as 4 perguntas de 04/nov saíram em 14/nov; valem as regras do GDD Parte 4
+- [Avaliar índices](feedback_avaliar_indices.md) — ligar tudo o que o índice exige e registrar em docs/jogo/indices-avaliacao.md
+- [Não confirmar miudezas](feedback_nao_confirmar_miudezas.md) — texto e acabamento dentro da tarefa aprovada: fazer e avisar, sem pedir decisão
+- [Resultado emerge](feedback_resultado_emerge.md) — lei sem condição escrita; a mesma lei muda de sentido pelo estado do país (renda × conta)
+- [Fases grandes](feedback_fases_grandes.md) — o problema é o ciclo de decisões picadas: desenhar a fase toda, decidir tudo de uma vez, produzir sem parar
+- [Autor decide](feedback_autor_decide.md) — ele constrói, a IA não decide; sempre listar as leis, o que fazem e como funcionam antes de seguir
+- [Nível de cima](feedback_nivel_de_cima.md) — peças não encaixam porque descemos ao detalhe; ver o todo antes de desenhar peça
+- [Planilha antes](feedback_planilha_antes.md) — todas as leis numa planilha, depois mecanismos, depois código; não criar documentos novos
+- [Instituição e ministério](project_esfera_ministerio.md) — instituição é a menor peça (13/nov); ministério é caixa de instituições inteiras
+- [Base em ciclo](project_base_ciclo.md) — população no centro, ligada a economia e governo; toda lei chega ao pop
+- [Três camadas](project_tres_camadas.md) — pop, grupo e organização; organizações nascem durante a partida
+- [Reunir tudo](feedback_reunir_tudo.md) — planilha reúne informação e mecânica; evitar perguntas básicas; programar por partes
+- [Lados equilibrados](feedback_lados_equilibrados.md) — contar os lados da Bússola antes de listar leis; direita tem leis próprias
+- [Texto para leigo](feedback_texto_para_leigo.md) — lei e opção com exemplo do dia a dia, sem jargão
+- [Narrativas](project_narrativas_no_final.md) — entram já na V1 jogável (14/nov); cada mídia conta o fato do seu jeito
+- [Público-alvo](user_publico_alvo.md) — jogador criativo, testa extremos, gosta de números; não simplificar a escolha
+- [Países reais entram](project_paises_reais.md) — 10 maiores economias jogáveis; empresa/pessoa/direito autoral seguem de fora
+- [Leis x decisões](feedback_leis_x_decisoes.md) — opções do menu de país/companhia são Ato ou Operação, não lei; leis só controlam
+- [Mercado indireto](feedback_mercado_indireto.md) — nunca lei que dê lucro a produto; leis mexem em demanda e custo
+- [Disputa desde o início](feedback_disputa_desde_o_inicio.md) — toda esfera passa pela sala de 4 especialistas em game design antes de chegar ao autor
+- [Caminhos sem núcleo](project_caminhos_sem_nucleo.md) — sem cortar núcleo; foco numa área com cota e eleição pela promessa
+- [Agentes simples](feedback_agentes_simples.md) — agentes do estudo em haiku/sonnet; trabalho mecânico em script
+- [Construir junto](feedback_construir_junto.md) — sistema novo se desenha peça por peça com o autor, sem rodada de agentes
+- [Sem pontos de ação](feedback_sem_pontos_de_acao.md) — limite vem do mundo (Congresso cheio) e só atrasa, nunca proíbe
+- [Sem Fable](project_fable_revisao.md) — gastou 20% da cota à toa em 11/nov; opinião de game design se dá na conversa
+- [Dados rasos](feedback_dados_rasos.md) — conferir número na internet, não baixar banco inteiro nem ir fundo nos dados
+- [Guardar no projeto](feedback_guardar_no_projeto.md) — scratchpad do /tmp some sem aviso; relatório que o autor lê vai para o projeto
+- [Sem desvio](feedback_sem_desvio.md) — passo escolhido pelo autor não ganha "antes"; seguir a ordem dos requisitos
+- [Duas planilhas](project_duas_planilhas.md) — leis.xlsx é acervo; gdd.xlsx é o que se constrói, com mecânica (13/nov)
+- [Requisitos com agentes: não repetir](project_requisitos_aos_poucos.md) — Parte 1 custou ~17% da cota para pouco; requisitos de cada mecânica na hora de construí-la, conferidos direto no código
+- [Partes jogáveis](feedback_partes_jogaveis.md) — 15/nov: GDD congelado; próximo chat faz pequenas partes jogáveis; não construir motor para leis que vão mudar
+- [Número real é referência](feedback_numero_real_e_referencia.md) — dado real só põe no eixo; o jogo representa o Estado com as peças que tem (pops, regiões), sem cidades
+- [Estudo acadêmico (17/nov)](project_estudo_academico.md) — construção parada ~1 semana; documentação pode virar um possível TCC; pesquisar com fonte, não escrever ainda

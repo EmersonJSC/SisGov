@@ -1,4 +1,4 @@
-# 003. O motor segue o ciclo do Victoria 3, com cinco mudanças
+# 003. O jogo segue o ciclo do Victoria 3, com cinco mudanças
 
 Data: 18/nov/2026
 Estado: aceita
@@ -27,20 +27,22 @@ O SisGov segue esse ciclo. As mudanças do autor:
    no Victoria 3.
 
 E a época: o jogo começa em 2026, quando o liberalismo não é a força que
-sobe, como no Victoria 3, e sim a estabelecida e disputada. Isso entra só
-como ponto de partida (quem está estabelecido no começo), nunca como
-resultado que o motor empurra. O motor não sabe que o liberalismo está em
-crise: se ele cair ou se firmar, é pelas peças e pelo jogador.
+sobe, como no Victoria 3, e sim a estabelecida e disputada. Esse
+conhecimento é nosso, para montar o ambiente do começo: quem está
+estabelecido, quanto pesa cada grupo, como estão as peças. Como o asfalto
+para o carro: o carro não sabe o que é asfalto, mas sem ele não anda. O
+resultado não é escrito: se o liberalismo cair ou se firmar, é pelo que
+acontece na partida e pelo que o jogador faz.
 
 ## Consequências
-Fica mais fácil: uma regra só para o motor inteiro, e a lei ganha sentido
+Fica mais fácil: uma regra só para o jogo inteiro, e a lei ganha sentido
 pelo que muda nas peças.
 
 Fica mais difícil: o desenho precisa ter emprego, salário, lucro, grupos e
 força política conversando, antes de qualquer lei.
 
-Atenção (Lados equilibrados): nenhum lado tem destino escrito no motor, nem
-o liberal, nem os que o disputam.
+Atenção (Lados equilibrados): nenhum lado tem destino escrito, nem o
+liberal, nem os que o disputam.
 
 ## Fontes
 PARADOX DEVELOPMENT STUDIO (2021a, 2021b, 2021d, 2021e, 2022a, 2023c,

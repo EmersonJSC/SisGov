@@ -12,6 +12,8 @@ ainda:
 - jogos lançados da área: como funcionam, quem fez, como construíram, que
   problemas tiveram;
 - como esses jogos fazem índices, economia e população;
+- como mostrar o caminho da lei pelas peças, quando a lei não mexe direto num
+  índice (vem do estudo do Democracy 4);
 - estratégias de design (pilares, documentos, protótipo);
 - som em jogos;
 - teoria dos jogos;

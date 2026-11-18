@@ -9,6 +9,11 @@ GAMEPRESSURE. Victoria 3: how to increase Standard of Living? [S. l.],
 https://www.gamepressure.com/victoria-3/how-to-increase-standard-of-living/z01057c.
 Acesso em: 18 nov. 2026.
 
+HARRIS, Cliff. Protest votes in Democracy 4: final piece of the puzzle?
+Positech Games, 25 out. 2021. Disponível em:
+https://positech.co.uk/cliffsblog/2021/10/25/protest-votes-in-democracy-4-final-piece-of-the-puzzle.
+Acesso em: 18 nov. 2026.
+
 IKENBERRY, G. John. The end of liberal international order? International
 Affairs, Oxford, v. 94, n. 1, p. 7-23, 2018.
 
@@ -20,6 +25,22 @@ NYGARD, Michael. Documenting architecture decisions. Cognitect, 15 nov.
 2011. Disponível em:
 https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.
 Acesso em: 18 nov. 2026.
+
+PC GAMER. Democracy 3 hands on: losing elections with land mines in a
+complex politics sim. [S. l.], [2013?]. Disponível em:
+https://pcgamer.com/democracy-3-hands-on-losing-elections-with-land-mines-in-a-complex-politics-sim.
+Acesso em: 18 nov. 2026.
+
+POSITECH GAMES. Democracy 4: modding. [2020a?]. Disponível em:
+https://positech.co.uk/democracy4/modding.html. Acesso em: 18 nov. 2026.
+
+POSITECH GAMES. Democracy 4: modding policies. [2020b?]. Disponível em:
+https://positech.co.uk/democracy4/mod_policies.html. Acesso em: 18 nov.
+2026.
+
+POSITECH GAMES. Democracy 4: modding situations. [2020c?]. Disponível em:
+https://positech.co.uk/democracy4/mod_situations.html. Acesso em: 18 nov.
+2026.
 
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #6: Interest Groups.
 Paradox Interactive Forums, [2021a?]. Disponível em:
@@ -79,3 +100,16 @@ Acesso em: 18 nov. 2026.
 
 PROCIDA, Daniele. Diátaxis: a systematic approach to technical documentation
 authoring. Disponível em: https://diataxis.fr. Acesso em: 18 nov. 2026.
+
+SOFTPEDIA. Democracy 3 exclusive interview: politics done right. [S. l.],
+[2013?]. Disponível em:
+https://news.softpedia.com/news/Democracy-3-Exclusive-Interview-Politics-Done-Right-375977.shtml.
+Acesso em: 18 nov. 2026.
+
+STEAM. Democracy 3. Valve, [2013?]. Disponível em:
+https://store.steampowered.com/app/245470/Democracy_3. Acesso em: 18 nov.
+2026.
+
+WIKIPEDIA. Democracy (video game). Disponível em:
+https://en.wikipedia.org/wiki/Democracy_(video_game). Acesso em: 18 nov.
+2026.

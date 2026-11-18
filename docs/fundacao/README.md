@@ -17,6 +17,7 @@ Esta documentação pode virar um possível TCC.
 | [`diario/`](diario/) | O que o autor fez, o que travou e o que aprendeu? |
 | [`fontes.md`](fontes.md) | Todas as fontes, em ABNT |
 | [`acervo.md`](acervo.md) | Tudo o que existia antes, para triar |
+| [`regras-da-ia.md`](regras-da-ia.md) | As regras, skills e memórias da IA, para triar |
 
 A ordem de ler e de fazer é essa: estudo, design, técnico. Decisões, diário e
 fontes crescem junto com as três.
@@ -31,7 +32,11 @@ fontes crescem junto com as três.
 4. **Nada vem da cabeça.** Toda afirmação do estudo tem fonte em `fontes.md`.
 5. **Nada do que foi decidido antes está decidido.** Documento antigo só entra
    aqui pela triagem do autor, item por item (`acervo.md`).
-6. **O código atual não guia nada.** Nem a linguagem em que está feito.
-7. **Nada se apaga.** O que existia fica onde está.
+6. **O código atual não guia nada.** Nem a linguagem em que está feito, nem
+   o "o nosso jogo é assim": o jogo está sendo construído agora.
+7. **O conhecimento é nosso, para montar o ambiente.** Época, dados reais e
+   outros jogos servem para criarmos o ambiente em que o jogo roda; não viram
+   resultado escrito. O carro não sabe o que é asfalto, mas sem ele não anda.
+8. **Nada se apaga.** O que existia fica onde está.
 
 Fonte da separação por tipo de pergunta: Diátaxis (ver `fontes.md`).

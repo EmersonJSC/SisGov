@@ -77,6 +77,12 @@ Triagem: o autor lê o item e marca uma de três coisas:
 | `../historico/projeto-antigo/` | Projeto antes de 31/out | pendente |
 | `../../RETOMAR.md` | Onde parei, rodada a rodada | pendente |
 
+## Regras da IA congeladas
+
+| Arquivo | O que é | Triagem |
+| --- | --- | --- |
+| `../historico/regras-ia-18nov/` | CLAUDE.md, skills e memórias antes de 18/nov | ver `regras-da-ia.md` |
+
 ## Referência de fora
 
 `../Exemplos/`: material de outros jogos. Não se abre sem o autor pedir e
