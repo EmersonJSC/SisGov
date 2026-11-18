@@ -22,6 +22,22 @@ Esta documentação pode virar um possível TCC.
 A ordem de ler e de fazer é essa: estudo, design, técnico. Decisões, diário e
 fontes crescem junto com as três.
 
+## Onde estamos
+
+1. Visão (`design/visao.md`): feita.
+2. Estudo, um tema por pilar da visão:
+   - [x] O ciclo do Victoria 3 (pilar 2, "Tudo se move junto")
+   - [x] As leis do Democracy 4 (a regra da mistura)
+   - [ ] Jogos que simulam a máquina pública por dentro (pilar 4)
+   - [ ] Como os jogos mostram a consequência ao jogador (pilar 1); aqui
+     entra o caminho da lei pelas peças
+   - [ ] Como os jogos evitam o caminho que ganha de todos (pilar 3)
+   - [ ] O que é um jogo e o jogo que ensina pelas regras (o brinde)
+3. Design: uma mecânica por arquivo, depois do estudo.
+4. Técnico: depois do design.
+5. Triagem do acervo: junto com o design, item por item.
+6. Só então o código volta.
+
 ## Regras
 
 1. **Um arquivo, um assunto.** A economia num arquivo, a saúde em outro.
