@@ -15,9 +15,9 @@ balcão. Nos jogos estudados, a primeira aparece só no território
 servidor.
 
 ## Decisão
-1. **Eixos, regra e mecânica do jogo:** pelo menos o tamanho (o que o Estado
-   faz) e a força (quão bem faz), e uma não decide a outra. Outros eixos
-   ficam em aberto: estes dois não são os únicos.
+1. **Dois eixos da máquina, regra e mecânica do jogo:** o tamanho (o que o
+   Estado faz) e a força (quão bem faz). Uma não decide a outra. São só
+   estes dois.
 2. **A força se constrói com leis.** Concurso, carreira estável, salário
    competitivo, autonomia contra a captura, capacidade de cobrar e de fazer
    valer a lei: as leis garantem isso, ou não. E leva tempo.
@@ -32,14 +32,16 @@ servidor.
    agita.
 
 ## Consequências
-Fica mais fácil: Estado liberal e intervencionista viram eixos jogáveis, e
-não um lado bom e um ruim. A mesma lei dá resultado diferente
+Fica mais fácil: Estado liberal e intervencionista deixam de ser um lado
+bom e um ruim. E liberal contra intervencionista não é o único eixo de
+orientação do Estado: outros eixos de orientação ficam em aberto. A mesma lei dá resultado diferente
 conforme a força da máquina.
 
 Fica mais difícil: desenhar as regras da obediência e da ponta e mostrar
 ao jogador por que a lei não chegou como ele quis (liga ao estudo de como
-mostrar a consequência, pilar 1). Os eixos além dos dois ainda não estão
-definidos.
+mostrar a consequência, pilar 1).
+Os outros eixos de orientação (além de liberal e intervencionista) ainda não
+estão definidos.
 
 ## Fontes
 FUKUYAMA (2004, 2013); EVANS; RAUCH (1999); BESLEY; PERSSON (2009);

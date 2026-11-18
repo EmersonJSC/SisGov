@@ -31,6 +31,10 @@ GAMEPRESSURE. Victoria 3: how to increase Standard of Living? [S. l.],
 https://www.gamepressure.com/victoria-3/how-to-increase-standard-of-living/z01057c.
 Acesso em: 18 nov. 2026.
 
+GAMEPRETTY. Democracy 4: basic gameplay guide. [S. l.], [2020?]. Disponível
+em: https://gamepretty.com/democracy-4-basic-gameplay-guide/. Acesso em:
+18 nov. 2026.
+
 HARRIS, Cliff. Protest votes in Democracy 4: final piece of the puzzle?
 Positech Games, 25 out. 2021. Disponível em:
 https://positech.co.uk/cliffsblog/2021/10/25/protest-votes-in-democracy-4-final-piece-of-the-puzzle.
@@ -43,6 +47,11 @@ KERNELL, Samuel et al. The logic of American politics. Thousand Oaks:
 SAGE, [2019?]. Cap. 8: The bureaucracy. Resumo disponível em:
 https://edge.sagepub.com/kernell8e/student-resources/chapter-8/chapter-summaries.
 Acesso em: 18 nov. 2026.
+
+KIRMAN, Ben; LINEHAN, Conor; FELTWELL, Tom. Inscrutable games: how players
+respond to illegible or opaque game design. In: INTERNATIONAL ACADEMIC
+MINDTREK CONFERENCE, 25., 2022, Tampere. Proceedings [...]. New York: ACM,
+2022. p. 31-40. DOI: 10.1145/3569219.3569392.
 
 LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
 public services. New York: Russell Sage Foundation, 1980.
@@ -91,9 +100,19 @@ Paradox Interactive Forums, [2021e?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-14-political-movements.1490045/.
 Acesso em: 18 nov. 2026.
 
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #29: User Experience.
+Paradox Interactive Forums, [2022c?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-29-user-experience.1506484/.
+Acesso em: 18 nov. 2026.
+
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #3: Buildings. Paradox
 Interactive Forums, [2021f?]. Disponível em:
 https://forum.paradoxplaza.com/forum/threads/victoria-3-dev-diary-3-buildings.1478868/.
+Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #61: Data Visualization.
+Paradox Interactive Forums, [2022d?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-61-data-visualization.1546730/.
 Acesso em: 18 nov. 2026.
 
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #65: Patch 1.1, part 1.
@@ -137,9 +156,18 @@ complex politics sim. [S. l.], [2013?]. Disponível em:
 https://pcgamer.com/democracy-3-hands-on-losing-elections-with-land-mines-in-a-complex-politics-sim.
 Acesso em: 18 nov. 2026.
 
+PEARCE, Celia. Sims, BattleBots, cellular automata God and Go: a
+conversation with Will Wright. Game Studies, [S. l.], v. 2, n. 1, 2002.
+Disponível em: https://www.gamestudies.org/0102/pearce. Acesso em: 18 nov.
+2026.
+
 POSITECH GAMES. Democracy 4: modding policies. [2020b?]. Disponível em:
 https://positech.co.uk/democracy4/mod_policies.html. Acesso em: 18 nov.
 2026.
+
+POSITECH GAMES. Democracy 4: modding simulation. [2020d?]. Disponível em:
+https://www.positech.co.uk/democracy4/mod_simulation.html. Acesso em:
+18 nov. 2026.
 
 POSITECH GAMES. Democracy 4: modding situations. [2020c?]. Disponível em:
 https://positech.co.uk/democracy4/mod_situations.html. Acesso em: 18 nov.
@@ -178,6 +206,21 @@ https://store.steampowered.com/app/1379930. Acesso em: 18 nov. 2026.
 
 STEAM. Statecraft: Corrupted Democracy. Valve, [2024?]. Disponível em:
 https://store.steampowered.com/app/2838620/Statecraft_Corrupted_Democracy/.
+Acesso em: 18 nov. 2026.
+
+STERMAN, John D. Misperceptions of feedback in dynamic decision making.
+Organizational Behavior and Human Decision Processes, [S. l.], v. 43, n. 3,
+p. 301-335, 1989a.
+
+STERMAN, John D. Modeling managerial behavior: misperceptions of feedback
+in a dynamic decision making experiment. Management Science, [S. l.], v. 35,
+n. 3, p. 321-339, 1989b.
+
+SYLVESTER, Tynan. Designing games: a guide to engineering experiences.
+Sebastopol: O'Reilly, 2013b.
+
+SYLVESTER, Tynan. The simulation dream. Game Developer, [2013a?].
+Disponível em: https://gamedeveloper.com/design/the-simulation-dream.
 Acesso em: 18 nov. 2026.
 
 WIKIPEDIA. Democracy (video game). [2026a]. Disponível em:
