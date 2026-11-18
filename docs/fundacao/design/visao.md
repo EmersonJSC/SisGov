@@ -45,6 +45,8 @@ população e de economia é básico.
 não só o governo (ver "O que é"). Corrigido em 18/nov: antes dizia "o que
 nenhum dos dois tem", frase da IA, não do autor; o estudo
 `../estudo/maquina-publica.md` mostra que outros jogos têm partes disso.
+O que falta nos jogos estudados, e o SisGov traz: o órgão moderno (o
+ministério, a agência) que não cumpre o que foi pedido (decisão 004).
 
 **A regra da mistura:** a lei tem a cara do Democracy, mas age como no
 Victoria: mexe nas peças, e o índice sai da contagem (decisão 002).

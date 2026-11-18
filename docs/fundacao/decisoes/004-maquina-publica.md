@@ -1,4 +1,4 @@
-# 004. A máquina pública tem tamanho e força, e age por trás
+# 004. A máquina pública: eixos, força pelas leis, obediência e pessoas
 
 Data: 18/nov/2026
 Estado: aceita
@@ -15,23 +15,31 @@ balcão. Nos jogos estudados, a primeira aparece só no território
 servidor.
 
 ## Decisão
-1. **Duas medidas, regra e mecânica do jogo:** o tamanho (o que o Estado faz)
-   e a força (quão bem faz). Uma não decide a outra.
+1. **Eixos, regra e mecânica do jogo:** pelo menos o tamanho (o que o Estado
+   faz) e a força (quão bem faz), e uma não decide a outra. Outros eixos
+   ficam em aberto: estes dois não são os únicos.
 2. **A força se constrói com leis.** Concurso, carreira estável, salário
    competitivo, autonomia contra a captura, capacidade de cobrar e de fazer
    valer a lei: as leis garantem isso, ou não. E leva tempo.
-3. **A obediência da máquina e o servidor da ponta são índices e mecânicas
-   que acontecem por trás.** O jogador não os comanda direto; sente o
-   resultado: a lei que chega ao povo diferente do que foi escrito.
+3. **A obediência da máquina e o servidor da ponta são mecânicas
+   intencionais**, desenhadas de propósito, com regras próprias, e não um
+   efeito que "acontece" sozinho. O órgão moderno (o ministério, a agência)
+   que não cumpre o que foi pedido é o que o SisGov traz de diferente: nos
+   jogos estudados, ele falta.
+4. **As pessoas do governo têm histórico.** Ministros e quem compõe o governo
+   têm lealdade e podem ser corruptos, como os governadores do Imperator:
+   o desleal trava a política dele e apoia o rival; o corrupto encarece e
+   agita.
 
 ## Consequências
-Fica mais fácil: Estado liberal e intervencionista viram dois eixos
-jogáveis, e não um lado bom e um ruim. A mesma lei dá resultado diferente
+Fica mais fácil: Estado liberal e intervencionista viram eixos jogáveis, e
+não um lado bom e um ruim. A mesma lei dá resultado diferente
 conforme a força da máquina.
 
-Fica mais difícil: mostrar ao jogador por que a lei não chegou como ele
-quis, sem que ele comande a máquina (liga ao estudo de como mostrar a
-consequência, pilar 1).
+Fica mais difícil: desenhar as regras da obediência e da ponta e mostrar
+ao jogador por que a lei não chegou como ele quis (liga ao estudo de como
+mostrar a consequência, pilar 1). Os eixos além dos dois ainda não estão
+definidos.
 
 ## Fontes
 FUKUYAMA (2004, 2013); EVANS; RAUCH (1999); BESLEY; PERSSON (2009);
