@@ -7,7 +7,7 @@ Reescrito do zero a cada rodada; o anterior vai para o topo de
 
 ## Onde está
 
-**Fundação (18/nov, frente atual).** Construção parada por cerca de uma semana para estudar a área e refazer a base (memória `project_estudo_academico`). Documentação nova em `docs/fundacao/`: `estudo/`, `design/`, `tecnico/`, `decisoes/` (ficha 001 aceita), `diario/`, `fontes.md` (ABNT) e `acervo.md` (tudo o que existia, sem mover, com triagem pendente). Só as pastas e os guias; nenhum conteúdo de estudo escrito. **Próximo:** o autor diz por onde começa (o primeiro passo que ele quer é o estudo "o que é um jogo"). Saúde parada como estava abaixo.
+**Fundação (18/nov, frente atual).** Construção parada por cerca de uma semana para estudar a área e refazer a base (memória `project_estudo_academico`). Documentação nova em `docs/fundacao/`: `estudo/`, `design/`, `tecnico/`, `decisoes/` (ficha 001 aceita), `diario/`, `fontes.md` (ABNT) e `acervo.md` (tudo o que existia, sem mover, com triagem pendente). Só as pastas e os guias; nenhum conteúdo de estudo escrito. Visão feita com o autor (`design/visao.md`: o que é, para quem, por que, o que tem de diferente, 4 pilares). Decisão 002: toda lei mexe nas peças, nunca soma ponto no índice (cara do Democracy, motor do Victoria). **Próximo:** o estudo, guiado pelas perguntas da visão. Saúde parada como estava abaixo.
 
 **17/nov/2026**
 
