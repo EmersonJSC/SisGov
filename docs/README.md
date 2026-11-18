@@ -2,6 +2,11 @@
 
 Atualizado em 14/nov/2026, quando o GDD foi refeito por mecânica.
 
+## Fundação (desde 18/nov)
+
+[`fundacao/`](fundacao/): estudo, design, técnico, decisões, diário e fontes.
+O que está abaixo virou acervo (`fundacao/acervo.md`) e passa por triagem.
+
 ## Para seguir
 
 | Documento | Para que serve |
