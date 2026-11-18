@@ -4,6 +4,28 @@ Toda fonte usada na fundação, em ABNT, em ordem alfabética. Os outros
 arquivos apontam para cá pelo sobrenome e o ano. Data entre colchetes com
 interrogação é provável, não confirmada.
 
+BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
+rights, taxation, and politics. American Economic Review, Nashville, v. 99,
+n. 4, p. 1218-1244, 2009.
+
+EVANS, Peter; RAUCH, James E. Bureaucracy and growth: a cross-national
+analysis of the effects of "Weberian" state structures on economic growth.
+American Sociological Review, [S. l.], v. 64, n. 5, p. 748-765, 1999.
+
+FUKUYAMA, Francis. State-building: governance and world order in the 21st
+century. Ithaca: Cornell University Press, 2004.
+
+FUKUYAMA, Francis. What is governance? Governance, [S. l.], v. 26, n. 3,
+p. 347-368, 2013.
+
+GAMEPRESSURE. Crusader Kings 3: vassals. [S. l.], [2020?]. Disponível em:
+https://www.gamepressure.com/crusader-kings-3/vassals/z0f0fd. Acesso em:
+18 nov. 2026.
+
+GAMEPRESSURE. Imperator: Rome: governors. [S. l.], [2019?]. Disponível em:
+https://www.gamepressure.com/imperator-rome/governors/z8c30b. Acesso em:
+18 nov. 2026.
+
 GAMEPRESSURE. Victoria 3: how to increase Standard of Living? [S. l.],
 [2022?]. Disponível em:
 https://www.gamepressure.com/victoria-3/how-to-increase-standard-of-living/z01057c.
@@ -17,44 +39,46 @@ Acesso em: 18 nov. 2026.
 IKENBERRY, G. John. The end of liberal international order? International
 Affairs, Oxford, v. 94, n. 1, p. 7-23, 2018.
 
+KERNELL, Samuel et al. The logic of American politics. Thousand Oaks:
+SAGE, [2019?]. Cap. 8: The bureaucracy. Resumo disponível em:
+https://edge.sagepub.com/kernell8e/student-resources/chapter-8/chapter-summaries.
+Acesso em: 18 nov. 2026.
+
+LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
+public services. New York: Russell Sage Foundation, 1980.
+
 MEARSHEIMER, John J. Bound to fail: the rise and fall of the liberal
 international order. International Security, Cambridge, v. 43, n. 4,
 p. 7-50, 2019.
+
+MORRISSETTE, Jason J. Glory to Arstotzka: morality, rationality, and the
+iron cage of bureaucracy in Papers, Please. Game Studies, [S. l.], v. 17,
+n. 1, 2017. Disponível em: https://gamestudies.org/1701/articles/morrissette.
+Acesso em: 18 nov. 2026.
 
 NYGARD, Michael. Documenting architecture decisions. Cognitect, 15 nov.
 2011. Disponível em:
 https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.
 Acesso em: 18 nov. 2026.
 
-PC GAMER. Democracy 3 hands on: losing elections with land mines in a
-complex politics sim. [S. l.], [2013?]. Disponível em:
-https://pcgamer.com/democracy-3-hands-on-losing-elections-with-land-mines-in-a-complex-politics-sim.
+PARADOX DEVELOPMENT STUDIO. Dev Diary #45: Elections. Paradox Interactive
+Forums, [2022b?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/dev-diary-45-elections.1523316/.
 Acesso em: 18 nov. 2026.
 
-POSITECH GAMES. Democracy 4: modding. [2020a?]. Disponível em:
-https://positech.co.uk/democracy4/modding.html. Acesso em: 18 nov. 2026.
-
-POSITECH GAMES. Democracy 4: modding policies. [2020b?]. Disponível em:
-https://positech.co.uk/democracy4/mod_policies.html. Acesso em: 18 nov.
-2026.
-
-POSITECH GAMES. Democracy 4: modding situations. [2020c?]. Disponível em:
-https://positech.co.uk/democracy4/mod_situations.html. Acesso em: 18 nov.
-2026.
-
-PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #6: Interest Groups.
-Paradox Interactive Forums, [2021a?]. Disponível em:
-https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-6-interest-groups.1481423/.
+PARADOX DEVELOPMENT STUDIO. Dev Diary #57: The Journey So Far. Paradox
+Interactive, [2022a?]. Disponível em:
+https://www.paradoxinteractive.com/games/victoria-3/news/dev-diary-57-the-journey-so-far.
 Acesso em: 18 nov. 2026.
 
-PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #7: Laws. Paradox
-Interactive Forums, [2021b?]. Disponível em:
-https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-7-laws.1483581/.
+PARADOX DEVELOPMENT STUDIO. Dev Diary #71: Autonomous Investment in 1.2.
+Paradox Interactive, [2023c?]. Disponível em:
+https://paradoxinteractive.com/games/victoria-3/news/dev-diary-71-autonomous-investment-in-1-2.
 Acesso em: 18 nov. 2026.
 
-PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #9: National Markets.
-Paradox Interactive Forums, [2021c?]. Disponível em:
-https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-9-national-markets.1484917/.
+PARADOX DEVELOPMENT STUDIO. Stellaris Dev Diary #153: Empire Sprawl &
+Administrative Capacity. Paradox Interactive Forums, [2019?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-153-empire-sprawl-administrative-capacity.1238199/.
 Acesso em: 18 nov. 2026.
 
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #11: Employment and
@@ -67,19 +91,24 @@ Paradox Interactive Forums, [2021e?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-14-political-movements.1490045/.
 Acesso em: 18 nov. 2026.
 
-PARADOX DEVELOPMENT STUDIO. Dev Diary #57: The Journey So Far. Paradox
-Interactive, [2022a?]. Disponível em:
-https://www.paradoxinteractive.com/games/victoria-3/news/dev-diary-57-the-journey-so-far.
-Acesso em: 18 nov. 2026.
-
-PARADOX DEVELOPMENT STUDIO. Dev Diary #45: Elections. Paradox Interactive
-Forums, [2022b?]. Disponível em:
-https://forum.paradoxplaza.com/forum/developer-diary/dev-diary-45-elections.1523316/.
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #3: Buildings. Paradox
+Interactive Forums, [2021f?]. Disponível em:
+https://forum.paradoxplaza.com/forum/threads/victoria-3-dev-diary-3-buildings.1478868/.
 Acesso em: 18 nov. 2026.
 
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #65: Patch 1.1, part 1.
 Paradox Interactive Forums, [2023a?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-65-patch-1-1-part-1.1556237/.
+Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #6: Interest Groups.
+Paradox Interactive Forums, [2021a?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-6-interest-groups.1481423/.
+Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #7: Laws. Paradox
+Interactive Forums, [2021b?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-7-laws.1483581/.
 Acesso em: 18 nov. 2026.
 
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #80: Law Enactment and
@@ -88,15 +117,45 @@ em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-80-law-enactment-and-revolution-clock-in-1-3.1577105/.
 Acesso em: 18 nov. 2026.
 
-PARADOX DEVELOPMENT STUDIO. Dev Diary #71: Autonomous Investment in 1.2.
-Paradox Interactive, [2023c?]. Disponível em:
-https://paradoxinteractive.com/games/victoria-3/news/dev-diary-71-autonomous-investment-in-1-2.
-Acesso em: 18 nov. 2026.
-
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #83: Agitators and Exiles.
 Paradox Interactive Forums, [2023d?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-83-agitators-and-exiles.1579886/.
 Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #8: Institutions. Paradox
+Interactive Forums, [2021g?]. Disponível em:
+https://forum.paradoxplaza.com/forum/threads/victoria-3-dev-diary-8-institutions.1484231/.
+Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #9: National Markets.
+Paradox Interactive Forums, [2021c?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-9-national-markets.1484917/.
+Acesso em: 18 nov. 2026.
+
+PC GAMER. Democracy 3 hands on: losing elections with land mines in a
+complex politics sim. [S. l.], [2013?]. Disponível em:
+https://pcgamer.com/democracy-3-hands-on-losing-elections-with-land-mines-in-a-complex-politics-sim.
+Acesso em: 18 nov. 2026.
+
+POSITECH GAMES. Democracy 4: modding policies. [2020b?]. Disponível em:
+https://positech.co.uk/democracy4/mod_policies.html. Acesso em: 18 nov.
+2026.
+
+POSITECH GAMES. Democracy 4: modding situations. [2020c?]. Disponível em:
+https://positech.co.uk/democracy4/mod_situations.html. Acesso em: 18 nov.
+2026.
+
+POSITECH GAMES. Democracy 4: modding. [2020a?]. Disponível em:
+https://positech.co.uk/democracy4/modding.html. Acesso em: 18 nov. 2026.
+
+PRIMA GAMES. Europa Universalis IV patch 1.8 accompanies Art of War
+release. [S. l.], [2015?]. Disponível em:
+https://primagames.com/news/europa-universalis-iv-patch-1-8-accompanies-art-of-war-release.
+Acesso em: 18 nov. 2026.
+
+PRIMA GAMES. Tropico 4 eGuide: walkthrough. [S. l.], [2011?]. Disponível
+em: https://primagames.com/eguides/tropico-4-eguide/walkthrough. Acesso em:
+18 nov. 2026.
 
 PROCIDA, Daniele. Diátaxis: a systematic approach to technical documentation
 authoring. Disponível em: https://diataxis.fr. Acesso em: 18 nov. 2026.
@@ -106,10 +165,29 @@ SOFTPEDIA. Democracy 3 exclusive interview: politics done right. [S. l.],
 https://news.softpedia.com/news/Democracy-3-Exclusive-Interview-Politics-Done-Right-375977.shtml.
 Acesso em: 18 nov. 2026.
 
+SOFTPEDIA. Suzerain review. [S. l.], [2020?]. Disponível em:
+https://www.softpedia.com/reviews/games/pc/suzerain-review-531773.shtml.
+Acesso em: 18 nov. 2026.
+
 STEAM. Democracy 3. Valve, [2013?]. Disponível em:
 https://store.steampowered.com/app/245470/Democracy_3. Acesso em: 18 nov.
 2026.
 
-WIKIPEDIA. Democracy (video game). Disponível em:
+STEAM. Power & Revolution 2020 Edition. Valve, [2020?]. Disponível em:
+https://store.steampowered.com/app/1379930. Acesso em: 18 nov. 2026.
+
+STEAM. Statecraft: Corrupted Democracy. Valve, [2024?]. Disponível em:
+https://store.steampowered.com/app/2838620/Statecraft_Corrupted_Democracy/.
+Acesso em: 18 nov. 2026.
+
+WIKIPEDIA. Democracy (video game). [2026a]. Disponível em:
 https://en.wikipedia.org/wiki/Democracy_(video_game). Acesso em: 18 nov.
+2026.
+
+WIKIPEDIA. Rebel Inc. (video game). [2026c]. Disponível em:
+https://en.wikipedia.org/wiki/Rebel_Inc._(video_game). Acesso em: 18 nov.
+2026.
+
+WIKIPEDIA. Suzerain (video game). [2026b]. Disponível em:
+https://en.wikipedia.org/wiki/Suzerain_(video_game). Acesso em: 18 nov.
 2026.

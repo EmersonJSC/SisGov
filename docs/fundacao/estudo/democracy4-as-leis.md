@@ -61,7 +61,7 @@ Cada lei tem, no arquivo (POSITECH GAMES, [2020b?]):
 
 O capital político vem dos ministros, e eles dão mais quanto mais leais
 estão. A lealdade depende de como o governo trata os grupos do ministro
-(WIKIPEDIA, 2026; fórum de jogadores, sem confirmação oficial).
+(WIKIPEDIA, 2026a; fórum de jogadores, sem confirmação oficial).
 
 ## O eleitor
 
