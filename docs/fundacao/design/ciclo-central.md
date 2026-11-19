@@ -152,6 +152,22 @@ são conclusões):
 - **Parado na terceira rodada de ajuste**, como manda a regra: o resto do
   ajuste é do autor, jogando.
 
+### O que o autor sentiu jogando (19/nov)
+
+"Deu peso inicialmente, cansou posteriormente." Depois de deixar as leis que
+queria, sobram só as decisões da mesa, que se repetem; mas, na maioria,
+tudo bem.
+
+Leitura da IA: a pergunta 1 respondeu "a mesa pesa enquanto há coisa nova".
+O cansaço vem de três coisas do protótipo, que o design precisa resolver:
+- **Poucos tipos de papel, que se repetem.** O interessante uma vez pode não
+  ser interessante dez vezes (MEIER, 2012).
+- **O mundo para depois que as leis estão postas.** Nada empurra o jogador a
+  rever as leis: falta o termostato agir sobre elas, falta crise, falta a
+  economia mudar sozinha.
+- **A mesa tem sempre o mesmo volume.** Com o país calmo, ela podia trazer
+  menos; com o país em crise, mais e mais pesado.
+
 ## Ideia, decisões e premissas
 
 - Ideia: visão (`visao.md`), estudos do Victoria 3, do Democracy 4 e da
