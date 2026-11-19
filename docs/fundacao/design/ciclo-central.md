@@ -129,6 +129,29 @@ decidiu) → leis → mesa → passar o turno.
 - Dá para se manter no poder sem cumprir a promessa?
 - O jogador entende por que o número mudou?
 
+### O protótipo (19/nov)
+
+`../prototipos/ciclo-central/index.html`, descartável. Abre com o servidor
+`prototipo` do `.claude/launch.json` (http://localhost:8765/ciclo-central/).
+O autor achava que não devia ser feito, porque as perguntas se respondem no
+jogo; pediu para fazer e ver o que sai.
+
+O que as partidas automáticas da IA mostraram (com números inventados, não
+são conclusões):
+- **A mesa tem dente.** Quem ignora tudo perde feio: o corte de imposto do
+  Senado passa pelo silêncio, vem o rombo, a inflação e a derrota. No
+  primeiro turno jogado na tela, ignorar o aliado fez ele votar contra, e a
+  verba da saúde caiu no Senado.
+- **O caminho dominante aparece e depende do número.** Na primeira versão,
+  dizer sim a tudo vencia as duas eleições sem cumprir promessa nenhuma. A
+  causa era um número da IA (aprovação de graça por dizer sim); tirado, o
+  caminho sumiu. Isso dá razão em parte ao autor: as perguntas 2 e 3
+  (promessa e poder) dependem do equilíbrio, que só o jogo de verdade
+  responde; o protótipo responde melhor as perguntas 1 e 4 (a mesa pesa? o
+  jogador entende o porquê?).
+- **Parado na terceira rodada de ajuste**, como manda a regra: o resto do
+  ajuste é do autor, jogando.
+
 ## Ideia, decisões e premissas
 
 - Ideia: visão (`visao.md`), estudos do Victoria 3, do Democracy 4 e da

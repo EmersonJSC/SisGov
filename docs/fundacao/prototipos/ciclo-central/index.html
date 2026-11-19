@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protótipo do ciclo central</title>
+<style>
+  body { font-family: monospace; max-width: 860px; margin: 16px auto; padding: 0 16px; background: #fafafa; color: #222; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .barra { display: flex; flex-wrap: wrap; gap: 16px; padding: 8px; background: #eee; border: 1px solid #ccc; }
+  section { border: 1px solid #ccc; background: #fff; margin: 10px 0; padding: 8px 10px; }
+  section h2 { font-size: 14px; margin: 0 0 6px; text-transform: uppercase; color: #555; }
+  .papel { border: 1px dashed #999; padding: 6px; margin: 6px 0; }
+  .feito { opacity: .5; }
+  button { font-family: monospace; margin: 2px 4px 2px 0; }
+  .porque { color: #555; margin-left: 12px; }
+  .oculto { display: none; }
+  table { border-collapse: collapse; }
+  td, th { padding: 2px 10px 2px 0; text-align: left; }
+  .fim { background: #222; color: #fff; padding: 10px; }
+  #historico { white-space: pre-wrap; font-size: 12px; }
+</style>
+</head>
+<body>
+<h1>Protótipo do ciclo central (descartável)</h1>
+<p>Feito em 19/nov/2026 para testar <code>design/ciclo-central.md</code>. Números inventados, para ajustar jogando.</p>
+
+<div id="inicio">
+  <section>
+    <h2>Começo da partida</h2>
+    <p>Promessa de campanha:</p>
+    <label><input type="radio" name="promessa" value="renda" checked> Renda dos trabalhadores +10% ao fim do mandato</label><br>
+    <label><input type="radio" name="promessa" value="rombo"> Rombo zerado (saldo do turno ≥ 0) ao fim do mandato</label><br>
+    <label><input type="radio" name="promessa" value="media"> Satisfação da classe média ≥ 60 ao fim do mandato</label>
+    <p>Chapa:</p>
+    <label><input type="radio" name="chapa" value="pura" checked> Chapa pura (vice do seu partido; partido 7 e aliados 4 cadeiras)</label><br>
+    <label><input type="radio" name="chapa" value="aliado"> Vice de um aliado (partido 6 e aliados 8 cadeiras; o vice não é seu)</label>
+    <p>Semente: <input id="semente" value="42" size="6"></p>
+    <button id="comecar">Começar</button>
+  </section>
+</div>
+
+<div id="jogo" class="oculto">
+  <div class="barra" id="barra"></div>
+  <section><h2>Jornal</h2><div id="jornal"></div></section>
+  <section><h2>O que mudou</h2><div id="mudou"></div>
+    <button id="verPorque">Por quê? (tente adivinhar antes)</button></section>
+  <section><h2>Leis</h2><div id="leis"></div></section>
+  <section><h2>Mesa (até 3 papéis; o que não for atendido vence no fim do turno)</h2><div id="mesa"></div></section>
+  <section><h2>Senado (20 cadeiras)</h2><div id="senado"></div></section>
+  <button id="passar">PASSAR TURNO</button>
+  <section><h2>Histórico da partida</h2><div id="historico"></div></section>
+</div>
+
+<script>
+// ---------- sorteio com semente (mesma semente, mesma partida) ----------
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+let rnd = Math.random;
+
+// ---------- números para começar (ajustar jogando) ----------
+const N = {
+  turnosPorMandato: 8, mandatos: 2,
+  impostoBase: 0.20, gastoBase: 0.20,
+  impostoRicos: 0.10, verbaSaude: 0.04, custoCargo: 30,
+  inflacaoPorRombo: 50, desgastePorTurno: 0.25,
+  termostato: 0.3, concursoForcaPorTurno: 3,
+  saudeRendaTrab: 0.15, saudeRendaMedia: 0.05, corteReceita: 0.015,
+};
+
+const LEIS = {
+  imposto: { nome: 'Imposto sobre os ricos', quemGosta: ['sindicato'], quemOdeia: ['empresarios'] },
+  saude:   { nome: 'Verba da saúde',          quemGosta: ['sindicato'], quemOdeia: [] },
+  concurso:{ nome: 'Concurso público',        quemGosta: [],            quemOdeia: ['aliados'] },
+  corte:   { nome: 'Corte de imposto (do Senado)', quemGosta: ['empresarios'], quemOdeia: ['sindicato'] },
+};
+
+let E; // estado da partida
+
+function novaPartida(promessa, chapa, semente) {
+  rnd = mulberry32(Number(semente) || 42);
+  E = {
+    turno: 1, promessa, chapa,
+    pops: {
+      trab:  { nome: 'Trabalhadores', n: 50, renda: 100, sat: 50 },
+      media: { nome: 'Classe média',  n: 35, renda: 250, sat: 50 },
+      ricos: { nome: 'Ricos',         n: 15, renda: 900, sat: 50 },
+    },
+    rendaInicialTrab: 100,
+    forca: 40,                  // força da máquina (0 a 100)
+    divida: 0, inflacao: 0, saldo: 0,
+    leis: { imposto: false, saude: false, concurso: false, corte: false },
+    pedidas: {},                // leis que o jogador mandou ao Senado neste turno
+    lealdade: 60,               // lealdade dos aliados (0 a 100)
+    cadeiras: chapa === 'aliado' ? { partido: 6, aliados: 8, oposicao: 6 } : { partido: 7, aliados: 4, oposicao: 9 },
+    cargosDados: 0,
+    mesa: [], jornal: ['Posse do novo governo.'], mudou: [], historico: [],
+    senadoPauta: null, fim: null,
+  };
+  E.saldo = calcularSaldo();
+  gerarMesa();
+  desenhar();
+}
+
+// ---------- contas ----------
+function rendaTotal() { return Object.values(E.pops).reduce((s, p) => s + p.n * p.renda, 0); }
+function calcularSaldo() {
+  const total = rendaTotal();
+  let receita = total * N.impostoBase;
+  if (E.leis.imposto) receita += E.pops.ricos.n * E.pops.ricos.renda * N.impostoRicos;
+  if (E.leis.corte) receita -= total * N.corteReceita;
+  let gasto = total * N.gastoBase + E.cargosDados * N.custoCargo;
+  if (E.leis.saude) gasto += total * N.verbaSaude;
+  return Math.round(receita - gasto);
+}
+function forcaGrupo(chave) {
+  const p = chave === 'sindicato' ? E.pops.trab : E.pops.ricos;
+  const soma = E.pops.trab.n * E.pops.trab.renda + E.pops.ricos.n * E.pops.ricos.renda;
+  return Math.round(100 * p.n * p.renda / soma);
+}
+function clamp(v, a = 0, b = 100) { return Math.max(a, Math.min(b, v)); }
+
+// ---------- Senado ----------
+function votar(lei, favor) {
+  // partido vota com o jogador; aliados votam se a lealdade passa de 50; oposição vota contra
+  let sim = 0;
+  if (favor) { sim += E.cadeiras.partido; if (E.lealdade > 50) sim += E.cadeiras.aliados; }
+  else { sim += E.cadeiras.oposicao; if (E.lealdade <= 50) sim += E.cadeiras.aliados; }
+  if (lei === 'concurso' && favor) sim += Math.round(E.cadeiras.oposicao / 2) - Math.round(E.cadeiras.aliados / 2); // metade da oposição apoia; aliados perdem cargos
+  return sim > 10;
+}
+
+// ---------- a mesa ----------
+function gerarMesa() {
+  const candidatos = [];
+  if (E.senadoPauta) candidatos.push({ tipo: 'sancao', lei: E.senadoPauta, texto: `Sanção: o Senado aprovou "${LEIS[E.senadoPauta].nome}".`, a: 'Sancionar', b: 'Vetar' });
+  if (E.leis.concurso) candidatos.push({ tipo: 'aliado', pede: 'verba', texto: 'Aliado pede verba para a base dele (com o concurso, não há cargo para dar).', a: 'Dar verba', b: 'Negar' });
+  else candidatos.push({ tipo: 'aliado', pede: 'cargo', texto: 'Aliado pede um cargo para um indicado.', a: 'Dar cargo', b: 'Negar' });
+  if (!E.leis.saude) candidatos.push({ tipo: 'populacao', grupo: 'sindicato', pop: 'trab', lei: 'saude', liga: true, texto: 'Sindicato pede a verba da saúde.', a: 'Mandar ao Senado', b: 'Negar' });
+  if (E.leis.imposto) candidatos.push({ tipo: 'populacao', grupo: 'empresarios', pop: 'ricos', lei: 'imposto', liga: false, texto: 'Empresários pedem o fim do imposto sobre os ricos.', a: 'Mandar ao Senado', b: 'Negar' });
+  if (E.divida > 300) candidatos.push({ tipo: 'populacao', grupo: 'classe média', pop: 'media', lei: 'saude', liga: false, texto: 'Classe média pede corte de gasto: tirar a verba da saúde.', a: 'Mandar ao Senado', b: 'Negar' });
+  if (!E.leis.imposto) candidatos.push({ tipo: 'populacao', grupo: 'sindicato', pop: 'trab', lei: 'imposto', liga: true, texto: 'Sindicato pede imposto sobre os ricos.', a: 'Mandar ao Senado', b: 'Negar' });
+  // embaralha com a semente e fica com até 3; a sanção sempre entra
+  const sancao = candidatos.filter(c => c.tipo === 'sancao');
+  const resto = candidatos.filter(c => c.tipo !== 'sancao').sort(() => rnd() - 0.5);
+  E.mesa = sancao.concat(resto).slice(0, 3).map(c => ({ ...c, feito: null }));
+}
+
+function responder(i, escolha) {
+  const p = E.mesa[i];
+  if (p.feito) return;
+  p.feito = escolha;
+  if (p.tipo === 'sancao') {
+    if (escolha === 'a') { E.leis[p.lei] = true; E.jornal.push(`Presidente sanciona "${LEIS[p.lei].nome}".`); }
+    else { E.jornal.push(`Presidente veta "${LEIS[p.lei].nome}".`); E.pops.ricos.sat = clamp(E.pops.ricos.sat - 3); }
+    E.senadoPauta = null;
+  } else if (p.tipo === 'aliado') {
+    if (escolha === 'a') { E.cargosDados += 1; E.lealdade = clamp(E.lealdade + 10); E.jornal.push(p.pede === 'cargo' ? 'Governo nomeia indicado de aliado.' : 'Governo libera verba para a base aliada.'); }
+    else { E.lealdade = clamp(E.lealdade - 12); E.jornal.push('Aliado reclama: "o governo esqueceu quem o elegeu".'); }
+  } else if (p.tipo === 'populacao') {
+    if (escolha === 'a') { E.pedidas[p.lei] = p.liga; } // quem pediu só fica contente se a lei passar
+    else { E.pops[p.pop].sat = clamp(E.pops[p.pop].sat - 3); E.jornal.push(`${p.grupo[0].toUpperCase() + p.grupo.slice(1)} critica o governo.`); }
+  }
+  desenhar();
+}
+
+function pedirLei(chave) {
+  if (E.pedidas[chave] !== undefined) delete E.pedidas[chave];
+  else E.pedidas[chave] = !E.leis[chave];
+  desenhar();
+}
+
+// ---------- passar o turno ----------
+function passarTurno() {
+  const antes = JSON.parse(JSON.stringify(E.pops));
+  const forcaAntes = E.forca, saldoAntes = E.saldo;
+  const porque = [];
+  E.jornal = [];
+
+  // papéis não atendidos vencem
+  E.mesa.forEach(p => {
+    if (p.feito) return;
+    if (p.tipo === 'sancao') { E.leis[p.lei] = true; E.senadoPauta = null; E.jornal.push(`Prazo vence: "${LEIS[p.lei].nome}" passa sem sanção expressa.`); porque.push(`papel não atendido: "${LEIS[p.lei].nome}" virou lei`); }
+    if (p.tipo === 'aliado') { E.lealdade = clamp(E.lealdade - 15); E.jornal.push('Aliado não foi recebido e ameaça deixar a base.'); porque.push('papel não atendido: aliado perdeu lealdade'); }
+    if (p.tipo === 'populacao') { E.pops[p.pop].sat = clamp(E.pops[p.pop].sat - 5); porque.push(`papel não atendido: ${E.pops[p.pop].nome} -5 de satisfação`); }
+  });
+
+  // o Senado vota o que o jogador mandou
+  Object.entries(E.pedidas).forEach(([lei, liga]) => {
+    const passou = votar(lei, true);
+    if (passou) { E.leis[lei] = liga; E.jornal.push(`Senado aprova: ${liga ? 'liga' : 'revoga'} "${LEIS[lei].nome}".`); LEIS[lei].quemGosta.forEach(g => { const pop = g === 'sindicato' ? 'trab' : g === 'empresarios' ? 'ricos' : null; if (pop) E.pops[pop].sat = clamp(E.pops[pop].sat + (liga ? 4 : -4)); }); LEIS[lei].quemOdeia.forEach(g => { const pop = g === 'sindicato' ? 'trab' : g === 'empresarios' ? 'ricos' : null; if (pop) E.pops[pop].sat = clamp(E.pops[pop].sat + (liga ? -4 : 4)); }); }
+    else E.jornal.push(`Senado rejeita: ${liga ? 'ligar' : 'revogar'} "${LEIS[lei].nome}".`);
+    if (passou && lei === 'concurso' && liga) { E.lealdade = clamp(E.lealdade - 15); porque.push('concurso aprovado: aliados perdem cargos (-15 de lealdade)'); }
+  });
+  E.pedidas = {};
+
+  // a oposição tenta o corte de imposto quando os empresários estão fortes
+  if (!E.leis.corte && !E.senadoPauta && votar('corte', false) && rnd() < 0.5) { E.senadoPauta = 'corte'; E.jornal.push('Senado aprova corte de imposto e manda para sanção.'); }
+
+  // a máquina
+  if (E.leis.concurso) { E.forca = clamp(E.forca + N.concursoForcaPorTurno, 0, 90); }
+  if (E.cargosDados > 0) { E.forca = clamp(E.forca - 0.5 * E.cargosDados, 10, 90); }
+
+  // renda: imposto e inflação
+  // saúde entregue na medida da força da máquina: a família gasta menos com
+  // médico e remédio, e a renda que sobra sobe
+  const entregue = E.leis.saude ? E.forca / 100 : 0;
+  if (E.leis.saude) porque.push(`verba da saúde: a máquina entregou ${Math.round(entregue * 100)}% (o resto se perdeu no caminho)`);
+  const rendaRicosBase = 900 * (1 - (E.leis.imposto ? N.impostoRicos : 0) + (E.leis.corte ? 0.04 : 0));
+  E.pops.ricos.renda = Math.round(rendaRicosBase * (1 - E.inflacao / 100));
+  E.pops.media.renda = Math.round(250 * (1 + (E.leis.corte ? 0.03 : 0) + N.saudeRendaMedia * entregue) * (1 - E.inflacao / 100));
+  E.pops.trab.renda = Math.round(E.rendaInicialTrab * (1 + N.saudeRendaTrab * entregue) * (1 - E.inflacao / 100));
+
+  // orçamento, dívida e inflação
+  E.saldo = calcularSaldo();
+  if (E.saldo < 0) { E.divida += -E.saldo; E.inflacao = clamp(E.inflacao + (-E.saldo) / rendaTotal() * N.inflacaoPorRombo, 0, 40); porque.push(`rombo de ${-E.saldo}: inflação sobe e come a renda`); }
+  else { E.inflacao = clamp(E.inflacao - 1, 0, 40); }
+
+  // satisfação segue a renda real
+  Object.entries(E.pops).forEach(([k, p]) => {
+    const d = (p.renda - antes[k].renda) / antes[k].renda * 100;
+    if (Math.abs(d) >= 0.5) { p.sat = clamp(p.sat + d * 0.8); porque.push(`${p.nome}: renda ${d > 0 ? '+' : ''}${d.toFixed(1)}%`); }
+  });
+
+  // termostato: a opinião anda contra a direção do gasto
+  if (E.leis.saude) { E.pops.media.sat = clamp(E.pops.media.sat - N.termostato); E.pops.ricos.sat = clamp(E.pops.ricos.sat - N.termostato); }
+  else { E.pops.trab.sat = clamp(E.pops.trab.sat - N.termostato); }
+  porque.push('termostato: quem acha que o governo foi longe demais puxa contra');
+
+  // desgaste de quem governa
+  Object.values(E.pops).forEach(p => { p.sat = clamp(p.sat - N.desgastePorTurno); });
+
+  // o que mudou
+  E.mudou = Object.entries(E.pops).map(([k, p]) => `${p.nome}: satisfação ${antes[k].sat.toFixed(0)} → ${p.sat.toFixed(0)}, renda ${antes[k].renda} → ${p.renda}`);
+  E.mudou.push(`Força da máquina: ${forcaAntes.toFixed(0)} → ${E.forca.toFixed(0)}`);
+  E.mudou.push(`Saldo do turno: ${saldoAntes} → ${E.saldo}; dívida ${E.divida}; inflação ${E.inflacao.toFixed(1)}%`);
+  E.porque = porque;
+
+  E.historico.push(`T${E.turno}: leis [${Object.keys(E.leis).filter(l => E.leis[l]).join(', ') || 'nenhuma'}], lealdade ${E.lealdade}, aprovação ${aprovacao().toFixed(0)}%`);
+
+  // eleição
+  if (E.turno % N.turnosPorMandato === 0) eleicao();
+  E.turno += 1;
+  if (!E.fim && E.turno > N.turnosPorMandato * N.mandatos) E.fim = 'Fim dos dois mandatos. O partido segue no poder.';
+  if (!E.fim) gerarMesa();
+  desenhar();
+}
+
+function aprovacao() {
+  const total = Object.values(E.pops).reduce((s, p) => s + p.n, 0);
+  return Object.values(E.pops).reduce((s, p) => s + p.n * p.sat, 0) / total;
+}
+function promessaCumprida() {
+  if (E.promessa === 'renda') return E.pops.trab.renda >= E.rendaInicialTrab * 1.10;
+  if (E.promessa === 'rombo') return E.saldo >= 0;
+  return E.pops.media.sat >= 60;
+}
+function eleicao() {
+  const cumpriu = promessaCumprida();
+  const votos = aprovacao() + (cumpriu ? 8 : -8);
+  E.historico.push(`ELEIÇÃO no turno ${E.turno}: aprovação ${aprovacao().toFixed(0)}%, promessa ${cumpriu ? 'cumprida (+8)' : 'não cumprida (-8)'}, votos ${votos.toFixed(0)}%`);
+  if (votos > 50) {
+    E.jornal.push(`O partido vence a eleição com ${votos.toFixed(0)}% dos votos.`);
+    Object.values(E.pops).forEach(p => { p.sat = clamp(p.sat + 5); }); // lua de mel
+  } else {
+    E.fim = `Derrota na eleição (${votos.toFixed(0)}%). Presidente e vice passam a outro partido: a trindade se perdeu.`;
+  }
+  // vice de aliado: com lealdade baixa, o aliado rompe e o vice vira oposição
+  if (!E.fim && E.chapa === 'aliado' && E.lealdade < 25) {
+    E.jornal.push('O vice, do partido aliado, rompe com o governo.');
+    E.historico.push('O vice rompeu: a trindade agora depende só do presidente.');
+  }
+}
+
+// ---------- tela ----------
+function desenhar() {
+  const $ = id => document.getElementById(id);
+  $('barra').innerHTML = `<b>Turno ${E.turno}</b> (mandato ${Math.ceil(E.turno / N.turnosPorMandato)}, eleição no turno ${Math.ceil(E.turno / N.turnosPorMandato) * N.turnosPorMandato})` +
+    ` | Aprovação ${aprovacao().toFixed(0)}% | Saldo ${E.saldo} | Dívida ${E.divida} | Inflação ${E.inflacao.toFixed(1)}%` +
+    ` | Promessa: ${{ renda: 'renda dos trabalhadores +10%', rombo: 'rombo zerado', media: 'classe média ≥ 60' }[E.promessa]} (${promessaCumprida() ? 'cumprindo' : 'ainda não'})`;
+  $('jornal').innerHTML = E.jornal.map(t => `<div>• ${t}</div>`).join('') || '<div>Sem notícias.</div>';
+  $('mudou').innerHTML = (E.mudou.length ? E.mudou : ['Primeiro turno.']).map(t => `<div>${t}</div>`).join('') +
+    `<div id="porque" class="oculto">${(E.porque || []).map(t => `<div class="porque">↳ ${t}</div>`).join('')}</div>`;
+  $('leis').innerHTML = Object.entries(LEIS).filter(([k]) => k !== 'corte' || E.leis.corte).map(([k, l]) => {
+    const pedido = E.pedidas[k] !== undefined ? ` <i>(no Senado: ${E.pedidas[k] ? 'ligar' : 'revogar'})</i>` : '';
+    const btn = k === 'corte' ? '' : `<button onclick="pedirLei('${k}')">${E.pedidas[k] !== undefined ? 'retirar' : (E.leis[k] ? 'mandar revogar' : 'mandar ao Senado')}</button>`;
+    return `<div>[${E.leis[k] ? 'x' : ' '}] ${l.nome} ${btn}${pedido}</div>`;
+  }).join('');
+  $('mesa').innerHTML = E.fim ? '' : E.mesa.map((p, i) => `<div class="papel ${p.feito ? 'feito' : ''}">${i + 1}. ${p.texto}<br>` +
+    (p.feito ? `<i>resolvido: ${p.feito === 'a' ? p.a : p.b}</i>` : `<button onclick="responder(${i},'a')">${p.a}</button><button onclick="responder(${i},'b')">${p.b}</button>`) + `</div>`).join('');
+  $('senado').innerHTML = `Seu partido ${E.cadeiras.partido} · aliados ${E.cadeiras.aliados} (lealdade ${E.lealdade}, votam com você se passar de 50) · oposição ${E.cadeiras.oposicao}. ` +
+    `Precisa de 11 para aprovar. Força dos grupos: sindicato ${forcaGrupo('sindicato')}%, empresários ${forcaGrupo('empresarios')}%.`;
+  $('historico').textContent = E.historico.join('\n');
+  $('passar').disabled = !!E.fim;
+  if (E.fim) $('mesa').innerHTML = `<div class="fim">${E.fim}</div>`;
+}
+
+document.getElementById('comecar').onclick = () => {
+  const v = n => document.querySelector(`input[name=${n}]:checked`).value;
+  novaPartida(v('promessa'), v('chapa'), document.getElementById('semente').value);
+  document.getElementById('inicio').classList.add('oculto');
+  document.getElementById('jogo').classList.remove('oculto');
+};
+document.getElementById('passar').onclick = passarTurno;
+document.getElementById('verPorque').onclick = () => document.getElementById('porque').classList.toggle('oculto');
+</script>
+</body>
+</html>
