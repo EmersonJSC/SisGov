@@ -59,11 +59,11 @@ fontes crescem junto com as três.
 7. **O conhecimento é nosso, para montar o ambiente.** Época, dados reais e
    outros jogos servem para criarmos o ambiente em que o jogo roda; não viram
    resultado escrito. O carro não sabe o que é asfalto, mas sem ele não anda.
-8. **Nada se apaga.**
+8. **Nada se apaga.** O que existia fica onde está.
 9. **Nenhum documento novo abre antes de o anterior virar teste jogado**
    (19/nov). Adaptação da IA do conselho de não deixar o desenho correr na
    frente do teste (ZIMMERMAN, 2003; FULLERTON, 2019); os relatos de
    projetos mostram que os problemas mais comuns são escopo e recurso que
-   entra a mais (PETRILLO et al., 2009; POLITOWSKI et al., 2021). O que existia fica onde está.
+   entra a mais (PETRILLO et al., 2009; POLITOWSKI et al., 2021).
 
 Fonte da separação por tipo de pergunta: Diátaxis (ver `fontes.md`).
