@@ -14,6 +14,9 @@
   .feito { opacity: .5; }
   button { font-family: monospace; margin: 2px 4px 2px 0; }
   .porque { color: #555; margin-left: 12px; }
+  .lei { margin: 6px 0; }
+  .mexe, .prev { font-size: 12px; margin-left: 28px; color: #444; }
+  .prev { color: #666; }
   .oculto { display: none; }
   table { border-collapse: collapse; }
   td, th { padding: 2px 10px 2px 0; text-align: left; }
@@ -23,7 +26,8 @@
 </head>
 <body>
 <h1>Protótipo do ciclo central (descartável)</h1>
-<p>Feito em 19/nov/2026 para testar <code>design/ciclo-central.md</code>. Números inventados, para ajustar jogando.</p>
+<p>Feito em 19/nov/2026 para testar <code>design/ciclo-central.md</code>. Números inventados, para ajustar jogando.<br>
+Segunda volta (19/nov): cada lei mostra onde mexe e uma previsão aproximada; o jornal sai das contas do turno.</p>
 
 <div id="inicio">
   <section>
@@ -65,6 +69,7 @@ const N = {
   inflacaoPorRombo: 50, desgastePorTurno: 0.25,
   termostato: 0.3, concursoForcaPorTurno: 3,
   saudeRendaTrab: 0.15, saudeRendaMedia: 0.05, corteReceita: 0.015,
+  sorteMaquina: 0.2, // a entrega da máquina varia até 20% para cima ou para baixo a cada turno
 };
 
 const LEIS = {
@@ -74,6 +79,14 @@ const LEIS = {
   corte:   { nome: 'Corte de imposto (do Senado)', quemGosta: ['empresarios'], quemOdeia: ['sindicato'] },
 };
 
+// onde cada lei mexe (o fio da decisão 005): a direção, sem dizer se é bom ou ruim
+const ONDE = {
+  imposto: ['Ricos: renda ↓', 'Orçamento: receita ↑', 'Empresários: contra', 'Sindicato: a favor'],
+  saude:   ['Orçamento: gasto ↑', 'Trabalhadores: renda ↑ (o quanto a máquina entregar)', 'Classe média: renda ↑ (pouco)', 'Sindicato: a favor'],
+  concurso:['Máquina: força ↑ devagar (+3 por turno)', 'Aliados: lealdade ↓ (perdem os cargos)', 'Senado: metade da oposição apoia'],
+  corte:   ['Orçamento: receita ↓', 'Ricos: renda ↑', 'Classe média: renda ↑', 'Empresários: a favor', 'Sindicato: contra'],
+};
+
 let E; // estado da partida
 
 function novaPartida(promessa, chapa, semente) {
@@ -81,9 +94,9 @@ function novaPartida(promessa, chapa, semente) {
   E = {
     turno: 1, promessa, chapa,
     pops: {
-      trab:  { nome: 'Trabalhadores', n: 50, renda: 100, sat: 50 },
-      media: { nome: 'Classe média',  n: 35, renda: 250, sat: 50 },
-      ricos: { nome: 'Ricos',         n: 15, renda: 900, sat: 50 },
+      trab:  { nome: 'Trabalhadores', de: 'dos trabalhadores', entre: 'entre os trabalhadores', n: 50, renda: 100, sat: 50 },
+      media: { nome: 'Classe média',  de: 'da classe média',   entre: 'na classe média',        n: 35, renda: 250, sat: 50 },
+      ricos: { nome: 'Ricos',         de: 'dos ricos',         entre: 'entre os ricos',         n: 15, renda: 900, sat: 50 },
     },
     rendaInicialTrab: 100,
     forca: 40,                  // força da máquina (0 a 100)
@@ -118,15 +131,54 @@ function forcaGrupo(chave) {
   return Math.round(100 * p.n * p.renda / soma);
 }
 function clamp(v, a = 0, b = 100) { return Math.max(a, Math.min(b, v)); }
+function calcularRendas(entregue) {
+  const rendaRicosBase = 900 * (1 - (E.leis.imposto ? N.impostoRicos : 0) + (E.leis.corte ? 0.04 : 0));
+  E.pops.ricos.renda = Math.round(rendaRicosBase * (1 - E.inflacao / 100));
+  E.pops.media.renda = Math.round(250 * (1 + (E.leis.corte ? 0.03 : 0) + N.saudeRendaMedia * entregue) * (1 - E.inflacao / 100));
+  E.pops.trab.renda = Math.round(E.rendaInicialTrab * (1 + N.saudeRendaTrab * entregue) * (1 - E.inflacao / 100));
+}
+
+// ---------- previsão: o que muda se a lei virar, com a incerteza da máquina ----------
+// Faz a conta duas vezes (máquina entregando pouco e muito), com e sem a mudança.
+// Só o efeito direto: o que vem depois (inflação, termostato) fica para descobrir.
+function prever(k) {
+  const real = E, r = {};
+  ['pouco', 'muito'].forEach(caso => {
+    const f = real.forca / 100 * (caso === 'pouco' ? 1 - N.sorteMaquina : 1 + N.sorteMaquina);
+    const conta = virar => {
+      E = JSON.parse(JSON.stringify(real));
+      if (virar) E.leis[k] = !E.leis[k];
+      calcularRendas(E.leis.saude ? clamp(f, 0, 1) : 0);
+      return { trab: E.pops.trab.renda, media: E.pops.media.renda, ricos: E.pops.ricos.renda, saldo: calcularSaldo() };
+    };
+    const sem = conta(false), com = conta(true);
+    r[caso] = { saldo: com.saldo - sem.saldo };
+    ['trab', 'media', 'ricos'].forEach(p => { r[caso][p] = (com[p] - sem[p]) / sem[p] * 100; });
+  });
+  E = real;
+  const faixa = (a, b, suf = '') => {
+    const [lo, hi] = [Math.min(a, b), Math.max(a, b)];
+    const f = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(suf ? Number(v.toFixed(0)) : Math.round(v)) + suf;
+    return Math.abs(hi - lo) < (suf ? 1 : 20) ? '~' + f((lo + hi) / 2) : `${f(lo)} a ${f(hi)}`;
+  };
+  const partes = [];
+  ['trab', 'media', 'ricos'].forEach(p => {
+    if (Math.abs(r.pouco[p]) >= 0.5 || Math.abs(r.muito[p]) >= 0.5) partes.push(`${E.pops[p].nome} renda ${faixa(r.pouco[p], r.muito[p], '%')}`);
+  });
+  if (r.pouco.saldo || r.muito.saldo) partes.push(`saldo ${faixa(r.pouco.saldo, r.muito.saldo)} por turno`);
+  if (k === 'concurso') partes.push(E.leis.concurso ? 'a força para de subir' : 'força +3 por turno; aliados −15 de lealdade');
+  return partes.join('; ');
+}
 
 // ---------- Senado ----------
-function votar(lei, favor) {
+function votar(lei, favor) { return contarVotos(lei, favor) > 10; }
+function contarVotos(lei, favor) {
   // partido vota com o jogador; aliados votam se a lealdade passa de 50; oposição vota contra
   let sim = 0;
   if (favor) { sim += E.cadeiras.partido; if (E.lealdade > 50) sim += E.cadeiras.aliados; }
   else { sim += E.cadeiras.oposicao; if (E.lealdade <= 50) sim += E.cadeiras.aliados; }
   if (lei === 'concurso' && favor) sim += Math.round(E.cadeiras.oposicao / 2) - Math.round(E.cadeiras.aliados / 2); // metade da oposição apoia; aliados perdem cargos
-  return sim > 10;
+  return sim;
 }
 
 // ---------- a mesa ----------
@@ -173,6 +225,7 @@ function pedirLei(chave) {
 function passarTurno() {
   const antes = JSON.parse(JSON.stringify(E.pops));
   const forcaAntes = E.forca, saldoAntes = E.saldo;
+  const a = { inflacao: E.inflacao, lealdade: E.lealdade, aprov: aprovacao(), sindicato: forcaGrupo('sindicato') };
   const porque = [];
   E.jornal = [];
 
@@ -203,12 +256,11 @@ function passarTurno() {
   // renda: imposto e inflação
   // saúde entregue na medida da força da máquina: a família gasta menos com
   // médico e remédio, e a renda que sobra sobe
-  const entregue = E.leis.saude ? E.forca / 100 : 0;
+  const sorte = 1 - N.sorteMaquina + rnd() * 2 * N.sorteMaquina;
+  const entregue = E.leis.saude ? clamp(E.forca / 100 * sorte, 0, 1) : 0;
+  E.entregue = entregue;
   if (E.leis.saude) porque.push(`verba da saúde: a máquina entregou ${Math.round(entregue * 100)}% (o resto se perdeu no caminho)`);
-  const rendaRicosBase = 900 * (1 - (E.leis.imposto ? N.impostoRicos : 0) + (E.leis.corte ? 0.04 : 0));
-  E.pops.ricos.renda = Math.round(rendaRicosBase * (1 - E.inflacao / 100));
-  E.pops.media.renda = Math.round(250 * (1 + (E.leis.corte ? 0.03 : 0) + N.saudeRendaMedia * entregue) * (1 - E.inflacao / 100));
-  E.pops.trab.renda = Math.round(E.rendaInicialTrab * (1 + N.saudeRendaTrab * entregue) * (1 - E.inflacao / 100));
+  calcularRendas(entregue);
 
   // orçamento, dívida e inflação
   E.saldo = calcularSaldo();
@@ -229,6 +281,9 @@ function passarTurno() {
   // desgaste de quem governa
   Object.values(E.pops).forEach(p => { p.sat = clamp(p.sat - N.desgastePorTurno); });
 
+  // o jornal sai das contas do turno
+  E.jornal = E.jornal.concat(noticiasDasContas(antes, forcaAntes, saldoAntes, a));
+
   // o que mudou
   E.mudou = Object.entries(E.pops).map(([k, p]) => `${p.nome}: satisfação ${antes[k].sat.toFixed(0)} → ${p.sat.toFixed(0)}, renda ${antes[k].renda} → ${p.renda}`);
   E.mudou.push(`Força da máquina: ${forcaAntes.toFixed(0)} → ${E.forca.toFixed(0)}`);
@@ -243,6 +298,47 @@ function passarTurno() {
   if (!E.fim && E.turno > N.turnosPorMandato * N.mandatos) E.fim = 'Fim dos dois mandatos. O partido segue no poder.';
   if (!E.fim) gerarMesa();
   desenhar();
+}
+
+// ---------- jornal: cada número que mudou o bastante vira notícia ----------
+// Diz o quê, não o porquê (decisão 005). As maiores mudanças vêm primeiro.
+function noticiasDasContas(antes, forcaAntes, saldoAntes, a) {
+  const n = [];
+  const um = arr => arr[Math.floor(rnd() * arr.length)];
+  const num = v => v.toFixed(1).replace('.', ',');
+  Object.entries(E.pops).forEach(([k, p]) => {
+    const d = (p.renda - antes[k].renda) / antes[k].renda * 100;
+    if (d >= 1) n.push({ peso: d, t: um([`Renda ${p.de} sobe ${num(d)}%.`, `Bolso mais folgado: renda ${p.de} +${num(d)}%.`]) });
+    if (d <= -1) n.push({ peso: -d, t: um([`Renda ${p.de} cai ${num(-d)}%.`, `Aperto no bolso: renda ${p.de} −${num(-d)}%.`]) });
+    const ds = p.sat - antes[k].sat;
+    if (ds >= 3) n.push({ peso: ds / 2, t: `Humor melhora ${p.entre}: satisfação ${antes[k].sat.toFixed(0)} → ${p.sat.toFixed(0)}.` });
+    if (ds <= -3) n.push({ peso: -ds / 2, t: um([`Insatisfação cresce ${p.entre}: ${antes[k].sat.toFixed(0)} → ${p.sat.toFixed(0)}.`, `Protestos ${p.entre}: satisfação cai para ${p.sat.toFixed(0)}.`]) });
+  });
+  const di = E.inflacao - a.inflacao;
+  if (di >= 0.3) n.push({ peso: di * 3, t: um([`Inflação sobe para ${num(E.inflacao)}%.`, `Preços em alta: inflação chega a ${num(E.inflacao)}%.`]) });
+  if (di <= -0.3) n.push({ peso: -di * 2, t: E.inflacao > 0 ? `Inflação recua para ${num(E.inflacao)}%.` : 'Inflação zera.' });
+  if (E.saldo < 0 && saldoAntes >= 0) n.push({ peso: 6, t: `Contas no vermelho: rombo de ${-E.saldo} no turno.` });
+  else if (E.saldo < 0) n.push({ peso: 3, t: um([`Rombo continua (${-E.saldo}); dívida chega a ${E.divida}.`, `Dívida pública vai a ${E.divida}.`]) });
+  if (E.saldo >= 0 && saldoAntes < 0) n.push({ peso: 6, t: `Contas voltam ao azul: saldo de ${E.saldo}.` });
+  const df = Math.round(E.forca) - Math.round(forcaAntes);
+  if (df >= 1) n.push({ peso: 2, t: `Máquina pública mais forte (força ${E.forca.toFixed(0)}).` });
+  if (df <= -1) n.push({ peso: 2, t: `Máquina pública mais fraca (força ${E.forca.toFixed(0)}).` });
+  if (E.leis.saude) n.push({ peso: 2.5, t: um([`Saúde: de cada 10 reais da verba, ${Math.round(E.entregue * 10)} chegaram aos postos.`, `Fiscalização: ${Math.round(E.entregue * 100)}% da verba da saúde chegou na ponta.`]) });
+  if (a.lealdade > 50 && E.lealdade <= 50) n.push({ peso: 7, t: 'Aliados avisam que vão votar contra o governo no Senado.' });
+  if (a.lealdade <= 50 && E.lealdade > 50) n.push({ peso: 7, t: 'Base aliada volta a votar com o governo.' });
+  const dg = forcaGrupo('sindicato') - a.sindicato;
+  if (Math.abs(dg) >= 2) n.push({ peso: Math.abs(dg), t: dg > 0 ? `Sindicato ganha força (${forcaGrupo('sindicato')}%); empresários perdem.` : `Empresários ganham força (${forcaGrupo('empresarios')}%); sindicato perde.` });
+  const faltam = N.turnosPorMandato - (E.turno % N.turnosPorMandato);
+  if (faltam <= 3 && faltam < N.turnosPorMandato) {
+    n.push({ peso: 4, t: faltam > 1 ? `Faltam ${faltam} turnos para a eleição.` : 'Falta 1 turno para a eleição.' });
+    const prom = { renda: `renda dos trabalhadores em ${((E.pops.trab.renda / E.rendaInicialTrab - 1) * 100).toFixed(0)}% (prometido: +10%)`,
+      rombo: `saldo do turno em ${E.saldo} (prometido: zero ou mais)`, media: `satisfação da classe média em ${E.pops.media.sat.toFixed(0)} (prometido: 60)` }[E.promessa];
+    n.push({ peso: 3.5, t: `Promessa de campanha: ${prom}.` });
+  }
+  const lista = n.sort((x, y) => y.peso - x.peso).slice(0, 6).map(x => x.t);
+  const ap = aprovacao();
+  lista.push(`Pesquisa: ${ap.toFixed(0)}% aprovam o governo (eram ${a.aprov.toFixed(0)}%).`);
+  return lista;
 }
 
 function aprovacao() {
@@ -283,7 +379,9 @@ function desenhar() {
   $('leis').innerHTML = Object.entries(LEIS).filter(([k]) => k !== 'corte' || E.leis.corte).map(([k, l]) => {
     const pedido = E.pedidas[k] !== undefined ? ` <i>(no Senado: ${E.pedidas[k] ? 'ligar' : 'revogar'})</i>` : '';
     const btn = k === 'corte' ? '' : `<button onclick="pedirLei('${k}')">${E.pedidas[k] !== undefined ? 'retirar' : (E.leis[k] ? 'mandar revogar' : 'mandar ao Senado')}</button>`;
-    return `<div>[${E.leis[k] ? 'x' : ' '}] ${l.nome} ${btn}${pedido}</div>`;
+    const senado = k === 'corte' ? '' : ` Senado hoje: ${contarVotos(k, true)} de 20 votos (precisa de 11).`;
+    const prev = k === 'corte' ? '' : `<div class="prev">Previsão se ${E.leis[k] ? 'revogar' : 'passar'} (aproximada): ${prever(k) || 'nada direto'}.${senado}</div>`;
+    return `<div class="lei">[${E.leis[k] ? 'x' : ' '}] ${l.nome} ${btn}${pedido}<div class="mexe">Mexe em: ${ONDE[k].join(' · ')}</div>${prev}</div>`;
   }).join('');
   $('mesa').innerHTML = E.fim ? '' : E.mesa.map((p, i) => `<div class="papel ${p.feito ? 'feito' : ''}">${i + 1}. ${p.texto}<br>` +
     (p.feito ? `<i>resolvido: ${p.feito === 'a' ? p.a : p.b}</i>` : `<button onclick="responder(${i},'a')">${p.a}</button><button onclick="responder(${i},'b')">${p.b}</button>`) + `</div>`).join('');

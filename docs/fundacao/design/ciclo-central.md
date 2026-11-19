@@ -188,6 +188,30 @@ previsão com incerteza). Dois cuidados:
 - previsão exata demais mata a descoberta; pela decisão 005, mostrar onde a
   lei mexe e o tamanho provável, e deixar parte do porquê para descobrir.
 
+### Segunda volta do protótipo (19/nov)
+
+Pedida pelo autor depois da pergunta 4. Muda só como o jogo mostra, não as
+regras (a não ser a incerteza da máquina):
+- **Onde a lei mexe:** debaixo de cada lei, as peças que ela toca e a
+  direção (↑ ↓, a favor, contra), sem cor de bom ou ruim (decisão 005).
+- **Previsão aproximada:** o que muda se a lei passar ou for revogada,
+  só no efeito direto (renda dos pops e saldo). A faixa vem da máquina: a
+  entrega passou a variar até 20% para cima ou para baixo a cada turno, e a
+  previsão faz a conta nos dois extremos. Junto, quantos votos a lei tem
+  hoje no Senado. O que vem depois (inflação, termostato, satisfação) fica
+  para descobrir.
+- **Jornal saindo das contas:** cada número que mudou o bastante no turno
+  vira notícia (renda, satisfação, inflação, rombo, força da máquina,
+  quanto da verba chegou na ponta, lealdade dos aliados, força dos grupos,
+  contagem até a eleição, andamento da promessa, pesquisa). As maiores
+  mudanças vêm primeiro, até seis por turno. Diz o quê, não o porquê.
+
+Visto pela IA numa partida automática: o jornal teve assunto nos nove
+turnos. Uma coisa para o autor notar: com o concurso aprovado e cargos
+dados, a previsão diz "força +3 por turno", mas a força cai, porque as
+indicações tiram força. A previsão erra por só olhar o efeito direto; fica
+para o autor dizer se isso é descoberta ou engano.
+
 ## Ideia, decisões e premissas
 
 - Ideia: visão (`visao.md`), estudos do Victoria 3, do Democracy 4 e da
