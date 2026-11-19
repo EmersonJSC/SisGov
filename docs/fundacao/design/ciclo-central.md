@@ -168,6 +168,26 @@ O cansaço vem de três coisas do protótipo, que o design precisa resolver:
 - **A mesa tem sempre o mesmo volume.** Com o país calmo, ela podia trazer
   menos; com o país em crise, mais e mais pesado.
 
+O autor confirmou a primeira: papéis variados, e papéis que geram outros
+papéis (uma decisão de hoje traz um problema novo amanhã).
+
+**Pergunta 4 (o jogador entende por que o número mudou?): não.** Nas
+palavras do autor: não houve indicador; nada mostra as consequências, só a
+explicação depois; o jornal ficou sem assunto no terceiro turno. Mostrar que
+uma coisa subiu não explica por que subiu: sem a lei dizer que o imposto
+sobre os ricos traz insatisfação a tal grupo, o jogador pode não chegar a
+essa conclusão. Por isso é preciso mostrar, de forma intuitiva, onde cada
+lei mexe, e uma previsão do que pode acontecer ao mudá-la.
+
+Leitura da IA: confirma o estudo da consequência (o que não chega à cabeça
+do jogador não existe) e a decisão 005 (fio que mostra onde a lei mexe,
+previsão com incerteza). Dois cuidados:
+- o jornal secou porque a semente da dinâmica ("resultados das contas viram
+  informações") não estava no protótipo: as notícias eram frases fixas, não
+  saíam das contas;
+- previsão exata demais mata a descoberta; pela decisão 005, mostrar onde a
+  lei mexe e o tamanho provável, e deixar parte do porquê para descobrir.
+
 ## Ideia, decisões e premissas
 
 - Ideia: visão (`visao.md`), estudos do Victoria 3, do Democracy 4 e da
