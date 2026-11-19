@@ -75,7 +75,59 @@ seja. A consequência depende do papel:
 
 ## 3. Mecânica: as regras
 
-(a construir)
+### Mínimo do protótipo (proposta da IA, 19/nov, para o autor cortar)
+
+Aprovado pelo autor: três tipos de papel, duas pressões vivas (população e
+Senado), economia só como orçamento, sem juízes nem países de fora. Os
+números são para começar e se ajustam jogando.
+
+**Peças**
+- **3 pops:** trabalhadores, classe média, ricos. Cada um tem renda e
+  satisfação com o governo.
+- **2 grupos:** sindicato (sai dos trabalhadores) e empresários (sai dos
+  ricos). A força de cada um é a conta de quantas pessoas e quanta riqueza
+  (decisão 003).
+- **A máquina:** força (quão bem cumpre). A lei de gasto entrega só a parte
+  que a força permite; o resto se perde no caminho (decisões 004 e 005).
+- **Orçamento:** receita dos impostos menos o gasto das leis. Rombo vira
+  dívida e inflação, e a inflação come a renda dos pops.
+- **Senado:** cadeiras divididas entre o partido do jogador, aliados e
+  oposição. Vota as leis.
+
+**3 leis, cada uma com quem ganha e quem perde (decisão 006)**
+- **Imposto sobre os ricos:** mais receita; os ricos perdem renda e os
+  empresários se irritam.
+- **Verba da saúde:** gasto que melhora a vida dos trabalhadores e da classe
+  média, na medida da força da máquina.
+- **Concurso público:** a força da máquina sobe devagar; os aliados perdem
+  os cargos que trocavam por apoio, e o Senado fica menos favorável.
+
+**A mesa: até 3 papéis por turno; papel não atendido vence no fim do turno**
+- **Sanção ou veto:** o Senado aprovou uma lei; se o jogador ignora, ela
+  passa.
+- **Pedido de aliado:** um cargo ou uma verba; atender custa orçamento (ou é
+  impossível com o concurso em vigor); ignorar faz o aliado votar contra.
+- **Pedido da população:** um grupo pede uma lei; ignorar baixa a
+  satisfação de quem pediu.
+
+**Começo, eleição e fim**
+- **Promessa:** no começo, o jogador promete um número em um índice (ex.:
+  renda dos trabalhadores, rombo zerado).
+- **Eleição** a cada mandato: cada pop vota pela satisfação e pela promessa
+  cumprida. O termostato puxa a opinião contra a direção do governo, e o
+  partido no governo sofre desgaste (decisão 006).
+- **Trindade:** chapa pura ou com vice de um aliado (o aliado dá mais
+  cadeiras no Senado, mas o vice não é do partido). Perde quem fica sem
+  presidente e sem vice (decisão 006).
+
+**O turno:** relatório (jornal, índices que mudaram, o que o Senado
+decidiu) → leis → mesa → passar o turno.
+
+**O que o protótipo testa**
+- A mesa com limite, mais o papel que vence, dá peso ou só cansa?
+- Promessas diferentes pedem leis diferentes?
+- Dá para se manter no poder sem cumprir a promessa?
+- O jogador entende por que o número mudou?
 
 ## Ideia, decisões e premissas
 
