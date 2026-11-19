@@ -14,6 +14,11 @@ BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
 rights, taxation, and politics. American Economic Review, Nashville, v. 99,
 n. 4, p. 1218-1244, 2009.
 
+BRASIL. [Constituição (1988)]. Constituição da República Federativa do
+Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em:
+https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso
+em: 19 nov. 2026.
+
 DORNBUSCH, Rudiger; EDWARDS, Sebastian (org.). The macroeconomics of
 populism in Latin America. Chicago: University of Chicago Press, 1991.
 
