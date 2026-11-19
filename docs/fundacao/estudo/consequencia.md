@@ -102,11 +102,12 @@ contrária ao pilar 1.
 
 ## Perguntas para o design
 
-Nenhuma decide nada; ficam para o autor.
+Respondidas pelo autor em 18/nov; as respostas e o que mudou depois da
+discussão estão na decisão `../decisoes/005-mostrar-a-consequencia.md`.
 
 - O caminho da lei (lei, máquina, peças, índice) se mostra como fio, como
   explicação em camadas, ou dos dois jeitos?
 - O jogo prevê antes de agir, ou o jogador descobre depois?
 - Como mostrar o atraso para o jogador não ligar o efeito à coisa errada?
-- A cor quer dizer "sobe e desce" ou "bom e ruim"?
+- A cor quer dizer "sobe e desce" ou "bom e ruim"? (pesquisa pendente)
 - Como mostrar que a lei não chegou como foi escrita, e por quê?
