@@ -27,6 +27,9 @@ century. Ithaca: Cornell University Press, 2004.
 FUKUYAMA, Francis. What is governance? Governance, [S. l.], v. 26, n. 3,
 p. 347-368, 2013.
 
+FULLERTON, Tracy. Game design workshop: a playcentric approach to creating
+innovative games. 4. ed. Boca Raton: CRC Press, 2019.
+
 GAME DEVELOPER. GDC 2012: Sid Meier on how to see games as sets of
 interesting decisions. [S. l.], 2012. Disponível em:
 https://gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions.
@@ -226,6 +229,13 @@ conversation with Will Wright. Game Studies, [S. l.], v. 2, n. 1, 2002.
 Disponível em: https://www.gamestudies.org/0102/pearce. Acesso em: 18 nov.
 2026.
 
+PETRILLO, Fábio et al. What went wrong? A survey of problems in game
+development. Computers in Entertainment, [S. l.], v. 7, n. 1, 2009.
+
+POLITOWSKI, Cristiano et al. Game industry problems: an extensive analysis
+of the gray literature. Information and Software Technology, [S. l.],
+v. 134, 2021. DOI: 10.1016/j.infsof.2021.106538.
+
 POSITECH GAMES. Democracy 4: modding policies. [2020b?]. Disponível em:
 https://positech.co.uk/democracy4/mod_policies.html. Acesso em: 18 nov.
 2026.
@@ -338,3 +348,7 @@ p. 981-1000, 1995.
 WLEZIEN, Christopher; SOROKA, Stuart N. Political institutions and the
 opinion-policy link. West European Politics, [S. l.], v. 35, n. 6,
 p. 1407-1432, 2012.
+
+ZIMMERMAN, Eric. Play as research: the iterative design process. In:
+LAUREL, Brenda (org.). Design research: methods and perspectives.
+Cambridge: MIT Press, 2003. p. 176-184.

@@ -32,10 +32,14 @@ fontes crescem junto com as três.
    - [x] Como os jogos mostram a consequência ao jogador (pilar 1); aqui
      entra o caminho da lei pelas peças
    - [x] Como os jogos evitam o caminho que ganha de todos (pilar 3)
-   - [ ] Pendente: que cor usar quando a cor não diz bom nem ruim (decisão 005)
+   - [ ] Guardado para a tela: que cor usar quando a cor não diz bom nem ruim
+     (decisão 005)
    - [x] MDA: como ligar a sensação de um pilar à regra que a produz
-   - [ ] O jogo que ensina pelas regras (o brinde)
-3. Design: uma mecânica por arquivo, depois do estudo.
+   - [ ] Guardado: o jogo que ensina pelas regras (o brinde)
+3. Design: uma mecânica por arquivo, no formato MDA. Primeiro o ciclo
+   central de um turno (lei, máquina, pops, grupos, política, eleição e
+   trindade), e logo depois um protótipo pequeno desse ciclo, jogado pelo
+   autor com perfis opostos.
 4. Técnico: depois do design.
 5. Triagem do acervo: junto com o design, item por item.
 6. Só então o código volta.
@@ -55,6 +59,11 @@ fontes crescem junto com as três.
 7. **O conhecimento é nosso, para montar o ambiente.** Época, dados reais e
    outros jogos servem para criarmos o ambiente em que o jogo roda; não viram
    resultado escrito. O carro não sabe o que é asfalto, mas sem ele não anda.
-8. **Nada se apaga.** O que existia fica onde está.
+8. **Nada se apaga.**
+9. **Nenhum documento novo abre antes de o anterior virar teste jogado**
+   (19/nov). Adaptação da IA do conselho de não deixar o desenho correr na
+   frente do teste (ZIMMERMAN, 2003; FULLERTON, 2019); os relatos de
+   projetos mostram que os problemas mais comuns são escopo e recurso que
+   entra a mais (PETRILLO et al., 2009; POLITOWSKI et al., 2021). O que existia fica onde está.
 
 Fonte da separação por tipo de pergunta: Diátaxis (ver `fontes.md`).
