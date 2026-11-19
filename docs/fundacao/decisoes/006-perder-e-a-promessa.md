@@ -43,6 +43,13 @@ fracasso, com fonte, e o resultado está abaixo.
    - dá para manter a trindade sem cumprir promessa nenhuma, só com lei
      popular? Se der, há caminho dominante.
 
+7. **O freio é só do mundo** (19/nov). Nenhuma regra nossa pesa sobre quem
+   está na frente: o freio vem do termostato, do desgaste de quem governa e
+   dos grupos que perdem. Imposto sobre o rico é lei que o jogador escolhe,
+   não regra do jogo. O equilíbrio fica em como as peças (os pops) recebem a
+   informação. Motivo do autor: as regras seguem o realismo, e mexer nelas
+   para equilibrar poderia enviesar.
+
 ## Consequências
 Fica mais fácil: o fracasso é claro e cabe na política real; a promessa dá
 objetivo sem menu; o desgaste do partido atravessa os mandatos, então a
