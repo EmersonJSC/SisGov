@@ -4,6 +4,9 @@ Toda fonte usada na fundação, em ABNT, em ordem alfabética. Os outros
 arquivos apontam para cá pelo sobrenome e o ano. Data entre colchetes com
 interrogação é provável, não confirmada.
 
+ADAMS, Ernest; DORMANS, Joris. Game mechanics: advanced game design.
+Berkeley: New Riders, 2012.
+
 BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
 rights, taxation, and politics. American Economic Review, Nashville, v. 99,
 n. 4, p. 1218-1244, 2009.
@@ -17,6 +20,11 @@ century. Ithaca: Cornell University Press, 2004.
 
 FUKUYAMA, Francis. What is governance? Governance, [S. l.], v. 26, n. 3,
 p. 347-368, 2013.
+
+GAME DEVELOPER. GDC 2012: Sid Meier on how to see games as sets of
+interesting decisions. [S. l.], 2012. Disponível em:
+https://gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions.
+Acesso em: 18 nov. 2026.
 
 GAMEPRESSURE. Crusader Kings 3: vassals. [S. l.], [2020?]. Disponível em:
 https://www.gamepressure.com/crusader-kings-3/vassals/z0f0fd. Acesso em:
@@ -43,6 +51,11 @@ Acesso em: 18 nov. 2026.
 IKENBERRY, G. John. The end of liberal international order? International
 Affairs, Oxford, v. 94, n. 1, p. 7-23, 2018.
 
+JOHNSON, Soren. GD column 17: water finds a crack. Designer Notes,
+[2011?]. Disponível em:
+https://www.designer-notes.com/game-developer-column-17-water-finds-a-crack/.
+Acesso em: 18 nov. 2026.
+
 KERNELL, Samuel et al. The logic of American politics. Thousand Oaks:
 SAGE, [2019?]. Cap. 8: The bureaucracy. Resumo disponível em:
 https://edge.sagepub.com/kernell8e/student-resources/chapter-8/chapter-summaries.
@@ -60,9 +73,18 @@ MEARSHEIMER, John J. Bound to fail: the rise and fall of the liberal
 international order. International Security, Cambridge, v. 43, n. 4,
 p. 7-50, 2019.
 
+MEIER, Sid. Interesting decisions. In: GAME DEVELOPERS CONFERENCE, 2012,
+San Francisco. Palestra. Disponível em: https://gdcvault.com/play/1015756/Interesting.
+Acesso em: 18 nov. 2026.
+
 MORRISSETTE, Jason J. Glory to Arstotzka: morality, rationality, and the
 iron cage of bureaucracy in Papers, Please. Game Studies, [S. l.], v. 17,
 n. 1, 2017. Disponível em: https://gamestudies.org/1701/articles/morrissette.
+Acesso em: 18 nov. 2026.
+
+NINTENDO EUROPEAN RESEARCH AND DEVELOPMENT. Strength has more than one
+dimension. [S. l.], 2014. Disponível em:
+https://www.nerd.nintendo.com/2014/09/01/Strength-has-more-than-one-dimension.html.
 Acesso em: 18 nov. 2026.
 
 NYGARD, Michael. Documenting architecture decisions. Cognitect, 15 nov.
@@ -115,6 +137,11 @@ Paradox Interactive Forums, [2022d?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-61-data-visualization.1546730/.
 Acesso em: 18 nov. 2026.
 
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #64: Post Release Plans.
+Paradox Interactive, [2022e?]. Disponível em:
+https://paradoxinteractive.com/games/victoria-3/news/victoria-3-dev-diary-64-Post-Release-Plans.
+Acesso em: 18 nov. 2026.
+
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #65: Patch 1.1, part 1.
 Paradox Interactive Forums, [2023a?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-65-patch-1-1-part-1.1556237/.
@@ -156,6 +183,10 @@ complex politics sim. [S. l.], [2013?]. Disponível em:
 https://pcgamer.com/democracy-3-hands-on-losing-elections-with-land-mines-in-a-complex-politics-sim.
 Acesso em: 18 nov. 2026.
 
+PC GAMER. Victoria 3 designer on why communism is OP: "We just implemented
+the mechanics the way we understood them". [S. l.], [2022?]. Disponível em:
+https://pcgamer.com/victoria-3-communism-op. Acesso em: 18 nov. 2026.
+
 PEARCE, Celia. Sims, BattleBots, cellular automata God and Go: a
 conversation with Will Wright. Game Studies, [S. l.], v. 2, n. 1, 2002.
 Disponível em: https://www.gamestudies.org/0102/pearce. Acesso em: 18 nov.
@@ -187,6 +218,21 @@ em: https://primagames.com/eguides/tropico-4-eguide/walkthrough. Acesso em:
 
 PROCIDA, Daniele. Diátaxis: a systematic approach to technical documentation
 authoring. Disponível em: https://diataxis.fr. Acesso em: 18 nov. 2026.
+
+SCANLINES. The grand strategy game that rationalises tyranny. [S. l.],
+[2023?]. Disponível em:
+https://scanlines.substack.com/p/the-grand-strategy-game-that-rationalises.
+Acesso em: 18 nov. 2026.
+
+SIRLIN, David. Balancing multiplayer games, part 2: viable options.
+Sirlin.net, [2009a?]. Disponível em:
+https://www.sirlin.net/articles/balancing-multiplayer-games-part-2-viable-options.
+Acesso em: 18 nov. 2026.
+
+SIRLIN, David. Balancing multiplayer games, part 4: intuition. Sirlin.net,
+[2009b?]. Disponível em:
+https://www.sirlin.net/articles/balancing-multiplayer-games-part-4-intuition.
+Acesso em: 18 nov. 2026.
 
 SOFTPEDIA. Democracy 3 exclusive interview: politics done right. [S. l.],
 [2013?]. Disponível em:
@@ -234,3 +280,11 @@ https://en.wikipedia.org/wiki/Rebel_Inc._(video_game). Acesso em: 18 nov.
 WIKIPEDIA. Suzerain (video game). [2026b]. Disponível em:
 https://en.wikipedia.org/wiki/Suzerain_(video_game). Acesso em: 18 nov.
 2026.
+
+WLEZIEN, Christopher. The public as thermostat: dynamics of preferences
+for spending. American Journal of Political Science, [S. l.], v. 39, n. 4,
+p. 981-1000, 1995.
+
+WLEZIEN, Christopher; SOROKA, Stuart N. Political institutions and the
+opinion-policy link. West European Politics, [S. l.], v. 35, n. 6,
+p. 1407-1432, 2012.

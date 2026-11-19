@@ -31,7 +31,7 @@ fontes crescem junto com as três.
    - [x] Jogos que simulam a máquina pública por dentro (pilar 4)
    - [x] Como os jogos mostram a consequência ao jogador (pilar 1); aqui
      entra o caminho da lei pelas peças
-   - [ ] Como os jogos evitam o caminho que ganha de todos (pilar 3)
+   - [x] Como os jogos evitam o caminho que ganha de todos (pilar 3)
    - [ ] Pendente: que cor usar quando a cor não diz bom nem ruim (decisão 005)
    - [ ] MDA: como ligar a sensação de um pilar à regra que a produz
    - [ ] O jogo que ensina pelas regras (o brinde)
