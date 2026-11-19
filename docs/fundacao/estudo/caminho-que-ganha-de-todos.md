@@ -82,6 +82,27 @@ parecido, o cansaço com quem está há muito tempo no governo (HARRIS, 2021).
 - **Países parecidos.** Um crítico disse que, com tanta profundidade nos
   sistemas, os países acabam parecidos de jogar (SCANLINES, [2023?]).
 
+## Parte 4. Por que o presidente não governa só com lei popular
+
+Pergunta do autor (19/nov). Três freios aparecem nas fontes:
+
+- **O dinheiro acaba.** O ciclo do populismo econômico na América Latina tem
+  fases parecidas em vários países: euforia (gasto alto, salário e emprego
+  sobem, inflação quieta), gargalos (inflação sobe, controle de preço e de
+  câmbio, rombo cresce), inflação alta e fuga de capital, e colapso. No fim,
+  o salário real fica menor do que no começo (DORNBUSCH; EDWARDS, 1991).
+- **Quem pode vetar.** Quanto mais atores precisam concordar para mudar uma
+  lei, e quanto mais distantes eles pensam, mais difícil é mudar
+  (TSEBELIS, 2002). Há quem conteste: mais atores nem sempre travam, se
+  concordarem na direção (SCARTASCINI; STEIN, [2009?]).
+- **O ciclo eleitoral existe, mas é fraco.** A ideia é que governos aquecem
+  a economia antes da eleição (NORDHAUS, 1975). Em 18 países ricos, o efeito
+  no emprego e no crescimento não se confirmou, mas a inflação sobe depois
+  da eleição (ALESINA; ROUBINI, 1992).
+
+A conta chega, mas pode chegar depois da eleição. Por isso o presidente às
+vezes consegue, por um tempo.
+
 ## O que isto mostra
 
 1. **O caminho dominante nasce da teoria dentro do jogo.** No Victoria 3, o
@@ -104,12 +125,17 @@ parecido, o cansaço com quem está há muito tempo no governo (HARRIS, 2021).
 
 ## Perguntas para o design
 
-Nenhuma decide nada; ficam para o autor.
+Nenhuma decide nada; ficam para o autor. Respondidas em 19/nov; resultado na decisão `../decisoes/006-perder-e-a-promessa.md`.
 
 - Toda lei precisa de um custo, mesmo a que a realidade diz ser boa?
+  - inicialmente não, mas caso elas quebrem de mais o jogo, podemos criar debufs para equilibrar o jogo, ou, ate mesmo aparecer agentes interessados a derrubar essas leis.
 - O termostato da opinião entra no jogo? Em que temas?
+  - Sim, não entendi o "em quais temas"
 - Quem está na frente (um grupo, um partido) sofre um freio? Qual, e quão
   rápido?
+  - Sim, pode ser ate mesmo o termostrato,um grupo no poder a muito tempo tem dificuldade de reeleger, seja você ou o senado. 
 - Como evitar que o modelo siga uma teoria econômica só?
+  - Mecanicas no jogo, aumentar a desaprovação publica, leis que são MUITO boas são CARAS. Seguir um caminho unico, e CARO.
 - Como testar se há caminho dominante antes de lançar? (jogar com perfis
   opostos, deixar uma IA otimizar, ouvir os jogadores)
+  - Ambos, primeiro jogar eu mesmo com perfis opostos, apos ia deixar a ia jogar inumeras partidas, e liberar um beta para o publico.

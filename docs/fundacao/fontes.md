@@ -7,9 +7,15 @@ interrogação é provável, não confirmada.
 ADAMS, Ernest; DORMANS, Joris. Game mechanics: advanced game design.
 Berkeley: New Riders, 2012.
 
+ALESINA, Alberto; ROUBINI, Nouriel. Political cycles in OECD economies.
+Review of Economic Studies, [S. l.], v. 59, n. 4, p. 663-688, 1992.
+
 BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
 rights, taxation, and politics. American Economic Review, Nashville, v. 99,
 n. 4, p. 1218-1244, 2009.
+
+DORNBUSCH, Rudiger; EDWARDS, Sebastian (org.). The macroeconomics of
+populism in Latin America. Chicago: University of Chicago Press, 1991.
 
 EVANS, Peter; RAUCH, James E. Bureaucracy and growth: a cross-national
 analysis of the effects of "Weberian" state structures on economic growth.
@@ -42,6 +48,12 @@ Acesso em: 18 nov. 2026.
 GAMEPRETTY. Democracy 4: basic gameplay guide. [S. l.], [2020?]. Disponível
 em: https://gamepretty.com/democracy-4-basic-gameplay-guide/. Acesso em:
 18 nov. 2026.
+
+GEDDES, Barbara. Politician's dilemma: building state capacity in Latin
+America. Berkeley: University of California Press, 1994.
+
+GRINDLE, Merilee S. Jobs for the boys: patronage and the state in
+comparative perspective. Cambridge: Harvard University Press, 2012.
 
 HARRIS, Cliff. Protest votes in Democracy 4: final piece of the puzzle?
 Positech Games, 25 out. 2021. Disponível em:
@@ -82,10 +94,18 @@ iron cage of bureaucracy in Papers, Please. Game Studies, [S. l.], v. 17,
 n. 1, 2017. Disponível em: https://gamestudies.org/1701/articles/morrissette.
 Acesso em: 18 nov. 2026.
 
+NANNESTAD, Peter; PALDAM, Martin. The cost of ruling: a foundation stone
+for two theories. Aarhus: Department of Economics, 1999. (Working Paper
+99-9). Disponível em: https://repec.econ.au.dk/repec/afn/wp/99/wp99_9.pdf.
+Acesso em: 19 nov. 2026.
+
 NINTENDO EUROPEAN RESEARCH AND DEVELOPMENT. Strength has more than one
 dimension. [S. l.], 2014. Disponível em:
 https://www.nerd.nintendo.com/2014/09/01/Strength-has-more-than-one-dimension.html.
 Acesso em: 18 nov. 2026.
+
+NORDHAUS, William D. The political business cycle. Review of Economic
+Studies, [S. l.], v. 42, n. 2, p. 169-190, 1975.
 
 NYGARD, Michael. Documenting architecture decisions. Cognitect, 15 nov.
 2011. Disponível em:
@@ -96,6 +116,11 @@ PARADOX DEVELOPMENT STUDIO. Dev Diary #45: Elections. Paradox Interactive
 Forums, [2022b?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/dev-diary-45-elections.1523316/.
 Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Dev Diary #52: Player Objectives. Paradox
+Interactive, [2022f?]. Disponível em:
+https://www.paradoxinteractive.com/games/victoria-3/news/dev-diary-52-player-objectives.
+Acesso em: 19 nov. 2026.
 
 PARADOX DEVELOPMENT STUDIO. Dev Diary #57: The Journey So Far. Paradox
 Interactive, [2022a?]. Disponível em:
@@ -224,6 +249,12 @@ SCANLINES. The grand strategy game that rationalises tyranny. [S. l.],
 https://scanlines.substack.com/p/the-grand-strategy-game-that-rationalises.
 Acesso em: 18 nov. 2026.
 
+SCARTASCINI, Carlos; STEIN, Ernesto. Veto players, intertemporal
+interactions and policy adaptability: how do political institutions work?
+Washington: Inter-American Development Bank, [2009?]. Disponível em:
+https://publications.iadb.org/publications/english/document/Veto-Players-Intertemporal-Interactions-and-Policy-Adaptability-How-Do-Political-Institutions-Work.pdf.
+Acesso em: 19 nov. 2026.
+
 SIRLIN, David. Balancing multiplayer games, part 2: viable options.
 Sirlin.net, [2009a?]. Disponível em:
 https://www.sirlin.net/articles/balancing-multiplayer-games-part-2-viable-options.
@@ -268,6 +299,9 @@ Sebastopol: O'Reilly, 2013b.
 SYLVESTER, Tynan. The simulation dream. Game Developer, [2013a?].
 Disponível em: https://gamedeveloper.com/design/the-simulation-dream.
 Acesso em: 18 nov. 2026.
+
+TSEBELIS, George. Veto players: how political institutions work.
+Princeton: Princeton University Press, 2002.
 
 WIKIPEDIA. Democracy (video game). [2026a]. Disponível em:
 https://en.wikipedia.org/wiki/Democracy_(video_game). Acesso em: 18 nov.
