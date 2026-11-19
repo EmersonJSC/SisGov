@@ -32,6 +32,10 @@ interesting decisions. [S. l.], 2012. Disponível em:
 https://gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions.
 Acesso em: 18 nov. 2026.
 
+GAME DEVELOPER. Revisiting the MDA framework. [S. l.], [2016?]. Disponível
+em: https://www.gamedeveloper.com/design/revisiting-the-mda-framework.
+Acesso em: 19 nov. 2026.
+
 GAMEPRESSURE. Crusader Kings 3: vassals. [S. l.], [2020?]. Disponível em:
 https://www.gamepressure.com/crusader-kings-3/vassals/z0f0fd. Acesso em:
 18 nov. 2026.
@@ -59,6 +63,11 @@ HARRIS, Cliff. Protest votes in Democracy 4: final piece of the puzzle?
 Positech Games, 25 out. 2021. Disponível em:
 https://positech.co.uk/cliffsblog/2021/10/25/protest-votes-in-democracy-4-final-piece-of-the-puzzle.
 Acesso em: 18 nov. 2026.
+
+HUNICKE, Robin; LEBLANC, Marc; ZUBEK, Robert. MDA: a formal approach to
+game design and game research. In: AAAI WORKSHOP ON CHALLENGES IN GAME AI,
+2004, San Jose. Proceedings [...]. Disponível em:
+https://users.cs.northwestern.edu/~hunicke/MDA.pdf. Acesso em: 19 nov. 2026.
 
 IKENBERRY, G. John. The end of liberal international order? International
 Affairs, Oxford, v. 94, n. 1, p. 7-23, 2018.
@@ -303,9 +312,16 @@ Acesso em: 18 nov. 2026.
 TSEBELIS, George. Veto players: how political institutions work.
 Princeton: Princeton University Press, 2002.
 
+WALK, Wolfgang; GÖRLICH, Daniel; BARRETT, Mark. Design, Dynamics,
+Experience (DDE): an advancement of the MDA framework for game design. In:
+Game dynamics. Cham: Springer, 2017. DOI: 10.1007/978-3-319-53088-8_3.
+
 WIKIPEDIA. Democracy (video game). [2026a]. Disponível em:
 https://en.wikipedia.org/wiki/Democracy_(video_game). Acesso em: 18 nov.
 2026.
+
+WIKIPEDIA. MDA framework. [2026d]. Disponível em:
+https://en.wikipedia.org/wiki/MDA_framework. Acesso em: 19 nov. 2026.
 
 WIKIPEDIA. Rebel Inc. (video game). [2026c]. Disponível em:
 https://en.wikipedia.org/wiki/Rebel_Inc._(video_game). Acesso em: 18 nov.

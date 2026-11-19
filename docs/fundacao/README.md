@@ -33,7 +33,7 @@ fontes crescem junto com as três.
      entra o caminho da lei pelas peças
    - [x] Como os jogos evitam o caminho que ganha de todos (pilar 3)
    - [ ] Pendente: que cor usar quando a cor não diz bom nem ruim (decisão 005)
-   - [ ] MDA: como ligar a sensação de um pilar à regra que a produz
+   - [x] MDA: como ligar a sensação de um pilar à regra que a produz
    - [ ] O jogo que ensina pelas regras (o brinde)
 3. Design: uma mecânica por arquivo, depois do estudo.
 4. Técnico: depois do design.
