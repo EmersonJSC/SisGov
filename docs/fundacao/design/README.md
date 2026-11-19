@@ -6,13 +6,30 @@ sem número de balanceamento.
 Começa pelo jogo inteiro (o que é, para quem, o que se sente: os pilares) e
 desce para uma mecânica por arquivo.
 
-Cada mecânica responde:
-- o que o jogador vê e decide;
-- de que peças sai (pop, região, grupo, verba, lei);
-- como cada índice é calculado e de quê;
-- o que ela empurra nas outras;
-- de onde vem a ideia (aponta para `../estudo/`);
-- que decisão a fechou (aponta para `../decisoes/`).
+## O formato de cada arquivo de mecânica
 
-Nada escrito ainda. O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
+Segue o MDA (`../estudo/mda.md`), começando pela sensação, como o próprio
+modelo pede (decidido em 19/nov):
+
+1. **Estética: o que o jogador sente.**
+   - Qual sensação a mecânica quer provocar (as oito do MDA servem de
+     vocabulário: desafio, descoberta, expressão, fantasia, narrativa…).
+   - A qual pilar da visão ela serve.
+2. **Dinâmica: o que acontece quando ela roda.**
+   - O que o jogador vê e decide, turno após turno.
+   - O que ela empurra nas outras mecânicas, e os laços que reforçam ou
+     freiam.
+   - Como a consequência aparece (decisão 005).
+3. **Mecânica: as regras.**
+   - De que peças sai (pop, região, grupo, verba, lei, máquina).
+   - Como cada índice é calculado e de quê.
+   - O custo e quem perde (decisão 006).
+
+No fim de cada arquivo:
+- de onde vem a ideia (aponta para `../estudo/`);
+- que decisão a fechou (aponta para `../decisoes/`);
+- premissas: onde a mecânica escolhe uma teoria entre outras (vai para o
+  registro de premissas, decisão 006).
+
+Só a visão está escrita (`visao.md`). O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
 triagem.
