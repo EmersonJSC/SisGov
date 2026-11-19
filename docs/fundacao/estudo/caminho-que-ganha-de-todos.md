@@ -95,7 +95,8 @@ Pergunta do autor (19/nov). Três freios aparecem nas fontes:
   lei, e quanto mais distantes eles pensam, mais difícil é mudar
   (TSEBELIS, 2002). Há quem conteste: mais atores nem sempre travam, se
   concordarem na direção (SCARTASCINI; STEIN, [2009?]).
-- **O ciclo eleitoral existe, mas é fraco.** A ideia é que governos aquecem
+- **O ciclo eleitoral existe, mas é fraco** (acréscimo da IA, não veio da
+  conversa; o autor pediu para manter). A ideia é que governos aquecem
   a economia antes da eleição (NORDHAUS, 1975). Em 18 países ricos, o efeito
   no emprego e no crescimento não se confirmou, mas a inflação sobe depois
   da eleição (ALESINA; ROUBINI, 1992).

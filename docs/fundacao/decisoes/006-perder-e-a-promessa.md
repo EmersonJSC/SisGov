@@ -24,12 +24,15 @@ fracasso, com fonte, e o resultado está abaixo.
    depois de testar. O registro de premissas (no documento técnico) diz qual
    teoria o modelo assume onde os economistas discordam, com fontes dos dois
    lados.
-4. **O jogador é o partido.** Perde quando o partido perde a maioria da
-   trindade: líder do partido, presidente e vice. O líder é sempre do
-   partido; então o jogo acaba quando presidente e vice são de outros
-   partidos. Se o presidente morre ou sofre impeachment e o vice é do
-   partido, o jogo segue. Pôr o vice de outro partido para ganhar a eleição
-   é um risco (Brasil, 2016). Jogar depois de perder fica para uma DLC.
+4. **O jogador é o partido.** A trindade é o líder do partido, o presidente
+   e o vice. O líder pode ser trocado ou expulso por briga interna, mas
+   continua sendo do partido; o que ele não tem por conta própria é a posição
+   de líder do partido eleito. Ela depende de o presidente ou o vice ser do
+   partido. Quando presidente e vice são de outros partidos, o partido deixa
+   de ser o partido eleito e o jogo acaba. Se o presidente morre ou sofre
+   impeachment e o vice é do partido, o jogo segue. Pôr o vice de outro
+   partido para ganhar a eleição é um risco (Brasil, 2016). Jogar depois de
+   perder fica para uma DLC.
 5. **Não há objetivo de menu.** O jogo começa com uma promessa de campanha,
    com números em alguns índices. O objetivo nasce da escolha do jogador.
 6. **Teste do caminho dominante:** primeiro o autor joga com perfis opostos,
