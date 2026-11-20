@@ -24,15 +24,13 @@ pela IA; o autor não mudou nenhuma.
 | 2.6 Grupos de interesse | mínimo, poucos grupos | A força dos grupos é o centro da decisão 003. Radicais e lealistas ficam para depois. |
 | 2.7 Organizações | depois | |
 | 2.8 Saída e voz | depois | |
-| 2.9 Território | mínimo, poucos estados | "Um país com poucos estados" (autor, 20/nov). Cuidado da IA: estado só vale se for diferente (ver em aberto). |
+| 2.9 Território | mínimo, poucos estados | "Um país com poucos estados" (autor, 20/nov). Cada estado tem a sua mistura de setores e de pops (estado do petróleo, do agro, industrial), para o choque da economia bater num lugar e não no outro (proposta da IA, aceita). |
 
 ## Em aberto
 
-1. **O que faz um estado diferente do outro?** Cuidado da IA: estados
-   iguais são só enfeite e custam caro (todo pop dividido, todo voto
-   contado por estado). Proposta: cada estado tem a sua mistura de setores
-   e de pops, para que o choque da economia (o petróleo cai) bata num lugar
-   e não no outro.
+1. **Para o bloco da política:** senadores saindo dos estados (como os
+   três por estado no Brasil), para a crise de um estado virar voto no
+   Senado. Ideia da IA; o autor achou melhor.
 2. **Mais eixos na bússola?** O autor perguntou (20/nov). Cuidado da IA:
    cada eixo pede posição em toda lei, pop e grupo, e a bússola não aparece
    na tela, então mais eixos tornam o porquê mais difícil de ver. Proposta:

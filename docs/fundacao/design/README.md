@@ -38,7 +38,7 @@ O que a primeira versão terá, bloco por bloco (20/nov). O que não está aqui
 
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
-- [~] Sociedade (`sociedade.md`): mínimo marcado; falta o território
+- [x] Sociedade (`sociedade.md`): mínimo fechado
 - [ ] Leis e máquina pública (Parte 4 do GDD antigo)
 - [ ] Política (Parte 5 do GDD antigo)
 - [ ] Mídia, mundo e eventos (Partes 6, 7 e 9 do GDD antigo)
