@@ -24,12 +24,22 @@ pela IA; o autor não mudou nenhuma.
 | 2.6 Grupos de interesse | mínimo, poucos grupos | A força dos grupos é o centro da decisão 003. Radicais e lealistas ficam para depois. |
 | 2.7 Organizações | depois | |
 | 2.8 Saída e voz | depois | |
-| 2.9 Território | em aberto | Um país sem estados, ou as regiões já entram? |
+| 2.9 Território | mínimo, poucos estados | "Um país com poucos estados" (autor, 20/nov). Cuidado da IA: estado só vale se for diferente (ver em aberto). |
 
 ## Em aberto
 
-1. **Território:** regiões no mínimo ou depois.
-2. **O eixo social precisa de lei** (cuidado da IA): ele só faz efeito se
+1. **O que faz um estado diferente do outro?** Cuidado da IA: estados
+   iguais são só enfeite e custam caro (todo pop dividido, todo voto
+   contado por estado). Proposta: cada estado tem a sua mistura de setores
+   e de pops, para que o choque da economia (o petróleo cai) bata num lugar
+   e não no outro.
+2. **Mais eixos na bússola?** O autor perguntou (20/nov). Cuidado da IA:
+   cada eixo pede posição em toda lei, pop e grupo, e a bússola não aparece
+   na tela, então mais eixos tornam o porquê mais difícil de ver. Proposta:
+   dois eixos no mínimo; um eixo novo só entra quando aparecer um conflito
+   real que os dois não conseguem mostrar. A decisão 004 já deixou outros
+   eixos de orientação em aberto.
+3. **O eixo social precisa de lei** (cuidado da IA): ele só faz efeito se
    houver no mínimo leis com posição social (drogas, armas, meio ambiente,
    costumes). Sem elas, o eixo existe e não mexe em nada. Decide-se no
    bloco das leis.
