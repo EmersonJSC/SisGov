@@ -218,6 +218,16 @@ previsão e o jornal das contas entram no design como caminho de mostrar a
 consequência (decisão 005 confirmada no teste). Em aberto: a previsão que
 erra por olhar só o efeito direto (o caso do concurso).
 
+### Fim do protótipo (19/nov)
+
+O protótipo para na segunda volta. Ele testou o básico da primeira parte do
+jogo (lei → pops → política → eleição), e isso foi respondido: a mesa pesa
+enquanto há coisa nova, e o jogador entende o porquê quando a lei mostra
+onde mexe. O cansaço que sobrou ("o mundo para") não se resolve aqui: a
+economia é outra parte do jogo, maior, com desenho próprio (palavras do
+autor). Uma terceira volta foi proposta pela IA e descartada: seria fazer o
+jogo dentro de um código descartável.
+
 ## Ideia, decisões e premissas
 
 - Ideia: visão (`visao.md`), estudos do Victoria 3, do Democracy 4 e da
