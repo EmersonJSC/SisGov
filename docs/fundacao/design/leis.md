@@ -15,14 +15,15 @@ sociedade (`sociedade.md`) são o que ela mexe.
    do autor). A verba do GDD antigo é o **tamanho** da decisão 004; a
    capacidade é a **força**; "a sobra de verba vira corrupção" é uma das
    quatro causas de a lei se perder.
-3. **Quantas leis no mínimo: 25** (autor, meio-termo). A IA propôs um
+3. **Quantas leis no mínimo: pelo menos 50** (autor; primeiro pediu 25 como
+   meio-termo, depois subiu para um mínimo funcional, não super mínimo). A IA propôs um
    critério, não um número: cada peça do mínimo (economia, sociedade,
    máquina, os dois eixos da bússola) tem pelo menos uma lei puxando para
-   cada lado, e a conta deu umas 14. O autor pediu 25. O critério continua
+   cada lado, e a conta deu umas 14. O critério continua
    valendo como teste: todo número na tela tem lei que mexe nele, e toda
    lei mexe em algo na tela (senão é botão morto).
-4. **As 25 saem das leis que já existem** (autor). O acervo tem 513 leis;
-   as outras ficam guardadas. As 25 são corrigidas, e esse é o processo:
+4. **As leis saem das que já existem** (autor). O acervo tem 513 leis;
+   as outras ficam guardadas. As escolhidas são corrigidas, e esse é o processo:
    pôr leis, mexer nas mecânicas, jogar; deu certo, repete e evolui.
    Corrigir quer dizer refazer o efeito: as leis antigas mexem direto no
    índice ("efeitos" com índice e força), o que o ponto 1 tira. Fica o que
@@ -61,7 +62,7 @@ pela IA.
 
 ## Para o passo técnico (bloco fechado em 20/nov)
 
-1. **Quais 25.** Escolhidas do acervo com o autor, quando o código voltar:
+1. **Quais 50.** Escolhidas do acervo com o autor, quando o código voltar:
    dependem do que os outros blocos põem no mínimo (a política pode pedir
    leis dos poderes).
 2. **Até onde vai a régua.** O autor quer que toda lei vá ao extremo (o

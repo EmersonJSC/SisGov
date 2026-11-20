@@ -1,7 +1,8 @@
 # Design
 
-O que o SisGov é e como cada parte funciona, para quem joga. Sem código e
-sem número de balanceamento.
+O que o SisGov é e como cada parte funciona, para quem joga. Sem código.
+Número só de partida, marcado "a ajustar no teste": o papel diz como
+funciona; se está equilibrado, só jogando (autor, 20/nov).
 
 Começa pelo jogo inteiro (o que é, para quem, o que se sente: os pilares) e
 desce para uma mecânica por arquivo.
@@ -34,7 +35,14 @@ No fim de cada arquivo:
 ## O mínimo jogável
 
 O que a primeira versão terá, bloco por bloco (20/nov). O que não está aqui
-é "depois".
+é "depois", guardado para organizar no futuro.
+
+Um mínimo funcional, não super mínimo: pelo menos 50 leis e as instituições
+delas (autor, 20/nov). Todo o mínimo se desenha antes do código, o que entra
+e como funciona (a seção 3, Mecânica, de cada arquivo), para que na hora de
+construir não seja preciso pensar mecânica. Depois: rodar, testar, evoluir.
+Cada coisa no seu arquivo, sem um arquivo geral; o GDD final só aponta para
+eles (autor).
 
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
