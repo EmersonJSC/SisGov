@@ -212,6 +212,12 @@ dados, a previsão diz "força +3 por turno", mas a força cai, porque as
 indicações tiram força. A previsão erra por só olhar o efeito direto; fica
 para o autor dizer se isso é descoberta ou engano.
 
+**O autor jogou a segunda volta (19/nov):** "agora entendi melhor o
+porquê". A pergunta 4 passou de não para sim, em parte. Onde a lei mexe, a
+previsão e o jornal das contas entram no design como caminho de mostrar a
+consequência (decisão 005 confirmada no teste). Em aberto: a previsão que
+erra por olhar só o efeito direto (o caso do concurso).
+
 ## Ideia, decisões e premissas
 
 - Ideia: visão (`visao.md`), estudos do Victoria 3, do Democracy 4 e da
