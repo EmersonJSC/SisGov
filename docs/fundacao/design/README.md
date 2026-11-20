@@ -31,5 +31,15 @@ No fim de cada arquivo:
 - premissas: onde a mecânica escolhe uma teoria entre outras (vai para o
   registro de premissas, decisão 006).
 
-Só a visão está escrita (`visao.md`). O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
+## O mínimo jogável
+
+O que a primeira versão terá, bloco por bloco (20/nov). O que não está aqui
+é "depois".
+
+- [x] Ciclo central (`ciclo-central.md`): testado no protótipo
+- [x] Economia (`economia.md`): mínimo fechado
+- [ ] Sociedade: pops, padrão de vida, opinião, grupos
+- [ ] Depois do design: o técnico, e o código volta
+
+A visão está em `visao.md`. O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
 triagem.

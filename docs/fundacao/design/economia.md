@@ -70,13 +70,34 @@ Os 16 blocos da Parte 3 do `docs/jogo/gdd.md`, marcados pelo autor.
 - Exemplo: o petróleo cai, as empresas de petróleo fecham prédios, e isso
   gera desemprego.
 
+## O mínimo jogável (fechado em 20/nov)
+
+Proposta da IA, aprovada pelo autor: a primeira versão é o mínimo jogável;
+o resto vai para "depois", sem estudo agora. Cálculo complexo não gera
+decisão interessante sozinho (`../estudo/economia.md`, parte 2): cada peça
+precisa dar ao jogador uma decisão ou uma pressão.
+
+- **Empresas:** poucos setores. Cada empresa tem um dono (privado do país,
+  estrangeiro ou Estado) e um número de prédios.
+- **Preço:** cada setor vende a um preço que sobe e desce com o ciclo do
+  mundo; às vezes vem um choque (o petróleo despenca, a comida dispara).
+- **Lucro:** o que a empresa vende menos salários e impostos. Uma parte vai
+  ao dono (renda dos ricos, Tesouro, ou sai do país); a outra é reinvestida
+  e abre prédios. Com prejuízo, a empresa fecha prédios e demite.
+- **O público também investe:** a lei põe dinheiro, e o Estado abre prédios.
+- **Ciclo e crise:** entram. Único estudo que fica, curto.
+- **Consumo** (lado social, pela fronteira): cada pop tem um custo de vida,
+  uma cesta de comida, moradia e contas, cujo preço segue os setores. A
+  renda menos o custo de vida dá o padrão de vida. Do Victoria 3 fica a
+  ideia de que o preço caro aperta o pobre primeiro; saem os níveis de
+  riqueza e a troca de um bem por outro.
+
+**Depois (guardado, sem estudo agora):** cadeia entre produtos e os dois
+mercados em detalhe (DLC, autor), dinheiro e bancos, bolsa, estatais por
+operação, comércio exterior, os 12 setores com regra própria, finanças
+públicas em cinco contas, economia de hoje (serviços, informal, digital,
+capital), nenhum dinheiro some.
+
 ## Em aberto
 
-1. **O mercado vai para uma DLC?** Questão da IA: o exemplo do autor ("o
-   petróleo cai") e o que o encanta no Victoria 3 ("produto caro aquece o
-   mercado") pedem um preço por produto. Talvez uma parte do mercado seja
-   base e outra seja DLC.
-2. **Onde fica o consumo?** É a procura que move o mercado, mas é o pop
-   gastando: economia ou parte social?
-3. **Estudos pedidos** (blocos 3, 5, 10, 11, 12, 13, 15 e 16): a ordem,
-   um por vez.
+- Estudo curto: como funcionam o ciclo econômico e a crise.
