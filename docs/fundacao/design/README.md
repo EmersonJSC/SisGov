@@ -44,6 +44,10 @@ construir não seja preciso pensar mecânica. Depois: rodar, testar, evoluir.
 Cada coisa no seu arquivo, sem um arquivo geral; o GDD final só aponta para
 eles (autor).
 
+Grau por grau: primeiro a ideia de forma abstrata. Só se desce um grau (às
+mecânicas e regras) quando a ideia abstrata de todo o grau de cima e a
+ideia geral estiverem escritas e estudadas (autor, 20/nov).
+
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
 - [x] Sociedade (`sociedade.md`): mínimo fechado
