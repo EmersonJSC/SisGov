@@ -15,10 +15,17 @@ sociedade (`sociedade.md`) são o que ela mexe.
    do autor). A verba do GDD antigo é o **tamanho** da decisão 004; a
    capacidade é a **força**; "a sobra de verba vira corrupção" é uma das
    quatro causas de a lei se perder.
-3. **Quantas leis no mínimo:** um critério, não um número. Cada peça do
-   mínimo (economia, sociedade, máquina, os dois eixos da bússola) tem pelo
-   menos uma lei puxando para cada lado. Reduzir ao básico, mas sem quebrar
-   o jogo (autor). Ver "Em aberto".
+3. **Quantas leis no mínimo: 25** (autor, meio-termo). A IA propôs um
+   critério, não um número: cada peça do mínimo (economia, sociedade,
+   máquina, os dois eixos da bússola) tem pelo menos uma lei puxando para
+   cada lado, e a conta deu umas 14. O autor pediu 25. O critério continua
+   valendo como teste: todo número na tela tem lei que mexe nele, e toda
+   lei mexe em algo na tela (senão é botão morto).
+4. **As 25 saem das leis que já existem** (autor). O acervo tem 513 leis;
+   as outras ficam guardadas. As 25 são corrigidas, e esse é o processo:
+   pôr leis, mexer nas mecânicas, jogar; deu certo, repete e evolui.
+   Corrigir quer dizer refazer o efeito: as leis antigas mexem direto no
+   índice ("efeitos" com índice e força), o que o ponto 1 tira.
 
 ## O mínimo jogável (20/nov)
 
@@ -44,22 +51,16 @@ pela IA.
 | 4.15 Lei boa e lei ruim | mínimo | Os critérios do autor, com as palavras dele. |
 | 4.16 Índices | mínimo, poucos e contados | Orçamento, inflação e emprego sempre à vista (decisão 005). |
 | 4.17 Redes de serviço e vícios | depois | O eixo social pede uma ou duas leis (armas, drogas), sem a mecânica dos vícios. |
-| 4.18 Instituições | em aberto | O autor quer manter as 36. Ver "Em aberto". |
+| 4.18 Instituições | as 36 como mapa | Toda lei pertence a uma delas, pela pergunta "quem executa?". No mínimo só ficam ligadas, com os quatro números, as que têm lei; as outras acendem quando chegarem as leis delas (proposta da IA, aceita). |
 | 4.19 Ministros | mínimo, encolhido | Competência, lealdade e honestidade. |
 | 4.20 Ministérios em caixas | depois | No mínimo, ministérios fixos. |
 | 4.21 Fronteira do governo | mínimo | O que o jogador controla e o que só influencia. |
 
 ## Em aberto
 
-1. **As 36 instituições.** O autor quer mantê-las: estão bem definidas e
-   são necessárias a um governo (conferidas com a lista da ONU). Cuidado da
-   IA: instituição com verba e sem efeito é corte de graça, e o jogador
-   zera todas; para cada uma ter efeito, o mínimo passa de 36 leis. O motor
-   antigo já tinha instituições sem lei nenhuma (Estados e municípios,
-   Religião, Turismo, Indústria). Proposta da IA: as 36 ficam como o mapa
-   (toda lei pertence a uma delas, pela pergunta "quem executa?"); no
-   mínimo, só as que têm lei ficam ligadas, com os quatro números. As
-   outras acendem quando chegarem as leis delas.
-2. **A conta das leis.** Pelo critério do ponto 3, a IA contou umas 14
-   leis, em umas 10 instituições (lista no chat de 20/nov, só para ter
-   ideia; as leis se escolhem depois).
+1. **Estudo curto: até onde vai a régua** (pedido do autor). O autor quer
+   que toda lei vá ao extremo (o imposto até 100%), mas não sabe se é
+   viável. A perguntar no estudo: que extremos já existiram de verdade, e
+   o que precisa existir no jogo para o extremo ter preço (cuidado da IA:
+   se o imposto vai a 100% e nada reage, é dinheiro de graça).
+2. **Quais 25.** Escolhidas do acervo, com o autor.
