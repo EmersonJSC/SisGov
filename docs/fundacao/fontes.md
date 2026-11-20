@@ -19,6 +19,11 @@ Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em:
 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso
 em: 19 nov. 2026.
 
+DOLAN, Ed. Could a new misery index help explain the election outcome?
+Niskanen Center, [2024?]. Disponível em:
+https://www.niskanencenter.org/could-a-new-misery-index-help-explain-the-election-outcome/.
+Acesso em: 19 nov. 2026.
+
 DORNBUSCH, Rudiger; EDWARDS, Sebastian (org.). The macroeconomics of
 populism in Latin America. Chicago: University of Chicago Press, 1991.
 
@@ -154,10 +159,20 @@ Administrative Capacity. Paradox Interactive Forums, [2019?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-153-empire-sprawl-administrative-capacity.1238199/.
 Acesso em: 18 nov. 2026.
 
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #110: Building Ownership &
+Foreign Investment. Paradox Interactive Forums, [2024?]. Disponível em:
+https://admin-forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-110-building-ownership-foreign-investment.1647879.
+Acesso em: 19 nov. 2026.
+
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #11: Employment and
 Qualifications. Paradox Interactive Forums, [2021d?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-11-employment-and-qualifications.1487723/.
 Acesso em: 18 nov. 2026.
+
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #13: Standard of Living.
+Paradox Interactive Forums, [2021g?]. Disponível em:
+https://forum.paradoxplaza.com/forum/threads/victoria-3-dev-diary-13-standard-of-living.1489327/.
+Acesso em: 19 nov. 2026.
 
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #14: Political Movements.
 Paradox Interactive Forums, [2021e?]. Disponível em:
@@ -268,6 +283,10 @@ em: https://primagames.com/eguides/tropico-4-eguide/walkthrough. Acesso em:
 PROCIDA, Daniele. Diátaxis: a systematic approach to technical documentation
 authoring. Disponível em: https://diataxis.fr. Acesso em: 18 nov. 2026.
 
+RODRIK, Dani. Premature deindustrialization. Journal of Economic Growth,
+[S. l.], v. 21, n. 1, p. 1-33, 2016. Versão de trabalho disponível em:
+https://www.nber.org/papers/w20935. Acesso em: 19 nov. 2026.
+
 SCANLINES. The grand strategy game that rationalises tyranny. [S. l.],
 [2023?]. Disponível em:
 https://scanlines.substack.com/p/the-grand-strategy-game-that-rationalises.
@@ -317,12 +336,23 @@ STERMAN, John D. Modeling managerial behavior: misperceptions of feedback
 in a dynamic decision making experiment. Management Science, [S. l.], v. 35,
 n. 3, p. 321-339, 1989b.
 
+STIGLITZ, Joseph E.; SEN, Amartya; FITOUSSI, Jean-Paul. Report by the
+Commission on the Measurement of Economic Performance and Social Progress.
+Paris, 2009. Lido pelo resumo: INSEE. Recommendations of the
+Stiglitz-Sen-Fitoussi Report: a few illustrations. Disponível em:
+https://insee.fr/en/statistiques/1380966. Acesso em: 19 nov. 2026.
+
 SYLVESTER, Tynan. Designing games: a guide to engineering experiences.
 Sebastopol: O'Reilly, 2013b.
 
 SYLVESTER, Tynan. The simulation dream. Game Developer, [2013a?].
 Disponível em: https://gamedeveloper.com/design/the-simulation-dream.
 Acesso em: 18 nov. 2026.
+
+THE FUNDAMENTALLY broken economics of Victoria 3. Paradox Interactive
+Forums, [2024?]. Fórum de jogadores, não fonte oficial. Disponível em:
+https://admin-forum.paradoxplaza.com/forum/threads/the-fundamentally-broken-economics-of-victoria-3.1733170/.
+Acesso em: 19 nov. 2026.
 
 TSEBELIS, George. Veto players: how political institutions work.
 Princeton: Princeton University Press, 2002.
