@@ -59,11 +59,14 @@ pela IA.
 | 4.20 Ministérios em caixas | depois | No mínimo, ministérios fixos. |
 | 4.21 Fronteira do governo | mínimo | O que o jogador controla e o que só influencia. |
 
-## Em aberto
+## Para o passo técnico (bloco fechado em 20/nov)
 
-1. **Estudo curto: até onde vai a régua** (pedido do autor). O autor quer
-   que toda lei vá ao extremo (o imposto até 100%), mas não sabe se é
-   viável. A perguntar no estudo: que extremos já existiram de verdade, e
-   o que precisa existir no jogo para o extremo ter preço (cuidado da IA:
-   se o imposto vai a 100% e nada reage, é dinheiro de graça).
-2. **Quais 25.** Escolhidas do acervo, com o autor.
+1. **Quais 25.** Escolhidas do acervo com o autor, quando o código voltar:
+   dependem do que os outros blocos põem no mínimo (a política pode pedir
+   leis dos poderes).
+2. **Até onde vai a régua.** O autor quer que toda lei vá ao extremo (o
+   imposto até 100%). Descobre-se jogando, pelo processo do ponto 4: levar
+   a lei ao extremo e ver se quebra. Para o extremo ser escolha, algo
+   precisa reagir (o rico vai embora, a empresa fecha, o povo esconde a
+   renda); senão o 100% é dinheiro de graça. A IA tinha proposto um estudo
+   agora; conferiu e não era o passo.

@@ -39,9 +39,10 @@ O que a primeira versão terá, bloco por bloco (20/nov). O que não está aqui
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
 - [x] Sociedade (`sociedade.md`): mínimo fechado
-- [ ] Leis e máquina pública (Parte 4 do GDD antigo)
+- [x] Leis e máquina pública (`leis.md`): mínimo fechado
 - [ ] Política (Parte 5 do GDD antigo)
 - [ ] Mídia, mundo e eventos (Partes 6, 7 e 9 do GDD antigo)
+- [ ] Tela (Parte 8 do GDD antigo): ficou fora da lista; a decidir com o autor
 - [ ] Depois do design: o técnico, e o código volta
 
 A visão está em `visao.md`. O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
