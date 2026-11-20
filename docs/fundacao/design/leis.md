@@ -25,7 +25,10 @@ sociedade (`sociedade.md`) são o que ela mexe.
    as outras ficam guardadas. As 25 são corrigidas, e esse é o processo:
    pôr leis, mexer nas mecânicas, jogar; deu certo, repete e evolui.
    Corrigir quer dizer refazer o efeito: as leis antigas mexem direto no
-   índice ("efeitos" com índice e força), o que o ponto 1 tira.
+   índice ("efeitos" com índice e força), o que o ponto 1 tira. Fica o que
+   elas têm: nome, texto, posição na bússola e as escadas de opções, que o
+   autor levou muito tempo escolhendo. Podem estar desequilibradas: por
+   isso montar, testar, equilibrar e repetir (autor).
 
 ## O mínimo jogável (20/nov)
 
