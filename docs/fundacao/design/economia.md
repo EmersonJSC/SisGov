@@ -3,8 +3,10 @@
 Construído com o autor a partir de 19/nov/2026, no formato MDA (ver
 `README.md`). Rascunho. Estudo de apoio: `../estudo/economia.md`.
 
-**Fronteira (autor):** aqui é só a economia, sem a parte social. A
-economia sempre termina nos pops.
+**Fronteira** (proposta da IA, aceita pelo autor): a economia termina
+quando o dinheiro chega ao pop (salário, lucro, dividendo, demissão); o que
+o pop faz com ele (padrão de vida, opinião, voto) é a parte social. A
+economia sempre termina nos pops (autor).
 
 ## 1. Estética: o que o jogador sente
 
