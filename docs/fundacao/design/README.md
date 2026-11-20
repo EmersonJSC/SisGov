@@ -38,7 +38,7 @@ O que a primeira versão terá, bloco por bloco (20/nov). O que não está aqui
 
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
-- [ ] Sociedade: pops, padrão de vida, opinião, grupos
+- [~] Sociedade (`sociedade.md`): mínimo marcado; faltam a ideologia e o território
 - [ ] Depois do design: o técnico, e o código volta
 
 A visão está em `visao.md`. O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
