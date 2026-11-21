@@ -54,8 +54,9 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
 - [x] Leis e máquina pública (`leis.md`): mínimo fechado
 - [x] Política (`politica.md`, estudo em `../estudo/politica.md`): mínimo fechado
 - [x] Mídia, mundo e eventos (`midia.md`, `mundo.md`, `eventos.md`, com estudos): mínimo fechado
-- [ ] Tela (`tela.md`): marcada; cor decidida (decisão 007); falta passar o
-  mapa e os ministérios do código para texto
+- [ ] Tela (`tela.md`): marcada; cor decidida (decisão 007); mapa e
+  ministérios passados do código para texto (21/nov); falta o autor decidir
+  os seis pontos que chocam com as regras
 - [ ] Estudos atrasados do grau de cima: sociedade (com o peso da
   desigualdade), ciclo e crise da economia, ponto doce das leis
 - [ ] Conferir a ideia geral (visão e esta lista) contra todos os blocos
