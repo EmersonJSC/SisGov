@@ -20,6 +20,10 @@ https://rimworldwiki.com/wiki/AI_Storytellers. Acesso em: 20 nov. 2026.
 ALESINA, Alberto; ROUBINI, Nouriel. Political cycles in OECD economies.
 Review of Economic Studies, [S. l.], v. 59, n. 4, p. 663-688, 1992.
 
+BAILEY, Michael A.; STREZHNEV, Anton; VOETEN, Erik. Estimating dynamic
+state preferences from United Nations voting data. Journal of Conflict
+Resolution, [S. l.], v. 61, n. 2, p. 430-456, 2017.
+
 BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
 rights, taxation, and politics. American Economic Review, Nashville, v. 99,
 n. 4, p. 1218-1244, 2009.
@@ -130,6 +134,12 @@ KIRMAN, Ben; LINEHAN, Conor; FELTWELL, Tom. Inscrutable games: how players
 respond to illegible or opaque game design. In: INTERNATIONAL ACADEMIC
 MINDTREK CONFERENCE, 25., 2022, Tampere. Proceedings [...]. New York: ACM,
 2022. p. 31-40. DOI: 10.1145/3569219.3569392.
+
+LARCINESE, Valentino; PUGLISI, Riccardo; SNYDER, James M. Partisan bias in
+economic news: evidence on the agenda-setting behavior of U.S. newspapers.
+Journal of Public Economics, [S. l.], v. 95, n. 9, p. 1178-1189, 2011.
+Disponível em: https://personal.lse.ac.uk/larcines/LPS_JPubEc.pdf. Acesso
+em: 20 nov. 2026.
 
 LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
 public services. New York: Russell Sage Foundation, 1980.

@@ -19,6 +19,20 @@ fonte. Liga com a decisão 006: o termostato pesa mais nos temas que o povo
 acompanha, e a atenção pode vir da mídia. O que a mídia repete vira o tema
 que o pop acompanha.
 
+## 1b. A mídia aumenta ou diminui o assunto conforme o lado
+
+O autor perguntou (20/nov) se a mídia pode aumentar ou reduzir um assunto
+a favor de alguém. Pode:
+- Nos jornais americanos de 1996 a 2005, os que apoiavam os democratas
+  davam mais espaço ao desemprego alto quando o presidente era
+  republicano do que quando era democrata, comparados aos jornais do outro
+  lado. O viés vinha mais do dono e dos editores que dos leitores. Na
+  inflação não se achou esse viés (LARCINESE; PUGLISI; SNYDER, 2011).
+
+**Para o jogo:** cada mídia dá mais ou menos peso ao mesmo fato conforme o
+lado dela e o do governo; não precisa inventar fato. O viés não é igual em
+todo tema.
+
 ## 2. A mídia escolhe o jeito de contar
 
 - Enquadrar é escolher alguns lados de um fato e dar destaque a eles no
