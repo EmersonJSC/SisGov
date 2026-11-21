@@ -54,7 +54,7 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
 - [x] Leis e máquina pública (`leis.md`): mínimo fechado
 - [x] Política (`politica.md`, estudo em `../estudo/politica.md`): mínimo fechado
 - [x] Mídia, mundo e eventos (`midia.md`, `mundo.md`, `eventos.md`, com estudos): mínimo fechado
-- [ ] Tela (Parte 8 do GDD antigo): ficou fora da lista; a decidir com o autor
+- [ ] Tela (`tela.md`): triagem proposta, o autor marca
 - [ ] Depois do design: o técnico, e o código volta
 
 A visão está em `visao.md`. O GDD antigo (`../../jogo/gdd.md`) é acervo: só entra por
