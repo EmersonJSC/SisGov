@@ -100,4 +100,10 @@ capital), nenhum dinheiro some.
 
 ## Em aberto
 
-- Estudo curto: como funcionam o ciclo econômico e a crise.
+- **Ciclo e crise:** estudo feito em 21/nov (`../estudo/ciclo-e-crise.md`).
+  Sugere, para o autor decidir: ciclo do mundo irregular (subidas longas,
+  quedas curtas, sem data certa); no mínimo a recessão comum e o choque de
+  preço, a crise financeira e a parada súbita quando houver bancos e
+  câmbio; a crise derruba a receita do Tesouro sozinha; a causa da crise
+  em disputa, contada por cada mídia; e um laço novo, governo instável
+  derruba o investimento.

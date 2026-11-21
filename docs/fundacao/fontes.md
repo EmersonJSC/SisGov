@@ -48,11 +48,25 @@ Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em:
 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso
 em: 19 nov. 2026.
 
+CALVO, Guillermo A. Capital flows and capital-market crises: the simple
+economics of sudden stops. Journal of Applied Economics, [S. l.], v. 1, n.
+1, p. 35-54, 1998.
+
+CECON. Nota do Cecon n. 1: choque recessivo. Campinas: Unicamp, Instituto de
+Economia, [2016?]. Disponível em:
+https://www.eco.unicamp.br/images/arquivos/NotaCecon1_Choque_recessivo_2.pdf.
+Acesso em: 21 nov. 2026.
+
 CHEIBUB, José Antonio; FIGUEIREDO, Argelina; LIMONGI, Fernando. Partidos
 políticos e governadores como determinantes do comportamento legislativo na
 Câmara dos Deputados, 1988-2006. Dados: Revista de Ciências Sociais, Rio de
 Janeiro, v. 52, n. 2, p. 263-299, 2009. Disponível em:
 https://www.redalyc.org/pdf/218/21817690001.pdf. Acesso em: 20 nov. 2026.
+
+CONGRESSO EM FOCO. PIB encolhe 3,6% em 2016 e país vive recessão mais longa.
+Brasília, 2017. Disponível em:
+https://www.congressoemfoco.com.br/noticia/35712/pib-encolhe-36-em-2016-e-pais-vive-recessao-mais-longa.
+Acesso em: 21 nov. 2026.
 
 CRAMERI, Fabio; SHEPHARD, Grace E.; HERON, Philip J. The misuse of colour
 in science communication. Nature Communications, [S. l.], v. 11, art. 5444,
@@ -243,6 +257,11 @@ for two theories. Aarhus: Department of Economics, 1999. (Working Paper
 99-9). Disponível em: https://repec.econ.au.dk/repec/afn/wp/99/wp99_9.pdf.
 Acesso em: 19 nov. 2026.
 
+NATIONAL BUREAU OF ECONOMIC RESEARCH. US business cycle expansions and
+contractions. Cambridge, MA, [2023?]. Disponível em:
+https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions.
+Acesso em: 21 nov. 2026.
+
 NINTENDO EUROPEAN RESEARCH AND DEVELOPMENT. Strength has more than one
 dimension. [S. l.], 2014. Disponível em:
 https://www.nerd.nintendo.com/2014/09/01/Strength-has-more-than-one-dimension.html.
@@ -410,6 +429,9 @@ em: https://primagames.com/eguides/tropico-4-eguide/walkthrough. Acesso em:
 
 PROCIDA, Daniele. Diátaxis: a systematic approach to technical documentation
 authoring. Disponível em: https://diataxis.fr. Acesso em: 18 nov. 2026.
+
+REINHART, Carmen M.; ROGOFF, Kenneth S. The aftermath of financial crises.
+American Economic Review, [S. l.], v. 99, n. 2, p. 466-472, 2009.
 
 REQUEST: colourblindness support. Positech Games Forums, [2020?].
 Disponível em: https://forums.positech.co.uk/t/request-colourblindness-support/8524.
