@@ -155,7 +155,8 @@ desigualdade são os grupos e os pops, não o jogo. Vai para a sociedade
 
 **Regra geral** (autor): todo índice ou lei sem bom ou ruim de consenso
 pode ter um peso que muda conforme outra coisa (o bolso, a época, o lugar).
-Cada um se estuda, com fonte, antes de entrar. Cuidado da IA: cada
-dependência é uma conta a mais e uma coisa a mais para o jogador entender;
-no mínimo, só a desigualdade, até outra ter estudo.
+Cada um se estuda, com fonte, antes de entrar. A IA apontou o custo (cada
+dependência é uma conta a mais e uma coisa a mais para o jogador entender);
+o autor: "mas essa é a ideia". O peso que muda conforme o contexto é parte
+do jogo, não um custo a evitar; o freio é o estudo antes de entrar.
 
