@@ -70,5 +70,52 @@ A primeira proposta da IA (direção pela seta, mudança pelo brilho) era só
 - Com foco na promessa, a cor mostra se o país anda para ela ou se afasta:
   o "bom" é o do próprio jogador, não o do jogo.
 
-O par de cores fica para o grau de baixo. Vermelho e azul lembram partido
-(parte 2); se forem usados, que não seja para dizer lado.
+O par de cores fica para o grau de baixo. Vermelho e azul podem ser usados:
+"toda cor lembra partido se for olhar assim" (autor, 20/nov).
+
+## 5. A régua do consenso (proposta trazida pelo autor, 20/nov)
+
+A proposta: vermelho piscando para alerta (algo vai quebrar), amarelo para
+atenção, verde para conquista de consenso, e sem cor tudo o que é
+disputado. O critério do verde seria os Objetivos de Desenvolvimento
+Sustentável da ONU.
+
+**O que se confirma:**
+- A Agenda 2030, com os objetivos, foi adotada sem voto pela Assembleia
+  Geral em 25 de setembro de 2015 (NAÇÕES UNIDAS, 2015).
+
+**O que a pesquisa derruba: o consenso dos ODS quebrou.**
+- Em março de 2025, os Estados Unidos disseram na Assembleia Geral que
+  "rejeitam e denunciam" a Agenda 2030, como governo global brando contra a
+  soberania americana; Estados Unidos, Israel e Argentina votaram contra
+  uma resolução que a reafirmava (GLOBAL NEWS, 2025).
+- Em setembro de 2024, Milei disse na ONU que a Agenda 2030 é um programa
+  de governo supranacional de corte socialista, embora bem-intencionada
+  nas metas (BIOBIOCHILE, 2024).
+
+**Para o jogo:**
+- Em 2026, usar "os ODS" como régua do verde já é tomar um lado: a direita
+  que governa os Estados Unidos e a Argentina rejeita a Agenda.
+- Mas o que eles rejeitam é o caminho (a governança, os meios), não o fim:
+  Milei chama as metas de bem-intencionadas. Isso dá uma regra melhor:
+  **consenso nos fins, disputa nos meios.** O verde pode marcar um
+  resultado que todo lado quer (a fome caindo, a criança que não morre),
+  nunca uma lei nem um caminho. A lei fica sempre sem cor de juízo.
+- Mesmo nos fins, só os extremos: desemprego de 25% é ruim para todos, o de
+  7% é disputado. E há fim disputado (a desigualdade pesa mais para a
+  esquerda).
+- O vermelho deve dizer "algo vai acontecer" (crise, greve, impeachment,
+  dinheiro que acaba), não "ruim": é aviso de evento, e por isso não
+  enviesa. O rombo em si é disputado (há economistas para quem déficit
+  não é problema em si); vira vermelho só quando vai virar evento.
+- O piscar resolve o daltonismo do alerta; o verde precisa de uma forma
+  também (um selo), porque vermelho e verde é o par que mais se confunde
+  (parte 3).
+- O verde raro evita o erro do Victoria 3 (parte 1), mas pode virar
+  objetivo escondido ("pintar tudo de verde"), e a decisão 006 diz que não
+  há objetivo de menu. Cuidado: o verde marca, não conta ponto.
+- Cabe junto com o "bom para quem" (parte 4): sem foco, só alerta e
+  consenso; com foco num ator ou na promessa, ganho e perda daquele ator.
+- Muda a decisão 005 ("a cor não diz bom nem ruim") para "bom e ruim só
+  onde há consenso nos fins". Decisão do autor, a escrever como mudança,
+  com data.

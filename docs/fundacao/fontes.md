@@ -28,6 +28,12 @@ BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
 rights, taxation, and politics. American Economic Review, Nashville, v. 99,
 n. 4, p. 1218-1244, 2009.
 
+BIOBIOCHILE. Milei dice que la ONU tomó "rumbo trágico" al abrazar Agenda
+2030, "programa supranacional socialista". Santiago, 25 set. 2024.
+Disponível em:
+https://www.biobiochile.cl/noticias/internacional/america-latina/2024/09/25/milei-dice-que-la-onu-tomo-rumbo-tragico-al-abrazar-agenda-2030-programa-supranacional-socialista.shtml.
+Acesso em: 20 nov. 2026.
+
 BRASIL. [Constituição (1988)]. Constituição da República Federativa do
 Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em:
 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso
@@ -126,6 +132,11 @@ em: https://gamepretty.com/democracy-4-basic-gameplay-guide/. Acesso em:
 GEDDES, Barbara. Politician's dilemma: building state capacity in Latin
 America. Berkeley: University of California Press, 1994.
 
+GLOBAL NEWS. Trump administration rejects UN global goals for 2030. [S. l.],
+2025. Disponível em:
+https://globalnews.ca/news/11072215/trump-administration-rejects-un-global-goals-2030/.
+Acesso em: 20 nov. 2026.
+
 GRINDLE, Merilee S. Jobs for the boys: patronage and the state in
 comparative perspective. Cambridge: Harvard University Press, 2012.
 
@@ -188,6 +199,11 @@ MORRISSETTE, Jason J. Glory to Arstotzka: morality, rationality, and the
 iron cage of bureaucracy in Papers, Please. Game Studies, [S. l.], v. 17,
 n. 1, 2017. Disponível em: https://gamestudies.org/1701/articles/morrissette.
 Acesso em: 18 nov. 2026.
+
+NAÇÕES UNIDAS. Assembleia Geral. Transforming our world: the 2030 Agenda for
+Sustainable Development. Resolução A/RES/70/1, adotada em 25 set. 2015.
+Disponível em: https://digitallibrary.un.org/record/809145. Acesso em: 20
+nov. 2026.
 
 NANNESTAD, Peter; PALDAM, Martin. The cost of ruling: a foundation stone
 for two theories. Aarhus: Department of Economics, 1999. (Working Paper

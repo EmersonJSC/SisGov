@@ -94,3 +94,8 @@ tirada do código (`src/tela/mapa/`), conferida contra as regras da fundação.
    autor decidir: a direção pela forma (seta), a mudança pelo brilho
    (aceso ou apagado), e o bom ou ruim a tela não diz; vermelho e azul
    ficam fora do "mudou", porque lembram partido.
+   Depois (20/nov): o autor trouxe a "régua do consenso" (vermelho alerta
+   piscando, amarelo atenção, verde só para consenso, sem cor o que é
+   disputado) e mantém vermelho e azul. Estudo e crítica em
+   `../estudo/cor.md`, parte 5: o consenso dos ODS quebrou em 2024-2025;
+   proposta da IA, consenso nos fins, disputa nos meios.
