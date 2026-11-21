@@ -60,6 +60,8 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
 - [ ] Estudos atrasados do grau de cima: sociedade (feito, 21/nov), ciclo e
   crise da economia (feito e aceito, 21/nov), ponto doce das leis (feito,
   21/nov, `../estudo/ponto-doce.md`; sugestões para o autor)
+- [ ] Instituições (`instituicoes.md`): quatro moldes aceitos (21/nov); a Saúde
+  primeiro, em `saude.md`
 - [ ] Conferir a ideia geral (visão e esta lista) contra todos os blocos
 - [ ] Descer um grau: a seção 3 (Mecânica) de cada arquivo
 - [ ] Depois do design: o técnico, e o código volta

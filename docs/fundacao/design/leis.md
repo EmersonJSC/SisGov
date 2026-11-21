@@ -55,7 +55,7 @@ pela IA.
 | 4.15 Lei boa e lei ruim | mínimo | Os critérios do autor, com as palavras dele. |
 | 4.16 Índices | mínimo, poucos e contados | Orçamento, inflação e emprego sempre à vista (decisão 005). Menos índices, com mais atenção a cada um; os outros entram aos poucos, conforme os que existem forem arrumados (autor, 21/nov). |
 | 4.17 Redes de serviço e vícios | depois | O eixo social pede uma ou duas leis (armas, drogas), sem a mecânica dos vícios. |
-| 4.18 Instituições | as 36 como mapa | Toda lei pertence a uma delas, pela pergunta "quem executa?". No mínimo só ficam ligadas, com os quatro números, as que têm lei; as outras acendem quando chegarem as leis delas (proposta da IA, aceita). |
+| 4.18 Instituições | as 36 como mapa | Toda lei pertence a uma delas, pela pergunta "quem executa?". No mínimo só ficam ligadas, com os quatro números, as que têm lei; as outras acendem quando chegarem as leis delas (proposta da IA, aceita). Os moldes das instituições em `instituicoes.md` (21/nov). |
 | 4.19 Ministros | mínimo, encolhido | Competência, lealdade e honestidade. Estudar, no design do ministro, o que ele faz: no código antigo a competência dá "força" ao efeito da lei, o modelo que a decisão 002 tirou (autor, 21/nov; `tela.md`). |
 | 4.20 Ministérios em caixas | mínimo | Primeiro a IA propôs ministérios fixos; o autor manteve as caixas e a régua de tamanho, que já estão prontas na tela. Passam do código para texto em `tela.md` (8.5) e se confere se quebram alguma regra da fundação. |
 | 4.21 Fronteira do governo | mínimo | O que o jogador controla e o que só influencia. |

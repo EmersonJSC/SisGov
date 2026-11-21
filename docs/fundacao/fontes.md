@@ -235,6 +235,11 @@ outcomes. Annual Review of Political Science, [S. l.], v. 3, p. 183-219,
 LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
 public services. New York: Russell Sage Foundation, 1980.
 
+LOWI, Theodore J. Four systems of policy, politics, and choice. Public
+Administration Review, Washington, v. 32, n. 4, p. 298-310, 1972. Disponível
+em: https://edisciplinas.usp.br/mod/resource/view.php?id=2313588. Acesso
+em: 21 nov. 2026.
+
 MARKETPLACE. The rules governing the Chinese stock market. [S. l.], 15 jul.
 2015. Disponível em:
 https://www.marketplace.org/story/2015/07/15/rules-governing-chinese-stock-market.
