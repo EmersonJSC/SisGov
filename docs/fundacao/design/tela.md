@@ -25,18 +25,20 @@ pela IA.
 | 8.2 Mesa | mínimo | Os papéis que pedem o presidente, com carimbo (assinar, vetar, recusar). Famílias que saem das peças do mínimo: leis, crises, pedidos, papéis duvidosos (a porta da corrupção). Prazo, e ignorar tem consequência. Ritmo de pressão e alívio (`eventos.md`). Encaminhar ao ministro e a mesa do partido ficam para depois (autor). |
 | 8.3 Janelas | mínimo, as do mínimo | Governo, Eleição, Mercado (com as empresas, o acesso central da economia), Mesa e Mundo (países básicos). Programas e Pregão ficam para depois. |
 | 8.4 O comum às telas | mínimo | Fichas das pessoas; causa e efeito (onde a lei mexe, previsão com incerteza: decisão 005, provado no protótipo); promessa na tela até a eleição; manchetes; texto para leigo; nada diz "esta pessoa é de tal lado". A rede da pessoa e o Espiar ficam para depois. |
-| 8.5 Começo da partida | mínimo, encolhido | País, partido, chapa, ministros, iniciar. Os ministérios são fixos no mínimo (`leis.md`, 4.20), então a régua de tamanho e as caixas ficam para depois. |
+| 8.5 Começo da partida | mínimo, como está no código | País, partido, chapa, governo, ministros, iniciar. A régua do tamanho do governo e as caixas dos ministérios já estão prontas, "de forma magnífica, visualmente": ficam como estão, e o passo técnico confere se quebram alguma regra da fundação (autor). |
 | 8.6 Salvar e carregar | depois | (autor) |
 | 8.7 Ícones e arte | depois | A direção de arte é acervo e desce de grau depois das mecânicas. |
 | 8.8 SisGovpedia | mínimo as duas primeiras camadas | Todo número que o jogador sente mostra de onde veio (a frase curta e o porquê). A enciclopédia inteira, com a conta, fica para depois. |
 
-### O mapa, como está (texto da 8.1 do GDD antigo, sem mudar)
+### O mapa, como está (texto da 8.1 do GDD antigo, sem mudar; descreve, não manda)
 
-A referência é o mapa como aparece hoje na tela (`src/tela/mapa/`, código
-antigo): o autor o aprova como está, visualmente. O texto abaixo o
-descreve. As partes que dependem de peças que ficaram para depois (mapa
-elétrico, obras, Cultura, Defesa civil) aparecem quando essas peças
-chegarem.
+**A referência é o código, não o texto** (autor, 20/nov): o mapa como está
+no código (`src/tela/mapa/`) é o certo; o texto abaixo pode estar errado ou
+ambíguo. Regra: ninguém muda o código do mapa por causa deste texto; se os
+dois discordarem, vale o código. É uma exceção do autor à regra de esquecer
+o código, só para o mapa e para os ministérios (8.5). As partes que dependem
+de peças que ficaram para depois (mapa elétrico, obras, Cultura, Defesa
+civil) aparecem quando essas peças chegarem.
 
 **O que é.** O mapa é a tela onde o jogador propõe leis e vê o país como está: bolhas soltas, puxadas por uma hierarquia por baixo. É um mapa orgânico, organizado só pela hierarquia (13/nov). As 8 áreas antigas saem (13/nov), e com elas saem o desenho em três anéis por área (30/out), as artes por área e as bolhas por área.
 

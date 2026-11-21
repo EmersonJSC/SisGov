@@ -57,7 +57,7 @@ pela IA.
 | 4.17 Redes de serviço e vícios | depois | O eixo social pede uma ou duas leis (armas, drogas), sem a mecânica dos vícios. |
 | 4.18 Instituições | as 36 como mapa | Toda lei pertence a uma delas, pela pergunta "quem executa?". No mínimo só ficam ligadas, com os quatro números, as que têm lei; as outras acendem quando chegarem as leis delas (proposta da IA, aceita). |
 | 4.19 Ministros | mínimo, encolhido | Competência, lealdade e honestidade. |
-| 4.20 Ministérios em caixas | depois | No mínimo, ministérios fixos. |
+| 4.20 Ministérios em caixas | mínimo, como está no código | Primeiro a IA propôs ministérios fixos; o autor manteve as caixas e a régua de tamanho, que já estão prontas na tela. O passo técnico confere se quebram alguma regra da fundação (`tela.md`, 8.5). |
 | 4.21 Fronteira do governo | mínimo | O que o jogador controla e o que só influencia. |
 
 ## Para o passo técnico (bloco fechado em 20/nov)
