@@ -229,11 +229,8 @@ O autor conferiu a transcrição: "em sua maioria, sim".
    `../estudo/cor.md`, parte 5: o consenso dos ODS quebrou em 2024-2025;
    proposta da IA, consenso nos fins, disputa nos meios.
    Decidido em 21/nov: decisão 007 (a cor).
-2. **Textos de obra.** São frases na tela que admitem que uma parte não está
-   feita: a lei diz "Popularidade: sem dado" e a visão Popularidade avisa
-   que o motor não calcula; o Judiciário diz "em construção: os juízes são
-   de mentira". Os juízes se resolvem pela política (juízes com nome e
-   ficha no mínimo). A popularidade da lei pede decisão: a visão
-   Popularidade fica no mínimo (a opinião dos pops sobre cada lei já está na
-   sociedade) ou sai até haver dado?
-
+2. **Textos de obra** (decidido em 21/nov). São frases na tela que admitem
+   que uma parte não está feita. Os juízes ("de mentira") se resolvem pela
+   política: nome e ficha no mínimo. A popularidade da lei ("sem dado")
+   entra no mínimo, "é importante" (autor): a opinião de cada pop sobre cada
+   lei é o "bom para quem" da 007 visto pelo lado da lei.
