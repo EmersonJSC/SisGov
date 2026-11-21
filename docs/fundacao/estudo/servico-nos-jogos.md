@@ -70,4 +70,7 @@ com os seus números.
 5. **Um motor só para todos os serviços,** cada instituição com os seus
    números (GlassBox).
 
+**O autor (21/nov):** nenhum dos dois. O nível é simples demais, o prédio é
+complexo demais. O SisGov precisa do seu próprio método, a desenvolver.
+
 Os moldes Regula e Paga ficam para outro estudo, um de cada vez.
