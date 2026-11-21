@@ -106,4 +106,4 @@ capital), nenhum dinheiro some.
   preço, a crise financeira e a parada súbita quando houver bancos e
   câmbio; a crise derruba a receita do Tesouro sozinha; a causa da crise
   em disputa, contada por cada mídia; e um laço novo, governo instável
-  derruba o investimento.
+  derruba o investimento. **Aceitas as cinco** (autor, 21/nov).
