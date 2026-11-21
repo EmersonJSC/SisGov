@@ -17,6 +17,11 @@ Berkeley: New Riders, 2012.
 AI STORYTELLERS. RimWorld Wiki, [2024?]. Disponível em:
 https://rimworldwiki.com/wiki/AI_Storytellers. Acesso em: 20 nov. 2026.
 
+AL JAZEERA. Chile protests: what prompted the unrest? [S. l.], 30 out.
+2019. Disponível em:
+https://www.aljazeera.com/news/2019/10/30/chile-protests-what-prompted-the-unrest.
+Acesso em: 21 nov. 2026.
+
 ALESINA, Alberto; ROUBINI, Nouriel. Political cycles in OECD economies.
 Review of Economic Studies, [S. l.], v. 59, n. 4, p. 663-688, 1992.
 
@@ -69,6 +74,11 @@ Acesso em: 19 nov. 2026.
 
 DORNBUSCH, Rudiger; EDWARDS, Sebastian (org.). The macroeconomics of
 populism in Latin America. Chicago: University of Chicago Press, 1991.
+
+EMOL. Casen 2017: pobreza cae y llega a un 8,6%, pero empeora la
+distribución del ingreso. Santiago, 21 ago. 2018. Disponível em:
+https://www.emol.com/noticias/Economia/2018/08/21/917723/Casen-2017-Pobreza-cae-y-llega-a-un-86-pero-empeora-la-distribucion-del-ingreso.html.
+Acesso em: 21 nov. 2026.
 
 ENTMAN, Robert M. Framing: toward clarification of a fractured paradigm.
 Journal of Communication, [S. l.], v. 43, n. 4, p. 51-58, 1993.
@@ -144,6 +154,10 @@ HARRIS, Cliff. Protest votes in Democracy 4: final piece of the puzzle?
 Positech Games, 25 out. 2021. Disponível em:
 https://positech.co.uk/cliffsblog/2021/10/25/protest-votes-in-democracy-4-final-piece-of-the-puzzle.
 Acesso em: 18 nov. 2026.
+
+HIRSCHMAN, Albert O.; ROTHSCHILD, Michael. The changing tolerance for income
+inequality in the course of economic development. Quarterly Journal of
+Economics, [S. l.], v. 87, n. 4, p. 544-566, 1973.
 
 HUNICKE, Robin; LEBLANC, Marc; ZUBEK, Robert. MDA: a formal approach to
 game design and game research. In: AAAI WORKSHOP ON CHALLENGES IN GAME AI,

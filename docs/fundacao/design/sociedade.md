@@ -45,3 +45,8 @@ pela IA; o autor não mudou nenhuma.
    por que consideramos aquilo"). A ideia foi escrita a partir do GDD
    antigo; a fundação só tem estudo do termostato. Criar, para pops,
    padrão de vida, opinião, bússola, grupos e estados.
+5. **O peso da desigualdade depende do bolso** (autor, 21/nov; estudo em
+   `../estudo/cor.md`, parte 6): a ideologia dá a base, e o padrão de vida
+   parado ou piorando multiplica (efeito túnel, HIRSCHMAN; ROTHSCHILD,
+   1973; Chile, 2019). Entra no estudo da sociedade.
+

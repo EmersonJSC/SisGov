@@ -119,3 +119,43 @@ Sustentável da ONU.
 - Muda a decisão 005 ("a cor não diz bom nem ruim") para "bom e ruim só
   onde há consenso nos fins". Decisão do autor, a escrever como mudança,
   com data.
+
+## 6. A regra do verde e o peso da desigualdade (21/nov)
+
+Do chat paralelo sobre a cor, registrado pelo autor. A regra do verde virou
+a decisão 007.
+
+**O peso da desigualdade depende do bolso** (ideia do autor): com a
+pobreza sendo problema, a desigualdade vira problema; com o povo vivendo
+bem, pesa pouco. Ajuste da IA: pesa se o pop está melhorando ou parado, não
+só o nível da pobreza (sociedade 2.4: o eleitor julga a melhora). Conferido:
+- **O efeito túnel.** No começo do desenvolvimento, quando a desigualdade
+  sobe, a sociedade a tolera, porque ver os outros subirem dá a esperança
+  de subir também, como o motorista parado no túnel que vê a outra pista
+  andar. A tolerância é temporária: quanto maior, maior a virada quando a
+  própria fila não anda (HIRSCHMAN; ROTHSCHILD, 1973). A fonte é de
+  Hirschman com Michael Rothschild.
+- **Chile, 2019.** A pobreza por renda caiu de 11,7% em 2015 para 8,6% em
+  2017, mas a pobreza em várias dimensões (educação, saúde, trabalho,
+  moradia) ficou parada em cerca de 21%, e a renda dos 10% mais ricos foi
+  de 33,9 para 39,1 vezes a dos 10% mais pobres (EMOL, 2018). Em outubro de
+  2019, um aumento de 30 pesos (cerca de 4%) no metrô de Santiago, no
+  horário de pico, foi o estopim de grandes protestos; famílias pobres
+  chegam a gastar quase 30% do salário com transporte (AL JAZEERA, 2019).
+  Correção ao texto do chat: não foi só "a pobreza tinha caído muito"; uma
+  parte da pobreza estava parada e a distância crescia, o que reforça o
+  ajuste (parado pesa).
+
+**Para o jogo:** a ideologia dá uma base (o pop da esquerda na bússola
+sempre liga um pouco) e o bolso multiplica (padrão de vida piorando ou
+parado, a desigualdade pesa muito; melhorando, pesa pouco). Sem peça nova:
+padrão de vida, opinião e bússola já estão no mínimo. Quem cobra a
+desigualdade são os grupos e os pops, não o jogo. Vai para a sociedade
+(`../design/sociedade.md`).
+
+**Regra geral** (autor): todo índice ou lei sem bom ou ruim de consenso
+pode ter um peso que muda conforme outra coisa (o bolso, a época, o lugar).
+Cada um se estuda, com fonte, antes de entrar. Cuidado da IA: cada
+dependência é uma conta a mais e uma coisa a mais para o jogador entender;
+no mínimo, só a desigualdade, até outra ter estudo.
+

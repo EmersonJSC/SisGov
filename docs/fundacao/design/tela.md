@@ -99,3 +99,5 @@ tirada do código (`src/tela/mapa/`), conferida contra as regras da fundação.
    disputado) e mantém vermelho e azul. Estudo e crítica em
    `../estudo/cor.md`, parte 5: o consenso dos ODS quebrou em 2024-2025;
    proposta da IA, consenso nos fins, disputa nos meios.
+   Decidido em 21/nov: decisão 007 (a cor).
+

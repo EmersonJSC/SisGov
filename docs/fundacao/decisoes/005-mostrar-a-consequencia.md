@@ -1,7 +1,7 @@
 # 005. Como mostrar a consequência
 
 Data: 18/nov/2026
-Estado: aceita
+Estado: aceita; o item 4 (a cor) foi trocado pela 007 (21/nov)
 
 ## Contexto
 Estudo `../estudo/consequencia.md`. Pessoas leem errado a consequência que
