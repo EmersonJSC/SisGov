@@ -190,26 +190,25 @@ com clipe, placas de metal.
    como está, e o seu partido começa com poucas cadeiras: a base se
    constrói com a coligação."
 
-### O que choca com as regras da fundação (para o autor decidir)
+### O que choca com as regras da fundação (decidido com o autor, 21/nov)
 
-1. **Cor de bom e ruim (decisão 007).** O anel do índice (vermelho
-   preocupa, verde vai bem), o caminho do alerta que vibra em verde quando
-   está "bom", a situação boa que aparece verde, os fios de efeito
-   (verde melhora, vermelho piora) e o painel Atrapalham / Ajudam (vermelho
-   e verde) julgam todo índice. Pela 007, o verde fica só para o que passa
-   nos dois testes; o resto fica sem cor de juízo, e o "bom para quem"
-   entra com foco num ator. O painel pode virar "quem ganha e quem perde".
-2. **A saúde de 0 a 100 de todo índice** é um bom e ruim escrito em número,
-   o mesmo problema da cor.
-3. **Visão Dinheiro:** verde para arrecadar e vermelho para gastar; o
-   Victoria 3 mostrou que o jogador lê como bom e ruim (`../estudo/cor.md`).
-4. **O rendimento do ministro** (na tela de ministros) vem em verde,
-   laranja e vermelho. Rendimento é meio, não fim (primeiro teste da 007).
-5. **"Força" da lei:** a competência do ministro dá atraso e força ao efeito
-   da lei, e a visão Nível mostra as leis "mais fortes". A força era o
-   modelo de ponto no índice, que a decisão 002 tirou; o atraso fica.
-6. **Textos de obra:** a visão Popularidade e a popularidade da lei dizem
-   "sem dado"; o Judiciário diz "em construção: os juízes são de mentira".
+O autor conferiu a transcrição: "em sua maioria, sim".
+
+1. **Cor de bom e ruim** no anel do índice, no alerta que vibra verde, na
+   situação boa, nos fios de efeito e no painel Atrapalham / Ajudam: é o
+   que vamos consertar, pela decisão 007 (autor). O painel pode virar
+   "quem ganha e quem perde".
+2. **A saúde de 0 a 100 de todo índice:** o mínimo tem menos índices, com
+   mais atenção a cada um; os outros entram aos poucos, conforme os que já
+   existem forem arrumados (autor; `leis.md`, 4.16). Cada índice do mínimo
+   passa pelos dois testes da 007 para saber se tem cor.
+3. **Visão Dinheiro** (verde arrecada, vermelho gasta): é para isso o
+   estudo da cor (autor); conserta-se pela 007.
+4. **"Força" da lei pela competência do ministro:** estudar, no design do
+   ministro, o que ele faz (autor; `leis.md`, 4.19). O atraso fica.
+5. **Rendimento do ministro colorido:** sem resposta própria; segue a 007
+   com o resto da cor.
+6. **Textos de obra:** a IA explicou ao autor (ver "Em aberto").
 
 ## Em aberto
 
@@ -230,4 +229,11 @@ com clipe, placas de metal.
    `../estudo/cor.md`, parte 5: o consenso dos ODS quebrou em 2024-2025;
    proposta da IA, consenso nos fins, disputa nos meios.
    Decidido em 21/nov: decisão 007 (a cor).
+2. **Textos de obra.** São frases na tela que admitem que uma parte não está
+   feita: a lei diz "Popularidade: sem dado" e a visão Popularidade avisa
+   que o motor não calcula; o Judiciário diz "em construção: os juízes são
+   de mentira". Os juízes se resolvem pela política (juízes com nome e
+   ficha no mínimo). A popularidade da lei pede decisão: a visão
+   Popularidade fica no mínimo (a opinião dos pops sobre cada lei já está na
+   sociedade) ou sai até haver dado?
 
