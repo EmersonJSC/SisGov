@@ -41,10 +41,12 @@ pela IA; o autor não mudou nenhuma.
    houver no mínimo leis com posição social (drogas, armas, meio ambiente,
    costumes). Sem elas, o eixo existe e não mexe em nada. Decide-se no
    bloco das leis.
-4. **Estudo da sociedade** (autor, 20/nov: "tudo tem que ter uma fonte de
-   por que consideramos aquilo"). A ideia foi escrita a partir do GDD
-   antigo; a fundação só tem estudo do termostato. Criar, para pops,
-   padrão de vida, opinião, bússola, grupos e estados.
+4. **Estudo da sociedade:** feito em 21/nov (`../estudo/sociedade.md`).
+   Confirma o bolso mais forte, a perda que dói mais, a memória curta, os
+   dois eixos, a força do grupo pequeno e o choque que bate num estado.
+   Traz duas peças novas para a mecânica: o ponto de referência da piora (o
+   que o pop tinha ou o que esperava) e o risco do ciclo político (apertar
+   no começo e afrouxar no fim), a testar pela decisão 006.
 5. **O peso da desigualdade depende do bolso** (autor, 21/nov; estudo em
    `../estudo/cor.md`, parte 6): a ideologia dá a base, e o padrão de vida
    parado ou piorando multiplica (efeito túnel, HIRSCHMAN; ROTHSCHILD,

@@ -50,15 +50,15 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
 
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
-- [x] Sociedade (`sociedade.md`): mínimo fechado; falta o estudo (tudo com fonte)
+- [x] Sociedade (`sociedade.md`, estudo em `../estudo/sociedade.md`): mínimo fechado
 - [x] Leis e máquina pública (`leis.md`): mínimo fechado
 - [x] Política (`politica.md`, estudo em `../estudo/politica.md`): mínimo fechado
 - [x] Mídia, mundo e eventos (`midia.md`, `mundo.md`, `eventos.md`, com estudos): mínimo fechado
 - [x] Tela (`tela.md`): mínimo fechado; cor pela decisão 007; mapa e
   ministérios passados do código para texto (21/nov); popularidade da lei
   no mínimo
-- [ ] Estudos atrasados do grau de cima: sociedade (com o peso da
-  desigualdade), ciclo e crise da economia, ponto doce das leis
+- [ ] Estudos atrasados do grau de cima: sociedade (feito, 21/nov), ciclo e
+  crise da economia, ponto doce das leis
 - [ ] Conferir a ideia geral (visão e esta lista) contra todos os blocos
 - [ ] Descer um grau: a seção 3 (Mecânica) de cada arquivo
 - [ ] Depois do design: o técnico, e o código volta

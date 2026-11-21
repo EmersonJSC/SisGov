@@ -25,6 +25,10 @@ Acesso em: 21 nov. 2026.
 ALESINA, Alberto; ROUBINI, Nouriel. Political cycles in OECD economies.
 Review of Economic Studies, [S. l.], v. 59, n. 4, p. 663-688, 1992.
 
+AUTOR, David H.; DORN, David; HANSON, Gordon H. The China syndrome: local
+labor market effects of import competition in the United States. American
+Economic Review, [S. l.], v. 103, n. 6, p. 2121-2168, 2013.
+
 BAILEY, Michael A.; STREZHNEV, Anton; VOETEN, Erik. Estimating dynamic
 state preferences from United Nations voting data. Journal of Conflict
 Resolution, [S. l.], v. 61, n. 2, p. 430-456, 2017.
@@ -155,9 +159,17 @@ Positech Games, 25 out. 2021. Disponível em:
 https://positech.co.uk/cliffsblog/2021/10/25/protest-votes-in-democracy-4-final-piece-of-the-puzzle.
 Acesso em: 18 nov. 2026.
 
+HEALY, Andrew; LENZ, Gabriel S. Substituting the end for the whole: why
+voters respond primarily to the election-year economy. American Journal of
+Political Science, [S. l.], v. 58, n. 1, p. 31-47, 2014.
+
 HIRSCHMAN, Albert O.; ROTHSCHILD, Michael. The changing tolerance for income
 inequality in the course of economic development. Quarterly Journal of
 Economics, [S. l.], v. 87, n. 4, p. 544-566, 1973.
+
+HOOGHE, Liesbet; MARKS, Gary; WILSON, Carole J. Does left/right structure
+party positions on European integration? Comparative Political Studies,
+[S. l.], v. 35, n. 8, p. 965-989, 2002.
 
 HUNICKE, Robin; LEBLANC, Marc; ZUBEK, Robert. MDA: a formal approach to
 game design and game research. In: AAAI WORKSHOP ON CHALLENGES IN GAME AI,
@@ -171,6 +183,9 @@ JOHNSON, Soren. GD column 17: water finds a crack. Designer Notes,
 [2011?]. Disponível em:
 https://www.designer-notes.com/game-developer-column-17-water-finds-a-crack/.
 Acesso em: 18 nov. 2026.
+
+KAHNEMAN, Daniel; TVERSKY, Amos. Prospect theory: an analysis of decision
+under risk. Econometrica, [S. l.], v. 47, n. 2, p. 263-292, 1979.
 
 KERNELL, Samuel et al. The logic of American politics. Thousand Oaks:
 SAGE, [2019?]. Cap. 8: The bureaucracy. Resumo disponível em:
@@ -187,6 +202,10 @@ economic news: evidence on the agenda-setting behavior of U.S. newspapers.
 Journal of Public Economics, [S. l.], v. 95, n. 9, p. 1178-1189, 2011.
 Disponível em: https://personal.lse.ac.uk/larcines/LPS_JPubEc.pdf. Acesso
 em: 20 nov. 2026.
+
+LEWIS-BECK, Michael S.; STEGMAIER, Mary. Economic determinants of electoral
+outcomes. Annual Review of Political Science, [S. l.], v. 3, p. 183-219,
+2000.
 
 LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
 public services. New York: Russell Sage Foundation, 1980.
@@ -236,6 +255,9 @@ NYGARD, Michael. Documenting architecture decisions. Cognitect, 15 nov.
 2011. Disponível em:
 https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions.
 Acesso em: 18 nov. 2026.
+
+OLSON, Mancur. The logic of collective action: public goods and the theory
+of groups. Cambridge: Harvard University Press, 1965.
 
 PARADOX DEVELOPMENT STUDIO. Dev Diary #45: Elections. Paradox Interactive
 Forums, [2022b?]. Disponível em:
