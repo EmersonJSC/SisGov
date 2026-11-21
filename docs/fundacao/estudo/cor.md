@@ -7,17 +7,22 @@ Serve à Tela (`../design/tela.md`) e à decisão 005, que deixou pendente a
 cor sem bom e ruim. Pedido do autor (20/nov): "vamos ver como outros jogos
 resolveram isso".
 
-## 1. O comum nos jogos: verde é bom, vermelho é ruim
+## 1. Os dois jogos de referência já tropeçaram na cor
 
-- No Democracy 4, os fios que ligam leis e números são verdes quando o
-  efeito é positivo e vermelhos quando é negativo; quanto mais rápidas as
-  setas, mais forte o efeito (DEMOCRACY 4..., [2020?]).
-- Um jogador daltônico reclamou no fórum oficial que, para ele, os fios
-  finos têm todos a mesma cor (REQUEST..., [2020?]).
-
-**Para o jogo:** a referência mais próxima do nosso mapa faz o contrário do
-que queremos. O verde e o vermelho julgam o efeito, e ainda falham com quem
-é daltônico.
+Já estava no estudo `consequencia.md` (18/nov); a IA esqueceu e repetiu a
+pesquisa.
+- **Victoria 3** tirou o verde e o vermelho do saldo do mercado, porque os
+  jogadores liam vermelho como ruim e tentavam deixar tudo verde, quando o
+  desequilíbrio não é ruim em si (PARADOX DEVELOPMENT STUDIO, 2022d).
+- **Democracy 4:** no `consequencia.md`, verde quer dizer "sobe", não
+  "bom" (subir o desemprego é verde e ruim), para o jogo não tomar partido
+  (GAMEPRETTY, [2020?]; POSITECH GAMES, [2020d?]). Um guia de jogadores diz
+  o contrário, verde é efeito positivo (DEMOCRACY 4..., [2020?]): as fontes
+  não batem. De todo jeito, o jogador lê verde como bom.
+- Um jogador daltônico reclamou no fórum oficial do Democracy 4 que, para
+  ele, os fios finos têm todos a mesma cor (REQUEST..., [2020?]).
+- **O autor já respondeu a isso** (decisão 005): bom e ruim enviesa o
+  jogo, mas só "sobe e desce" também não basta.
 
 ## 2. A cor não tem sentido neutro
 
@@ -46,14 +51,24 @@ depende de onde o jogador vive.
   boa vai de um tom claro a um escuro, com passos iguais (CRAMERI;
   SHEPHARD; HERON, 2020).
 
+## 4. Um terceiro jeito: bom para quem
+
+- No Victoria 3, a tela da lei mostra quais grupos de interesse apoiam, são
+  contra ou não ligam para ela (GAMEPRESSURE, [2022?]). O jogo não diz se a
+  lei é boa: mostra quem gosta e quem não gosta.
+
 ## O que isso sugere (para o autor decidir)
 
-Separar três coisas que o GDD antigo misturava na cor:
-1. **Para onde foi** (subiu ou desceu): pela forma, uma seta, e não pela cor.
-2. **Se mudou ou não, e quanto:** pelo brilho, aceso ou apagado, do claro ao
-   escuro.
-3. **Se é bom ou ruim:** a tela não diz. Quem julga é o jogador, pela
-   promessa e pelos grupos que ele quer agradar.
+A primeira proposta da IA (direção pela seta, mudança pelo brilho) era só
+"sobe e desce", que o autor já tinha dito que não basta. Proposta nova:
+- **Sem foco, a cor não julga:** mostra só que mudou e para onde.
+- **Com foco num ator** (um grupo, um pop, um estado, a sua promessa), a
+  cor mostra ganho ou perda **para aquele ator**. A mesma lei aparece como
+  ganho para o sindicato e perda para os empresários. O jogo não diz o que
+  é bom; mostra para quem é bom, que é o centro do jogo (toda lei tem quem
+  ganha e quem perde, decisão 006).
+- Com foco na promessa, a cor mostra se o país anda para ela ou se afasta:
+  o "bom" é o do próprio jogador, não o do jogo.
 
-Vermelho e azul ficam fora do "mudou", porque lembram partido. Qual par de
-cores usar, e onde, é do grau de baixo.
+O par de cores fica para o grau de baixo. Vermelho e azul lembram partido
+(parte 2); se forem usados, que não seja para dizer lado.

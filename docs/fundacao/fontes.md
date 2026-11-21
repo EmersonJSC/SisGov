@@ -115,6 +115,10 @@ GAMEPRESSURE. Victoria 3: how to increase Standard of Living? [S. l.],
 https://www.gamepressure.com/victoria-3/how-to-increase-standard-of-living/z01057c.
 Acesso em: 18 nov. 2026.
 
+GAMEPRESSURE. Victoria 3: politics and law, establishing new laws. [S. l.],
+[2022?]. Disponível em: https://www.gamepressure.com/victoria-3/politics-and-law/z610579.
+Acesso em: 20 nov. 2026.
+
 GAMEPRETTY. Democracy 4: basic gameplay guide. [S. l.], [2020?]. Disponível
 em: https://gamepretty.com/democracy-4-basic-gameplay-guide/. Acesso em:
 18 nov. 2026.

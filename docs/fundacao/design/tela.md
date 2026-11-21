@@ -21,24 +21,24 @@ pela IA.
 
 | Seção do GDD antigo | Marca | A ideia |
 | --- | --- | --- |
-| 8.1 Mapa | mínimo, como está | O autor: "o mapa é a coisa mais linda até agora, e o que mais agrega valor". O mapa como está hoje na tela (visualmente) está perfeito: não muda nada. A IA tinha resumido demais; o registro é o texto inteiro, abaixo da tabela. |
+| 8.1 Mapa | mínimo, como está hoje | O autor: "o mapa é a coisa mais linda até agora, e o que mais agrega valor". Visualmente, está perfeito. Passa do código para texto aqui (ver abaixo da tabela). |
 | 8.2 Mesa | mínimo | Os papéis que pedem o presidente, com carimbo (assinar, vetar, recusar). Famílias que saem das peças do mínimo: leis, crises, pedidos, papéis duvidosos (a porta da corrupção). Prazo, e ignorar tem consequência. Ritmo de pressão e alívio (`eventos.md`). Encaminhar ao ministro e a mesa do partido ficam para depois (autor). |
 | 8.3 Janelas | mínimo, as do mínimo | Governo, Eleição, Mercado (com as empresas, o acesso central da economia), Mesa e Mundo (países básicos). Programas e Pregão ficam para depois. |
 | 8.4 O comum às telas | mínimo | Fichas das pessoas; causa e efeito (onde a lei mexe, previsão com incerteza: decisão 005, provado no protótipo); promessa na tela até a eleição; manchetes; texto para leigo; nada diz "esta pessoa é de tal lado". A rede da pessoa e o Espiar ficam para depois. |
-| 8.5 Começo da partida | mínimo, como está no código | País, partido, chapa, governo, ministros, iniciar. A régua do tamanho do governo e as caixas dos ministérios já estão prontas, "de forma magnífica, visualmente": ficam como estão, e o passo técnico confere se quebram alguma regra da fundação (autor). |
+| 8.5 Começo da partida | mínimo | País, partido, chapa, governo, ministros, iniciar. A régua do tamanho do governo e as caixas dos ministérios já estão prontas, "de forma magnífica, visualmente" (autor): passam do código para texto aqui, como o mapa, e se confere se quebram alguma regra da fundação. |
 | 8.6 Salvar e carregar | depois | (autor) |
 | 8.7 Ícones e arte | depois | A direção de arte é acervo e desce de grau depois das mecânicas. |
 | 8.8 SisGovpedia | mínimo as duas primeiras camadas | Todo número que o jogador sente mostra de onde veio (a frase curta e o porquê). A enciclopédia inteira, com a conta, fica para depois. |
 
-### O mapa, como está (texto da 8.1 do GDD antigo, sem mudar; descreve, não manda)
+### O mapa no GDD antigo (texto da 8.1, a trocar pelo que o código faz)
 
-**A referência é o código, não o texto** (autor, 20/nov): o mapa como está
-no código (`src/tela/mapa/`) é o certo; o texto abaixo pode estar errado ou
-ambíguo. Regra: ninguém muda o código do mapa por causa deste texto; se os
-dois discordarem, vale o código. É uma exceção do autor à regra de esquecer
-o código, só para o mapa e para os ministérios (8.5). As partes que dependem
-de peças que ficaram para depois (mapa elétrico, obras, Cultura, Defesa
-civil) aparecem quando essas peças chegarem.
+**O código é a referência de agora, não a fixa** (autor, 20/nov; a IA
+tinha escrito que o código era a referência e que valia sobre o texto, o
+que quebra o acordo da fundação). O trabalho é passar o mapa e os
+ministérios do código para texto, aqui, no design. Depois de escritos, o
+texto é a referência, e a tela pode mudar por ele. O texto da 8.1 abaixo é
+do GDD antigo e pode estar errado ou ambíguo; será trocado pela descrição
+tirada do código (`src/tela/mapa/`), conferida contra as regras da fundação.
 
 **O que é.** O mapa é a tela onde o jogador propõe leis e vê o país como está: bolhas soltas, puxadas por uma hierarquia por baixo. É um mapa orgânico, organizado só pela hierarquia (13/nov). As 8 áreas antigas saem (13/nov), e com elas saem o desenho em três anéis por área (30/out), as artes por área e as bolhas por área.
 
