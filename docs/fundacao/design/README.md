@@ -58,8 +58,8 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
   ministérios passados do código para texto (21/nov); popularidade da lei
   no mínimo
 - [ ] Estudos atrasados do grau de cima: sociedade (feito, 21/nov), ciclo e
-  crise da economia (feito, 21/nov; sugestões para o autor), ponto doce das
-  leis
+  crise da economia (feito e aceito, 21/nov), ponto doce das leis (feito,
+  21/nov, `../estudo/ponto-doce.md`; sugestões para o autor)
 - [ ] Conferir a ideia geral (visão e esta lista) contra todos os blocos
 - [ ] Descer um grau: a seção 3 (Mecânica) de cada arquivo
 - [ ] Depois do design: o técnico, e o código volta

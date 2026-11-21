@@ -42,7 +42,7 @@ pela IA.
 | 4.2 Tipos | mínimo só a lei | Lei com prazo, ato, posição por país e operação ficam para depois. |
 | 4.3 Jeitos (régua, verba, níveis) | mínimo | |
 | 4.4 Canais | mínimo, sem a regra de módulo | Os canais são a decisão 002 na prática; o direito liga o eixo social. |
-| 4.5 Ponto doce e regulador | mínimo | Um número do mundo muda o valor certo da lei e faz o jogador voltar a ela: o remédio para o "ponto limite" do Victoria 3. |
+| 4.5 Ponto doce e regulador | mínimo | Um número do mundo muda o valor certo da lei e faz o jogador voltar a ela: o remédio para o "ponto limite" do Victoria 3. Estudo em `../estudo/ponto-doce.md` (21/nov), cinco sugestões para o autor. |
 | 4.6 Escassezes e testes | mínimo | Régua para escolher as leis. |
 | 4.7 Nome e texto | mínimo | |
 | 4.8 Programas | depois | |

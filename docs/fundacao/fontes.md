@@ -85,6 +85,12 @@ p. 1187-1234, 2007.
 DEMOCRACY 4: basic gameplay guide. Gameplay.tips, [2020?]. Disponível em:
 https://gameplay.tips/guides/8590-democracy-4.html. Acesso em: 20 nov. 2026.
 
+DIAMOND, Peter; SAEZ, Emmanuel. The case for a progressive tax: from basic
+research to policy recommendations. Journal of Economic Perspectives,
+Nashville, v. 25, n. 4, p. 165-190, 2011. Disponível em:
+https://eml.berkeley.edu/~saez/diamond-saezJEP11full.pdf. Acesso em: 21 nov.
+2026.
+
 DOLAN, Ed. Could a new misery index help explain the election outcome?
 Niskanen Center, [2024?]. Disponível em:
 https://www.niskanencenter.org/could-a-new-misery-index-help-explain-the-election-outcome/.
@@ -92,6 +98,11 @@ Acesso em: 19 nov. 2026.
 
 DORNBUSCH, Rudiger; EDWARDS, Sebastian (org.). The macroeconomics of
 populism in Latin America. Chicago: University of Chicago Press, 1991.
+
+DUBE, Arindrajit. Impacts of minimum wages: review of the international
+evidence. London: HM Treasury, 2019. Disponível em:
+https://www.gov.uk/government/publications/impacts-of-minimum-wages-review-of-the-international-evidence.
+Acesso em: 21 nov. 2026.
 
 EMOL. Casen 2017: pobreza cae y llega a un 8,6%, pero empeora la
 distribución del ingreso. Santiago, 21 ago. 2018. Disponível em:
@@ -242,6 +253,12 @@ MEIER, Sid. Interesting decisions. In: GAME DEVELOPERS CONFERENCE, 2012,
 San Francisco. Palestra. Disponível em: https://gdcvault.com/play/1015756/Interesting.
 Acesso em: 18 nov. 2026.
 
+MIRON, Jeffrey A.; ZWIEBEL, Jeffrey. The economic case against drug
+prohibition. Journal of Economic Perspectives, Nashville, v. 9, n. 4, p.
+175-192, 1995. Disponível em:
+https://ideas.repec.org/a/aea/jecper/v9y1995i4p175-92.html. Acesso em: 21
+nov. 2026.
+
 MORRISSETTE, Jason J. Glory to Arstotzka: morality, rationality, and the
 iron cage of bureaucracy in Papers, Please. Game Studies, [S. l.], v. 17,
 n. 1, 2017. Disponível em: https://gamestudies.org/1701/articles/morrissette.
@@ -260,6 +277,12 @@ Acesso em: 19 nov. 2026.
 NATIONAL BUREAU OF ECONOMIC RESEARCH. US business cycle expansions and
 contractions. Cambridge, MA, [2023?]. Disponível em:
 https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions.
+Acesso em: 21 nov. 2026.
+
+NERI, Marcelo; GONZAGA, Gustavo; CAMARGO, José Márcio. Salário mínimo,
+"efeito-farol" e pobreza. Revista de Economia Política, São Paulo, v. 21,
+n. 2, 2001 (páginas a conferir: as fontes divergem). Resumo em:
+https://www.ilo.org/resource/minimum-wage-%E2%80%9Clighthouse-effect%E2%80%9D-brazil.
 Acesso em: 21 nov. 2026.
 
 NINTENDO EUROPEAN RESEARCH AND DEVELOPMENT. Strength has more than one
@@ -364,6 +387,11 @@ em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-80-law-enactment-and-revolution-clock-in-1-3.1577105/.
 Acesso em: 18 nov. 2026.
 
+PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #81: New Laws in 1.3.
+Paradox Interactive Forums, [2023e?]. Disponível em:
+https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-81-new-laws-in-1-3.1577848/.
+Acesso em: 21 nov. 2026.
+
 PARADOX DEVELOPMENT STUDIO. Victoria 3 Dev Diary #83: Agitators and Exiles.
 Paradox Interactive Forums, [2023d?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-83-agitators-and-exiles.1579886/.
@@ -436,6 +464,11 @@ American Economic Review, [S. l.], v. 99, n. 2, p. 466-472, 2009.
 REQUEST: colourblindness support. Positech Games Forums, [2020?].
 Disponível em: https://forums.positech.co.uk/t/request-colourblindness-support/8524.
 Acesso em: 20 nov. 2026.
+
+REYNOLDS, Alan. Optimal top tax rates: a review and critique. Cato
+Journal, Washington, v. 39, n. 3, 2019. Disponível em:
+https://www.cato.org/cato-journal/fall-2019/optimal-top-tax-rates-review-critique.
+Acesso em: 21 nov. 2026.
 
 RODRIK, Dani. Premature deindustrialization. Journal of Economic Growth,
 [S. l.], v. 21, n. 1, p. 1-33, 2016. Versão de trabalho disponível em:
@@ -515,6 +548,10 @@ Sebastopol: O'Reilly, 2013b.
 SYLVESTER, Tynan. The simulation dream. Game Developer, [2013a?].
 Disponível em: https://gamedeveloper.com/design/the-simulation-dream.
 Acesso em: 18 nov. 2026.
+
+TAYLOR, John B. Discretion versus policy rules in practice.
+Carnegie-Rochester Conference Series on Public Policy, Amsterdam, v. 39, p.
+195-214, 1993.
 
 THE FUNDAMENTALLY broken economics of Victoria 3. Paradox Interactive
 Forums, [2024?]. Fórum de jogadores, não fonte oficial. Disponível em:
