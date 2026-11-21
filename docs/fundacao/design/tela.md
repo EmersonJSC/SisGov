@@ -90,3 +90,7 @@ civil) aparecem quando essas peças chegarem.
    mesmo tempo, diz que "nada é bom ou ruim" e que a cor descreve. A
    decisão 005 deixou a cor sem bom e ruim pendente, e o estudo da cor foi
    guardado para a tela.
+   Estudo feito (20/nov): `../estudo/cor.md`. Proposta da IA, para o
+   autor decidir: a direção pela forma (seta), a mudança pelo brilho
+   (aceso ou apagado), e o bom ou ruim a tela não diz; vermelho e azul
+   ficam fora do "mudou", porque lembram partido.

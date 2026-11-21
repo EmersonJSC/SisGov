@@ -39,6 +39,11 @@ Câmara dos Deputados, 1988-2006. Dados: Revista de Ciências Sociais, Rio de
 Janeiro, v. 52, n. 2, p. 263-299, 2009. Disponível em:
 https://www.redalyc.org/pdf/218/21817690001.pdf. Acesso em: 20 nov. 2026.
 
+CRAMERI, Fabio; SHEPHARD, Grace E.; HERON, Philip J. The misuse of colour
+in science communication. Nature Communications, [S. l.], v. 11, art. 5444,
+2020. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC7595127.
+Acesso em: 20 nov. 2026.
+
 CUZÁN, Alfred G.; HEGGEN, Richard J. A cruise-and-crash model of the cost
 of ruling. [S. l.], 2025. Disponível em:
 https://ircommons.uwf.edu/esploro/outputs/journalArticle/A-cruise-and-crash-model-of-the-cost/99380489986806600.
@@ -47,6 +52,9 @@ Acesso em: 20 nov. 2026.
 DELLAVIGNA, Stefano; KAPLAN, Ethan. The Fox News effect: media bias and
 voting. Quarterly Journal of Economics, [S. l.], v. 122, n. 3,
 p. 1187-1234, 2007.
+
+DEMOCRACY 4: basic gameplay guide. Gameplay.tips, [2020?]. Disponível em:
+https://gameplay.tips/guides/8590-democracy-4.html. Acesso em: 20 nov. 2026.
 
 DOLAN, Ed. Could a new misery index help explain the election outcome?
 Niskanen Center, [2024?]. Disponível em:
@@ -74,6 +82,16 @@ p. 347-368, 2013.
 
 FULLERTON, Tracy. Game design workshop: a playcentric approach to creating
 innovative games. 4. ed. Boca Raton: CRC Press, 2019.
+
+FUNDAÇÃO PERSEU ABRAMO. A versão de Grammont sobre a criação da bandeira e
+da estrela do PT. São Paulo, 11 maio 2006. Disponível em:
+https://fpabramo.org.br/2006/05/11/a-versao-de-grammont-sobre-a-criacao-da-bandeira-e-da-estrela-do-pt.
+Acesso em: 20 nov. 2026.
+
+GAME ACCESSIBILITY GUIDELINES. Ensure no essential information is conveyed
+by a fixed colour alone. [S. l.], [2024?]. Disponível em:
+https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/.
+Acesso em: 20 nov. 2026.
 
 GAME DEVELOPER. GDC 2012: Sid Meier on how to see games as sets of
 interesting decisions. [S. l.], 2012. Disponível em:
@@ -143,6 +161,11 @@ em: 20 nov. 2026.
 
 LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
 public services. New York: Russell Sage Foundation, 1980.
+
+MARKETPLACE. The rules governing the Chinese stock market. [S. l.], 15 jul.
+2015. Disponível em:
+https://www.marketplace.org/story/2015/07/15/rules-governing-chinese-stock-market.
+Acesso em: 20 nov. 2026.
 
 MCCOMBS, Maxwell E.; SHAW, Donald L. The agenda-setting function of mass
 media. Public Opinion Quarterly, [S. l.], v. 36, n. 2, p. 176-187, 1972.
@@ -332,6 +355,10 @@ em: https://primagames.com/eguides/tropico-4-eguide/walkthrough. Acesso em:
 PROCIDA, Daniele. Diátaxis: a systematic approach to technical documentation
 authoring. Disponível em: https://diataxis.fr. Acesso em: 18 nov. 2026.
 
+REQUEST: colourblindness support. Positech Games Forums, [2020?].
+Disponível em: https://forums.positech.co.uk/t/request-colourblindness-support/8524.
+Acesso em: 20 nov. 2026.
+
 RODRIK, Dani. Premature deindustrialization. Journal of Economic Growth,
 [S. l.], v. 21, n. 1, p. 1-33, 2016. Versão de trabalho disponível em:
 https://www.nber.org/papers/w20935. Acesso em: 19 nov. 2026.
@@ -356,6 +383,11 @@ SIRLIN, David. Balancing multiplayer games, part 4: intuition. Sirlin.net,
 [2009b?]. Disponível em:
 https://www.sirlin.net/articles/balancing-multiplayer-games-part-4-intuition.
 Acesso em: 18 nov. 2026.
+
+SMITHSONIAN MAGAZINE. When did Republicans become red and Democrats blue?
+[S. l.], [2012?]. Disponível em:
+https://www.smithsonianmag.com/history/when-did-republicans-become-red-and-democrats-blue-104176297/.
+Acesso em: 20 nov. 2026.
 
 SOFTPEDIA. Democracy 3 exclusive interview: politics done right. [S. l.],
 [2013?]. Disponível em:
