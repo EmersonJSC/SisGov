@@ -63,6 +63,10 @@ Câmara dos Deputados, 1988-2006. Dados: Revista de Ciências Sociais, Rio de
 Janeiro, v. 52, n. 2, p. 263-299, 2009. Disponível em:
 https://www.redalyc.org/pdf/218/21817690001.pdf. Acesso em: 20 nov. 2026.
 
+CIVFANATICS. Sim City 4 tips. Fórum, [2011?]. Disponível em:
+https://forums.civfanatics.com/threads/sim-city-4-tips.436517/page-2.
+Acesso em: 21 nov. 2026.
+
 CONGRESSO EM FOCO. PIB encolhe 3,6% em 2016 e país vive recessão mais longa.
 Brasília, 2017. Disponível em:
 https://www.congressoemfoco.com.br/noticia/35712/pib-encolhe-36-em-2016-e-pais-vive-recessao-mais-longa.
@@ -138,6 +142,11 @@ by a fixed colour alone. [S. l.], [2024?]. Disponível em:
 https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/.
 Acesso em: 20 nov. 2026.
 
+GAME DEVELOPER. GDC 2012: breaking down SimCity's GlassBox engine. [S.
+l.], 2012. Disponível em:
+https://gamedeveloper.com/design/gdc-2012-breaking-down-em-simcity-em-s-glassbox-engine.
+Acesso em: 21 nov. 2026.
+
 GAME DEVELOPER. GDC 2012: Sid Meier on how to see games as sets of
 interesting decisions. [S. l.], 2012. Disponível em:
 https://gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions.
@@ -154,6 +163,10 @@ https://www.gamepressure.com/crusader-kings-3/vassals/z0f0fd. Acesso em:
 GAMEPRESSURE. Imperator: Rome: governors. [S. l.], [2019?]. Disponível em:
 https://www.gamepressure.com/imperator-rome/governors/z8c30b. Acesso em:
 18 nov. 2026.
+
+GAMEPRESSURE. Tropico 6: building mechanics. [S. l.], [2019?]. Disponível
+em: https://www.gamepressure.com/tropico-6/building/zac04c. Acesso em: 21
+nov. 2026.
 
 GAMEPRESSURE. Victoria 3: how to increase Standard of Living? [S. l.],
 [2022?]. Disponível em:
@@ -456,6 +469,10 @@ release. [S. l.], [2015?]. Disponível em:
 https://primagames.com/news/europa-universalis-iv-patch-1-8-accompanies-art-of-war-release.
 Acesso em: 18 nov. 2026.
 
+PRIMA GAMES. Tropico 4 eGuide: people. [S. l.], [2011b?]. Disponível em:
+https://primagames.com/eguides/tropico-4-eguide/essentials/politics/people.
+Acesso em: 21 nov. 2026.
+
 PRIMA GAMES. Tropico 4 eGuide: walkthrough. [S. l.], [2011?]. Disponível
 em: https://primagames.com/eguides/tropico-4-eguide/walkthrough. Acesso em:
 18 nov. 2026.
@@ -581,8 +598,16 @@ WIKIPEDIA. Rebel Inc. (video game). [2026c]. Disponível em:
 https://en.wikipedia.org/wiki/Rebel_Inc._(video_game). Acesso em: 18 nov.
 2026.
 
+WIKIPEDIA. SimCity 4. [2026e]. Disponível em:
+https://en.wikipedia.org/wiki/SimCity_4. Acesso em: 21 nov. 2026.
+
 WIKIPEDIA. Suzerain (video game). [2026b]. Disponível em:
 https://en.wikipedia.org/wiki/Suzerain_(video_game). Acesso em: 18 nov.
+2026.
+
+WILLMOTT, Andrew. Inside GlassBox. Palestra na Game Developers
+Conference, San Francisco, [2012?]. Disponível em:
+https://www.andrewwillmott.com/talks/inside-glassbox. Acesso em: 21 nov.
 2026.
 
 WLEZIEN, Christopher. The public as thermostat: dynamics of preferences

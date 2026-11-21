@@ -83,6 +83,12 @@ Três casos (21/nov):
 - Decisões: 002 (a lei mexe nas peças) e 004 (a máquina com tamanho e
   força).
 
+## Em aberto
+
+- A regra do Atende: estudo de como os jogos fazem
+  (`../estudo/servico-nos-jogos.md`, 21/nov), cinco sugestões para o autor.
+  O autor duvidou dos quatro números do GDD antigo como regra geral.
+
 ## Próximo
 
 A Saúde, em `saude.md`, um pedaço por vez com o autor.
