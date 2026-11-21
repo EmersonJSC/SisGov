@@ -14,6 +14,9 @@ redemocratização brasileira. São Paulo: Hucitec, 1998.
 ADAMS, Ernest; DORMANS, Joris. Game mechanics: advanced game design.
 Berkeley: New Riders, 2012.
 
+AI STORYTELLERS. RimWorld Wiki, [2024?]. Disponível em:
+https://rimworldwiki.com/wiki/AI_Storytellers. Acesso em: 20 nov. 2026.
+
 ALESINA, Alberto; ROUBINI, Nouriel. Political cycles in OECD economies.
 Review of Economic Studies, [S. l.], v. 59, n. 4, p. 663-688, 1992.
 
@@ -37,6 +40,10 @@ of ruling. [S. l.], 2025. Disponível em:
 https://ircommons.uwf.edu/esploro/outputs/journalArticle/A-cruise-and-crash-model-of-the-cost/99380489986806600.
 Acesso em: 20 nov. 2026.
 
+DELLAVIGNA, Stefano; KAPLAN, Ethan. The Fox News effect: media bias and
+voting. Quarterly Journal of Economics, [S. l.], v. 122, n. 3,
+p. 1187-1234, 2007.
+
 DOLAN, Ed. Could a new misery index help explain the election outcome?
 Niskanen Center, [2024?]. Disponível em:
 https://www.niskanencenter.org/could-a-new-misery-index-help-explain-the-election-outcome/.
@@ -44,6 +51,9 @@ Acesso em: 19 nov. 2026.
 
 DORNBUSCH, Rudiger; EDWARDS, Sebastian (org.). The macroeconomics of
 populism in Latin America. Chicago: University of Chicago Press, 1991.
+
+ENTMAN, Robert M. Framing: toward clarification of a fractured paradigm.
+Journal of Communication, [S. l.], v. 43, n. 4, p. 51-58, 1993.
 
 EVANS, Peter; RAUCH, James E. Bureaucracy and growth: a cross-national
 analysis of the effects of "Weberian" state structures on economic growth.
@@ -123,6 +133,11 @@ MINDTREK CONFERENCE, 25., 2022, Tampere. Proceedings [...]. New York: ACM,
 
 LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in
 public services. New York: Russell Sage Foundation, 1980.
+
+MCCOMBS, Maxwell E.; SHAW, Donald L. The agenda-setting function of mass
+media. Public Opinion Quarterly, [S. l.], v. 36, n. 2, p. 176-187, 1972.
+Disponível em: https://fbaum.unc.edu/teaching/articles/POQ-1972-McCOMBS-176-87.pdf.
+Acesso em: 20 nov. 2026.
 
 MEARSHEIMER, John J. Bound to fail: the rise and fall of the liberal
 international order. International Security, Cambridge, v. 43, n. 4,
