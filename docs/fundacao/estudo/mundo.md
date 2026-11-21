@@ -17,7 +17,8 @@ complexidade).
 - Essa proximidade é usada para estudar conflito entre países (o artigo
   repete a aplicação de Gartzke, 2000).
 
-**Para o jogo:** um lado por país e a relação saindo da distância é um jeito
+**Para o jogo:** a relação saindo da distância é um jeito
 que a própria ciência política usa para resumir o mundo. Cabe no "bem
-básico" que o autor pediu. Como a distância vira reação (comércio,
+básico" que o autor pediu. No jogo a distância é a da bússola, nos dois
+eixos (ideia do autor); o estudo usa um eixo só. Como a distância vira reação (comércio,
 investimento, crítica no jornal) fica para a mecânica.

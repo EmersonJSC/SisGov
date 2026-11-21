@@ -53,7 +53,7 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
 - [x] Sociedade (`sociedade.md`): mínimo fechado; falta o estudo (tudo com fonte)
 - [x] Leis e máquina pública (`leis.md`): mínimo fechado
 - [x] Política (`politica.md`, estudo em `../estudo/politica.md`): mínimo fechado
-- [ ] Mídia, mundo e eventos (`midia.md`, `mundo.md`, `eventos.md`, com estudos): triagem marcada; falta a deriva
+- [x] Mídia, mundo e eventos (`midia.md`, `mundo.md`, `eventos.md`, com estudos): mínimo fechado
 - [ ] Tela (Parte 8 do GDD antigo): ficou fora da lista; a decidir com o autor
 - [ ] Depois do design: o técnico, e o código volta
 

@@ -14,9 +14,9 @@ Triagem da Parte 7 do GDD antigo (`docs/jogo/gdd.md`).
 
 | Seção do GDD antigo | Marca | A ideia |
 | --- | --- | --- |
-| 7.1 Países | mínimo, poucos e básicos | Nome, ficha simples e um lado. O choque de preço vem de um deles ("guerra no país X, petróleo dispara") e eles aparecem no jornal. |
+| 7.1 Países | mínimo, poucos e básicos | Nome, ficha simples e lugar na bússola. O choque de preço vem de um deles ("guerra no país X, petróleo dispara") e eles aparecem no jornal. |
 | 7.2 IA dos países | depois | |
-| 7.3 Opinião e relação | mínimo, simples | Cada país gosta mais ou menos de você pela distância entre os lados, um jeito que a ciência política usa para resumir o mundo (BAILEY; STREZHNEV; VOETEN, 2017). Como a distância vira reação fica para a mecânica. |
+| 7.3 Opinião e relação | mínimo, simples | Cada país tem lugar na bússola, nos mesmos dois eixos de pops, leis e partidos, e gosta mais ou menos de você pela distância na bússola (ideia do autor). A ciência política também resume o mundo pela distância entre países (BAILEY; STREZHNEV; VOETEN, 2017, num eixo só); o estudo apoia a ideia da distância, não o número de eixos. Como a distância vira reação fica para a mecânica. |
 | 7.4 Comércio e preços de fora | mínimo só o preço | Ciclo e choque do mundo (`economia.md`). Tarifa, câmbio e sanção ficam para depois. |
 | 7.5 Posições por país | depois | |
 | 7.6 Segurança externa e ataque | depois | |
