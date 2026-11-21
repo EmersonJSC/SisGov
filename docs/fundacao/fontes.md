@@ -4,6 +4,13 @@ Toda fonte usada na fundação, em ABNT, em ordem alfabética. Os outros
 arquivos apontam para cá pelo sobrenome e o ano. Data entre colchetes com
 interrogação é provável, não confirmada.
 
+ABRANCHES, Sérgio Henrique Hudson de. Presidencialismo de coalizão: o
+dilema institucional brasileiro. Dados: Revista de Ciências Sociais, Rio de
+Janeiro, v. 31, n. 1, p. 5-32, 1988.
+
+ABRUCIO, Fernando Luiz. Os barões da federação: os governadores e a
+redemocratização brasileira. São Paulo: Hucitec, 1998.
+
 ADAMS, Ernest; DORMANS, Joris. Game mechanics: advanced game design.
 Berkeley: New Riders, 2012.
 
@@ -19,6 +26,17 @@ Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em:
 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso
 em: 19 nov. 2026.
 
+CHEIBUB, José Antonio; FIGUEIREDO, Argelina; LIMONGI, Fernando. Partidos
+políticos e governadores como determinantes do comportamento legislativo na
+Câmara dos Deputados, 1988-2006. Dados: Revista de Ciências Sociais, Rio de
+Janeiro, v. 52, n. 2, p. 263-299, 2009. Disponível em:
+https://www.redalyc.org/pdf/218/21817690001.pdf. Acesso em: 20 nov. 2026.
+
+CUZÁN, Alfred G.; HEGGEN, Richard J. A cruise-and-crash model of the cost
+of ruling. [S. l.], 2025. Disponível em:
+https://ircommons.uwf.edu/esploro/outputs/journalArticle/A-cruise-and-crash-model-of-the-cost/99380489986806600.
+Acesso em: 20 nov. 2026.
+
 DOLAN, Ed. Could a new misery index help explain the election outcome?
 Niskanen Center, [2024?]. Disponível em:
 https://www.niskanencenter.org/could-a-new-misery-index-help-explain-the-election-outcome/.
@@ -30,6 +48,9 @@ populism in Latin America. Chicago: University of Chicago Press, 1991.
 EVANS, Peter; RAUCH, James E. Bureaucracy and growth: a cross-national
 analysis of the effects of "Weberian" state structures on economic growth.
 American Sociological Review, [S. l.], v. 64, n. 5, p. 748-765, 1999.
+
+FIGUEIREDO, Argelina Cheibub; LIMONGI, Fernando. Executivo e Legislativo na
+nova ordem constitucional. 2. ed. Rio de Janeiro: Editora FGV, 2001.
 
 FUKUYAMA, Francis. State-building: governance and world order in the 21st
 century. Ithaca: Cornell University Press, 2004.
@@ -249,6 +270,9 @@ conversation with Will Wright. Game Studies, [S. l.], v. 2, n. 1, 2002.
 Disponível em: https://www.gamestudies.org/0102/pearce. Acesso em: 18 nov.
 2026.
 
+PÉREZ-LIÑÁN, Aníbal. Presidential impeachment and the new political
+instability in Latin America. Cambridge: Cambridge University Press, 2007.
+
 PETRILLO, Fábio et al. What went wrong? A survey of problems in game
 development. Computers in Entertainment, [S. l.], v. 7, n. 1, 2009.
 
@@ -341,6 +365,14 @@ Commission on the Measurement of Economic Performance and Social Progress.
 Paris, 2009. Lido pelo resumo: INSEE. Recommendations of the
 Stiglitz-Sen-Fitoussi Report: a few illustrations. Disponível em:
 https://insee.fr/en/statistiques/1380966. Acesso em: 19 nov. 2026.
+
+SUGGESTION: legislature mechanics. Positech Games Forums, [2021?].
+Disponível em: https://forums.positech.co.uk/t/suggestion-legislature-mechanics/16009.
+Acesso em: 20 nov. 2026.
+
+SUGGESTIONS: political capital. Positech Games Forums, [2021?]. Disponível
+em: https://forums.positech.co.uk/t/suggestions-political-capital/16490.
+Acesso em: 20 nov. 2026.
 
 SYLVESTER, Tynan. Designing games: a guide to engineering experiences.
 Sebastopol: O'Reilly, 2013b.

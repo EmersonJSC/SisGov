@@ -41,3 +41,7 @@ pela IA; o autor não mudou nenhuma.
    houver no mínimo leis com posição social (drogas, armas, meio ambiente,
    costumes). Sem elas, o eixo existe e não mexe em nada. Decide-se no
    bloco das leis.
+4. **Estudo da sociedade** (autor, 20/nov: "tudo tem que ter uma fonte de
+   por que consideramos aquilo"). A ideia foi escrita a partir do GDD
+   antigo; a fundação só tem estudo do termostato. Criar, para pops,
+   padrão de vida, opinião, bússola, grupos e estados.

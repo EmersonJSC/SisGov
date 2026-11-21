@@ -50,9 +50,9 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
 
 - [x] Ciclo central (`ciclo-central.md`): testado no protótipo
 - [x] Economia (`economia.md`): mínimo fechado
-- [x] Sociedade (`sociedade.md`): mínimo fechado
+- [x] Sociedade (`sociedade.md`): mínimo fechado; falta o estudo (tudo com fonte)
 - [x] Leis e máquina pública (`leis.md`): mínimo fechado
-- [ ] Política (Parte 5 do GDD antigo)
+- [ ] Política (`politica.md`, estudo em `../estudo/politica.md`): triagem marcada, falta fechar
 - [ ] Mídia, mundo e eventos (Partes 6, 7 e 9 do GDD antigo)
 - [ ] Tela (Parte 8 do GDD antigo): ficou fora da lista; a decidir com o autor
 - [ ] Depois do design: o técnico, e o código volta
