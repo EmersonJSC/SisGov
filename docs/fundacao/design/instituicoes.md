@@ -13,67 +13,76 @@ tem um motor próprio.
 
 Uma forma só não serve a todas (o imposto não tem fila), e uma forma para
 cada é o que já deu errado. Ficam quatro moldes e dois casos à parte
-(autor, 21/nov).
+(autor, 21/nov). Chamados pelo nome, sem letra (autor: as letras
+confundem).
 
 ## Os quatro moldes
 
-**A. Atende.** Há quem precisa (a procura), o que dá para atender (prédios,
+**Atende.** Há quem precisa (a procura), o que dá para atender (prédios,
 profissionais, equipamento) e quem sobra (a fila). A fila nem sempre é de
 gente: na energia é o apagão, no transporte é o congestionamento.
 
-**B. Regula ou cobra.** Uma regra sobre o país e gente que tenta fugir dela.
+**Regula ou cobra.** Uma regra sobre o país e gente que tenta fugir dela.
 Aqui entra o ponto doce (`../estudo/ponto-doce.md`): passar do ponto faz a
 fuga crescer.
 
-**C. Paga.** Dinheiro que vai para alguém. Para o povo (aposentadoria, ajuda
+**Paga.** Dinheiro que vai para alguém. Para o povo (aposentadoria, ajuda
 para quem é pobre) ou para um setor (crédito para o agricultor, apoio à
 indústria).
 
-**D. Mexe no próprio Estado.** A máquina e as regras do jogo: o orçamento,
+**Mexe no Estado.** A máquina e as regras do jogo: o orçamento,
 os servidores, a fiscalização do próprio governo, a divisão com estados e
 municípios, as eleições.
 
 **À parte.** Relações exteriores e defesa mexem com os outros países
 (`mundo.md`).
 
-## A regra: o molde é da lei, a instituição tem um principal
+## A regra: o molde é da lei
 
-A classificação em que os moldes B, C e D se apoiam separa a *lei*, não o
-órgão. Por isso cada instituição tem um molde principal, e uma lei dela pode
-usar outro. Exemplo: a Saúde atende (A), mas a lei dos planos de saúde
-regula (B) e a coparticipação cobra (B).
+O molde diz como uma lei funciona: o que ela mexe e quem reage. A
+instituição só junta as leis pela pergunta "quem executa?". Uma instituição
+pode ter leis de vários moldes (autor, 21/nov). Exemplo: na Saúde, a verba
+atende, a lei dos planos de saúde regula e a coparticipação cobra.
+
+A classificação em que se apoiam os moldes Regula, Paga e Mexe no Estado
+também separa a *lei*, não o órgão (LOWI, 1972).
+
+O que a instituição tem de próprio, além das leis, é só a rede das que
+atendem: prédios, profissionais e fila existem mesmo sem lei nova. As
+outras são um grupo de leis com os quatro números da máquina (decisão
+004).
 
 ## As 37 instituições do acervo
 
-| Molde | Instituições |
+| A maior parte das leis | Instituições |
 | --- | --- |
-| A. Atende | saúde, educação, segurança pública, justiça e prisões, água e saneamento, moradia, defesa civil, energia, infraestrutura e transporte |
-| B. Regula ou cobra | impostos, moeda e bancos, concorrência e consumidor, meio ambiente, trabalho, comunicação e tecnologia, mineração e petróleo, imigração, terra, religião |
-| C. Paga | previdência, assistência social (para o povo); agricultura e pesca, indústria, ciência e pesquisa, turismo, cultura, esporte, comércio exterior e capital (para um setor) |
-| D. Mexe no próprio Estado | orçamento e dívida, funcionalismo, controle e transparência, estados e municípios, eleições, regras dos poderes, estatais |
+| Atende | saúde, educação, segurança pública, justiça e prisões, água e saneamento, moradia, defesa civil, energia, infraestrutura e transporte |
+| Regula ou cobra | impostos, moeda e bancos, concorrência e consumidor, meio ambiente, trabalho, comunicação e tecnologia, mineração e petróleo, imigração, terra, religião |
+| Paga | previdência, assistência social (para o povo); agricultura e pesca, indústria, ciência e pesquisa, turismo, cultura, esporte, comércio exterior e capital (para um setor) |
+| Mexe no Estado | orçamento e dívida, funcionalismo, controle e transparência, estados e municípios, eleições, regras dos poderes, estatais |
 | À parte | relações exteriores, defesa |
 
-Três casos com proposta da IA, a confirmar pelo autor:
-- **Terra:** principal B (a regra de quem é dono, como obrigar a fazenda
-  parada a produzir). Comprar a terra e dar lotes é uma lei dela no molde C.
-- **Estatais:** a estatal é uma empresa como as outras na economia, com o
-  governo de dono (`economia.md`: o público também investe). A instituição
-  só decide as regras dela (vender, quem a dirige): molde D.
-- **Energia:** principal A (usinas, linhas, e o apagão quando falta). O preço
-  da conta de luz é uma lei dela no molde B.
+Três casos (21/nov):
+- **Estatais** (decidido, autor): a estatal é uma empresa como qualquer
+  outra, mas o lucro vai para o Estado. A instituição só decide as regras
+  dela (vender, quem a dirige).
+- **Terra:** a regra de quem é dono (obrigar a fazenda parada a produzir) é
+  Regula. Comprar terra e dar lotes fica para a próxima fase (autor).
+- **Energia:** usinas, linhas e o apagão quando falta são Atende; o preço da
+  conta de luz é uma lei Regula. Proposta da IA.
 
 ## De onde vem
 
-- Os moldes B, C e D: a classificação de Lowi, que separa a política pública
+- Os moldes Regula, Paga e Mexe no Estado: a classificação de Lowi, que separa a política pública
   em distributiva, regulatória, redistributiva e constitutiva (LOWI, 1972,
   lido pelo resumo; o artigo inteiro falta ler). No SisGov, a distributiva
-  e a redistributiva viram o mesmo molde C, com quem recebe (pop ou setor)
+  e a redistributiva viram o mesmo molde Paga, com quem recebe (pop ou setor)
   como diferença.
-- O molde A não está em Lowi: vem do estudo da máquina, o servidor da ponta
+- O molde Atende não está em Lowi: vem do estudo da máquina, o servidor da ponta
   que atende (LIPSKY, 1980; `../estudo/maquina-publica.md`).
 - Decisões: 002 (a lei mexe nas peças) e 004 (a máquina com tamanho e
   força).
 
 ## Próximo
 
-A Saúde no molde A, em `saude.md`, um pedaço por vez com o autor.
+A Saúde, em `saude.md`, um pedaço por vez com o autor.
