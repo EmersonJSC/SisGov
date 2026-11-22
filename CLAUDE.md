@@ -2,6 +2,13 @@
 
 SisGov é um simulador de governo em português. Quem joga assume a Presidência de um país e acompanha efeitos de leis no orçamento, indicadores e opinião da população.
 
+## Este repositório é o acervo (22/nov/2026)
+
+O jogo recomeçou em Godot, no repositório `sis-gov/` (decisão 008). O
+trabalho e as regras estão em `sis-gov/CLAUDE.md` e `sis-gov/docs/`. Aqui
+fica o que existia antes (código TypeScript, GDD, documentos antigos), para
+consulta; nada daqui entra no jogo sem a triagem do autor.
+
 ## Fundação (18/nov/2026): vale acima de tudo abaixo
 
 A construção está parada. O trabalho agora é a fundação, em `docs/fundacao/` (ler o `README.md` dela). Vale para todo chat, agente e skill.
@@ -15,7 +22,7 @@ A construção está parada. O trabalho agora é a fundação, em `docs/fundacao
 
 ## Leitura inicial
 
-1. `docs/fundacao/README.md` (o trabalho de agora)
+1. `sis-gov/CLAUDE.md` e `sis-gov/docs/README.md` (o trabalho de agora)
 2. `RETOMAR.md`
 3. `README.md`
 

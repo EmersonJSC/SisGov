@@ -1,5 +1,7 @@
 # Onde parei
 
+**22/nov/2026: o trabalho mudou para `sis-gov/`** (jogo em Godot, decisão 008). Retomar por `sis-gov/RETOMAR.md`. Este repositório é o acervo; o texto abaixo é histórico.
+
 Reescrito do zero a cada rodada; o anterior vai para o topo de
 [docs/historico/retomar.md](docs/historico/retomar.md) (não abrir sem precisar).
 
