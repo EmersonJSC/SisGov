@@ -102,8 +102,11 @@ e ver se cabem nela (autor, 21/nov).
     por anos (casa, vaga na escola, vaga na prisão);
   - prevenir: a polícia que diminui o crime, a defesa civil que diminui o
     dano, a saúde que cuida cedo. A instituição mexe em quem vai precisar
-    amanhã. Proposta da IA: uma quarta coluna na ficha. Falta a palavra
-    do autor, e falta fonte para cada caso.
+    amanhã. Uma quarta coluna na ficha, "prevenir": proposta da IA,
+    aceita (autor, 21/nov). Falta fonte para cada caso. Na energia, prevenir
+    é gastar menos (aparelho que consome menos) e cuidar da linha para ela
+    não cair; numa instituição em que não haja o que prevenir, a coluna
+    fica vazia (proposta da IA).
 
 - A regra do Atende: estudo de como os jogos fazem
   (`../estudo/servico-nos-jogos.md`, 21/nov), cinco sugestões para o autor.
