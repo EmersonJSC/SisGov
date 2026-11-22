@@ -91,6 +91,13 @@ e ver se cabem nela (autor, 21/nov).
 
 ## Em aberto
 
+- **Alerta (21/nov, o autor: "assim nós dois caímos no delírio").** As
+  fichas abaixo (seis partes do Atende e do Regula) foram feitas na
+  conversa, sem fonte, e descem ao andar de baixo antes da hora. Também
+  deixam de fora a verba e a força da máquina (decisão 004; o protótipo do
+  ciclo: a lei de gasto entrega só a parte que a força permite). Ficam como
+  rascunho a conferir, não como decisão.
+
 - A tabela das 37 foi montada pela IA; o autor aceitou o conjunto, mas
   ainda não conferiu linha por linha. Conferir um molde por vez, com o
   teste. **Atende conferido (autor, 21/nov):** as nove ficam. Justiça e
