@@ -125,3 +125,47 @@ não, e escrever agora seria adivinhar.
 5. **Só depois, a seção 3 (Mecânica)** do que o protótipo provou.
 6. **Limpeza:** os arquivos desatualizados do problema 8, e o diário de 19
    a 21/nov na voz do autor.
+
+## Segunda parte: o código junto (22/nov, a pedido do autor)
+
+O autor: "já temos coisa feita... isso tudo já é o mínimo, esse é o BO".
+A IA olhou o código por cima (tamanho, documentos do motor, testes), sem
+ler arquivo por arquivo.
+
+**O que existe e roda:** cerca de 40 mil linhas, 1.140 testes passando
+(22/nov), um turno inteiro (Congresso, leis, economia, contas, moradia,
+pops, grupos, governo, programas, eleição, mídia), o mercado com setores,
+preço do país e do mundo, ciclo e choque, emprego, salário, lucro, obras e
+fechamento (`src/motor/mercado/mercado.md`), a energia por capacidade contra
+demanda, a rede da saúde com vagas e fila, 513 leis, o mapa e o começo da
+partida. O último commit no código é de 17/nov.
+
+**O que isso muda na revisão:**
+- O foco do mínimo (mercado e empresas com as leis) está mais feito no
+  código do que no papel. O papel tem seis linhas; o código tem um mercado
+  com sete fatias aprovadas pelo autor em 02/nov.
+- O "nosso método" do serviço não é da cabeça: a energia do código (fatia 7)
+  já é capacidade contra demanda, os civis primeiro, a falta freando as
+  empresas. É o roteiro que o autor descreveu em 21/nov, desenhado por ele em
+  02/nov.
+- **A quebra é uma só, e é o centro:** `src/motor/efeitos/efeitos.md`. A
+  maior parte das leis soma pontos no índice (fraca 2, média 5, forte 10),
+  o que a decisão 002 tirou. As leis de rede (fisco, energia, saúde,
+  moradia, saneamento) já agem pelas peças. "Fomos emendando" são esses dois
+  sistemas vivendo juntos.
+
+**Conselho da IA:** não recomeçar e não escrever tudo no papel. O mínimo não é
+"tudo o que já foi desenhado"; é o que já roda, cortado pelo foco e posto em
+acordo com a 002.
+1. **Inventário, código contra fundação:** para cada bloco, o que existe, o
+   que está pela metade, o que falta e o que choca. Uma tabela.
+2. **O corte:** entra no mínimo o que existe e serve ao foco. O resto fica no
+   código, desligado, sem apagar (regra 8).
+3. **A quebra:** as leis do corte passam a agir só pelas peças. A que não
+   consegue sai do corte.
+4. **Jogar o que roda**, e o papel se escreve a partir do que foi testado
+   (regra 9).
+
+Isso pede uma decisão do autor: o código passa a entrar pela triagem, como
+o resto do acervo (regra 5), em vez de "o código atual não guia nada"
+(regra 6).
