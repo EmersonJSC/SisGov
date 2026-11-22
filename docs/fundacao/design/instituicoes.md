@@ -107,6 +107,12 @@ e ver se cabem nela (autor, 21/nov).
     é gastar menos (aparelho que consome menos) e cuidar da linha para ela
     não cair; numa instituição em que não haja o que prevenir, a coluna
     fica vazia (proposta da IA).
+  - o roteiro: todo Atende tem a mesma forma (o país gera quem precisa, a
+    instituição atende o que consegue, a sobra volta e mexe no país). Duas
+    perguntas entram na ficha: de onde vem quem precisa, e o que a sobra
+    faz no país (autor e IA, 21/nov). A ficha fica com seis partes: de onde
+    vem, quem precisa, o que atende, o que sobra, o que a sobra faz,
+    prevenir. Vai para a seção 2 (Dinâmica) na descida.
 
 - A regra do Atende: estudo de como os jogos fazem
   (`../estudo/servico-nos-jogos.md`, 21/nov), cinco sugestões para o autor.
