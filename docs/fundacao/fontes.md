@@ -25,6 +25,11 @@ Acesso em: 21 nov. 2026.
 ALESINA, Alberto; ROUBINI, Nouriel. Political cycles in OECD economies.
 Review of Economic Studies, [S. l.], v. 59, n. 4, p. 663-688, 1992.
 
+AUROCH DIGITAL. Democracy 4: Console Edition is out now. [S. l.], 5 jun.
+2024. Disponível em:
+https://www.aurochdigital.com/blog/2024/6/5/democracy-4-console-edition-is-out-now.
+Acesso em: 22 nov. 2026.
+
 AUTOR, David H.; DORN, David; HANSON, Gordon H. The China syndrome: local
 labor market effects of import competition in the United States. American
 Economic Review, [S. l.], v. 103, n. 6, p. 2121-2168, 2013.
@@ -32,6 +37,10 @@ Economic Review, [S. l.], v. 103, n. 6, p. 2121-2168, 2013.
 BAILEY, Michael A.; STREZHNEV, Anton; VOETEN, Erik. Estimating dynamic
 state preferences from United Nations voting data. Journal of Conflict
 Resolution, [S. l.], v. 61, n. 2, p. 430-456, 2017.
+
+BALATRO (video game). In: WIKIPEDIA: the free encyclopedia. [S. l.],
+[2025?]. Disponível em: https://en.wikipedia.org/wiki/Balatro_(video_game).
+Acesso em: 22 nov. 2026.
 
 BESLEY, Timothy; PERSSON, Torsten. The origins of state capacity: property
 rights, taxation, and politics. American Economic Review, Nashville, v. 99,
@@ -47,6 +56,9 @@ BRASIL. [Constituição (1988)]. Constituição da República Federativa do
 Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em:
 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso
 em: 19 nov. 2026.
+
+BROTATO. In: WIKIPEDIA: the free encyclopedia. [S. l.], [2025?]. Disponível
+em: https://en.wikipedia.com/wiki/Brotato. Acesso em: 22 nov. 2026.
 
 CALVO, Guillermo A. Capital flows and capital-market crises: the simple
 economics of sudden stops. Journal of Applied Economics, [S. l.], v. 1, n.
@@ -86,6 +98,10 @@ DELLAVIGNA, Stefano; KAPLAN, Ethan. The Fox News effect: media bias and
 voting. Quarterly Journal of Economics, [S. l.], v. 122, n. 3,
 p. 1187-1234, 2007.
 
+DEMOCRACY (video game). In: WIKIPEDIA: the free encyclopedia. [S. l.],
+[2024?]. Disponível em: https://wikipedia.com/wiki/Democracy_2. Acesso em:
+22 nov. 2026.
+
 DEMOCRACY 4: basic gameplay guide. Gameplay.tips, [2020?]. Disponível em:
 https://gameplay.tips/guides/8590-democracy-4.html. Acesso em: 20 nov. 2026.
 
@@ -112,6 +128,11 @@ EMOL. Casen 2017: pobreza cae y llega a un 8,6%, pero empeora la
 distribución del ingreso. Santiago, 21 ago. 2018. Disponível em:
 https://www.emol.com/noticias/Economia/2018/08/21/917723/Casen-2017-Pobreza-cae-y-llega-a-un-86-pero-empeora-la-distribucion-del-ingreso.html.
 Acesso em: 21 nov. 2026.
+
+ENGADGET. Balatro is an almost perfect mobile port. [S. l.], [2024?].
+Disponível em:
+https://www.engadget.com/gaming/balatro-is-an-almost-perfect-mobile-port-163050971.html.
+Acesso em: 22 nov. 2026.
 
 ENTMAN, Robert M. Framing: toward clarification of a fractured paradigm.
 Journal of Communication, [S. l.], v. 43, n. 4, p. 51-58, 1993.
@@ -156,6 +177,11 @@ GAME DEVELOPER. Revisiting the MDA framework. [S. l.], [2016?]. Disponível
 em: https://www.gamedeveloper.com/design/revisiting-the-mda-framework.
 Acesso em: 19 nov. 2026.
 
+GAMEDISCOVERCO. How's PC game engine usage changing? [S. l.], [2026?].
+Disponível em:
+https://newsletter.gamediscover.co/p/hows-pc-game-engine-usage-changing.
+Acesso em: 22 nov. 2026.
+
 GAMEPRESSURE. Crusader Kings 3: vassals. [S. l.], [2020?]. Disponível em:
 https://www.gamepressure.com/crusader-kings-3/vassals/z0f0fd. Acesso em:
 18 nov. 2026.
@@ -181,13 +207,39 @@ GAMEPRETTY. Democracy 4: basic gameplay guide. [S. l.], [2020?]. Disponível
 em: https://gamepretty.com/democracy-4-basic-gameplay-guide/. Acesso em:
 18 nov. 2026.
 
+GAMING TREND. Torpor Games announces Suzerain and Kingdom of Rizia DLC
+launch on Xbox and PlayStation. [S. l.], [2025?]. Disponível em:
+https://gamingtrend.com/news/topor-games-announces-suzerain-and-kingdom-of-rizia-dlc-launch-on-xbox-and-playstation.
+Acesso em: 22 nov. 2026.
+
+GDEVELOP FORUM. Nintendo switch? Fórum, [2021?]. Disponível em:
+https://forum.gdevelop.io/t/nintendo-switch/32316. Acesso em: 22 nov. 2026.
+
 GEDDES, Barbara. Politician's dilemma: building state capacity in Latin
 America. Berkeley: University of California Press, 1994.
+
+GEMATSU. Brotato coming to PS5, Xbox Series, PS4, and Xbox One on January
+30. [S. l.], jan. 2024. Disponível em:
+https://gematsu.com/2024/01/brotato-coming-to-ps5-xbox-series-ps4-and-xbox-one-on-january-30.
+Acesso em: 22 nov. 2026.
 
 GLOBAL NEWS. Trump administration rejects UN global goals for 2030. [S. l.],
 2025. Disponível em:
 https://globalnews.ca/news/11072215/trump-administration-rejects-un-global-goals-2030/.
 Acesso em: 20 nov. 2026.
+
+GODOT ENGINE. Console support in Godot. Godot Docs 4.5, [2025?]. Disponível
+em: https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html.
+Acesso em: 22 nov. 2026.
+
+GODOT ENGINE. Platform state in C# for Godot 4.2. [S. l.], 2023. Disponível
+em: https://godotengine.org/article/platform-state-in-csharp-for-godot-4-2/.
+Acesso em: 22 nov. 2026.
+
+GODOT FORUM. Creating a dynamic UI with GridContainer. Fórum, [2024?].
+Disponível em:
+https://forum.godotengine.org/t/creating-a-dynamic-ui-with-gridcontainer-example-gif-included/76691.
+Acesso em: 22 nov. 2026.
 
 GRINDLE, Merilee S. Jobs for the boys: patronage and the state in
 comparative perspective. Cambridge: Harvard University Press, 2012.
@@ -425,10 +477,25 @@ Paradox Interactive Forums, [2021c?]. Disponível em:
 https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-9-national-markets.1484917/.
 Acesso em: 18 nov. 2026.
 
+PARADOX INTERACTIVE. CK3 console dev diary #3: UI/UX and controls. [S. l.],
+[2022?]. Disponível em:
+https://www.paradoxinteractive.com/games/crusader-kings-iii/news/ck3-console-dev-diary-3-uiux-and-controls.
+Acesso em: 22 nov. 2026.
+
 PC GAMER. Democracy 3 hands on: losing elections with land mines in a
 complex politics sim. [S. l.], [2013?]. Disponível em:
 https://pcgamer.com/democracy-3-hands-on-losing-elections-with-land-mines-in-a-complex-politics-sim.
 Acesso em: 18 nov. 2026.
+
+PC GAMER. Slay the Spire 2 is one of the year's biggest hits, which is a
+good time to remember it abandoned Unity because of the dev fee debacle. [S.
+l.], [2026?]. Disponível em:
+https://www.pcgamer.com/games/roguelike/slay-the-spire-2-is-one-of-the-years-biggest-hits-which-is-a-good-time-to-remember-it-abandoned-unity-because-of-the-dev-fee-debacle-that-is-how-badly-you-f-d-up.
+Acesso em: 22 nov. 2026.
+
+PC GAMER. Terra Invicta review. [S. l.], [2022?]. Disponível em:
+https://www.pcgamer.com/games/strategy/terra-invicta-review. Acesso em: 22
+nov. 2026.
 
 PC GAMER. Victoria 3 designer on why communism is OP: "We just implemented
 the mechanics the way we understood them". [S. l.], [2022?]. Disponível em:
@@ -542,6 +609,15 @@ STEAM. Statecraft: Corrupted Democracy. Valve, [2024?]. Disponível em:
 https://store.steampowered.com/app/2838620/Statecraft_Corrupted_Democracy/.
 Acesso em: 18 nov. 2026.
 
+STEAMDB. Cookie Clicker: app info. [S. l.], [2026a?]. Disponível em:
+https://steamdb.info/app/1454400/info. Acesso em: 22 nov. 2026.
+
+STEAMDB. Technologies: Electron. [S. l.], [2026c?]. Disponível em:
+https://steamdb.info/tech/Container/Electron. Acesso em: 22 nov. 2026.
+
+STEAMDB. Technologies: NWJS. [S. l.], [2026b?]. Disponível em:
+https://steamdb.info/tech/SDK/NWJS. Acesso em: 22 nov. 2026.
+
 STERMAN, John D. Misperceptions of feedback in dynamic decision making.
 Organizational Behavior and Human Decision Processes, [S. l.], v. 43, n. 3,
 p. 301-335, 1989a.
@@ -564,6 +640,10 @@ SUGGESTIONS: political capital. Positech Games Forums, [2021?]. Disponível
 em: https://forums.positech.co.uk/t/suggestions-political-capital/16490.
 Acesso em: 20 nov. 2026.
 
+SUZERAIN (video game). In: WIKIPEDIA: the free encyclopedia. [S. l.],
+[2024?]. Disponível em: https://en.wikipedia.org/wiki/Suzerain_(video_game).
+Acesso em: 22 nov. 2026.
+
 SYLVESTER, Tynan. Designing games: a guide to engineering experiences.
 Sebastopol: O'Reilly, 2013b.
 
@@ -575,13 +655,33 @@ TAYLOR, John B. Discretion versus policy rules in practice.
 Carnegie-Rochester Conference Series on Public Policy, Amsterdam, v. 39, p.
 195-214, 1993.
 
+TERRA INVICTA. In: WIKIPEDIA: the free encyclopedia. [S. l.], [2026?].
+Disponível em: https://en.wikipedia.com/wiki/Terra_Invicta. Acesso em: 22
+nov. 2026.
+
 THE FUNDAMENTALLY broken economics of Victoria 3. Paradox Interactive
 Forums, [2024?]. Fórum de jogadores, não fonte oficial. Disponível em:
 https://admin-forum.paradoxplaza.com/forum/threads/the-fundamentally-broken-economics-of-victoria-3.1733170/.
 Acesso em: 19 nov. 2026.
 
+THE SIXTH AXIS. Crusader Kings 3 console review. [S. l.], 29 mar. 2022.
+Disponível em:
+https://thesixthaxis.com/2022/03/29/crusader-kings-3-console-review. Acesso
+em: 22 nov. 2026.
+
 TSEBELIS, George. Veto players: how political institutions work.
 Princeton: Princeton University Press, 2002.
+
+UNITY TECHNOLOGIES. Unity is canceling the Runtime Fee. [S. l.], 12 set.
+2024. Disponível em:
+https://unity.com/blog/unity-is-canceling-the-runtime-fee. Acesso em: 22
+nov. 2026.
+
+UNITY TECHNOLOGIES. Unity Pro. [S. l.], [2025?]. Disponível em:
+https://unity.com/en/products/unity-pro. Acesso em: 22 nov. 2026.
+
+W4 GAMES. W4 Consoles. [S. l.], [2026?]. Disponível em:
+https://w4games.com/w4consoles. Acesso em: 22 nov. 2026.
 
 WALK, Wolfgang; GÖRLICH, Daniel; BARRETT, Mark. Design, Dynamics,
 Experience (DDE): an advancement of the MDA framework for game design. In:
