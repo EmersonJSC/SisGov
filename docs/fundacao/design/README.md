@@ -63,7 +63,7 @@ ideia geral estiverem escritas e estudadas (autor, 20/nov).
   no mínimo
 - [ ] Estudos atrasados do grau de cima: sociedade (feito, 21/nov), ciclo e
   crise da economia (feito e aceito, 21/nov), ponto doce das leis (feito,
-  21/nov, `../estudo/ponto-doce.md`; sugestões para o autor)
+  21/nov, `../estudo/ponto-doce.md`; a ideia aceita, as sugestões descem)
 - [ ] Instituições (`instituicoes.md`): quatro moldes aceitos; o molde é da lei (21/nov); a Saúde
   primeiro, em `saude.md`
 - [ ] Conferir a ideia geral (visão e esta lista) contra todos os blocos

@@ -113,6 +113,13 @@ e ver se cabem nela (autor, 21/nov).
     faz no país (autor e IA, 21/nov). A ficha fica com seis partes: de onde
     vem, quem precisa, o que atende, o que sobra, o que a sobra faz,
     prevenir. Vai para a seção 2 (Dinâmica) na descida.
+- **A ficha do Regula ou cobra passou no teste** (impostos, trabalho, meio
+  ambiente; autor, 21/nov). Seis partes: a regra, em quem cai e o custo, o
+  que o país ganha, quem fiscaliza, quem foge e como, o que a fuga faz no
+  país. O ponto doce mora entre a regra e a fuga
+  (`../estudo/ponto-doce.md`). "Quem fiscaliza" ainda não tem fonte. A ficha
+  serve também de teste de lei bem feita: lei que não preenche a ficha do
+  seu molde não mexe em nada.
 
 - A regra do Atende: estudo de como os jogos fazem
   (`../estudo/servico-nos-jogos.md`, 21/nov), cinco sugestões para o autor.

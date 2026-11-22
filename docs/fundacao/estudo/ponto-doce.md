@@ -106,6 +106,10 @@ citados no GDD antigo.
 
 ## O que isso sugere (para o autor decidir)
 
+**O autor (21/nov):** a ideia entra no andar de cima: apertar a regra até um
+ponto funciona; passar do ponto faz a fuga crescer. As sugestões abaixo,
+como regra, ficam para a descida.
+
 1. **O ponto doce existe e anda com o mundo.** No mínimo, três formas tiradas
    da pesquisa (a forma, não o número): o imposto com pico por país, o
    salário mínimo medido pelo salário do meio, o juro pela inflação
