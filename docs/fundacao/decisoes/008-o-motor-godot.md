@@ -60,3 +60,8 @@ precisar funcionar sem o passar o mouse (`../estudo/ferramentas.md`, item 4).
 ## Fontes
 `../estudo/ferramentas.md`; GODOT ENGINE ([2025?]); GODOT ENGINE (2023);
 W4 GAMES ([2026?]); UNITY TECHNOLOGIES ([2025?]).
+
+Nota (22/nov, mesmo dia): o projeto `sis-gov/` ganhou repositório git
+próprio, separado do repositório da documentação (autor). O renderizador
+passou para o de Compatibilidade, que a documentação do Godot indica para
+jogo 2D e aparelho fraco (GODOT ENGINE, [2026?]); rodou na máquina do autor.

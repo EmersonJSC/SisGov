@@ -232,6 +232,10 @@ GODOT ENGINE. Console support in Godot. Godot Docs 4.5, [2025?]. Disponível
 em: https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html.
 Acesso em: 22 nov. 2026.
 
+GODOT ENGINE. Overview of renderers. Godot Docs 4.6, [2026?]. Disponível em:
+https://docs.godotengine.org/en/4.6/tutorials/rendering/renderers.html.
+Acesso em: 22 nov. 2026.
+
 GODOT ENGINE. Platform state in C# for Godot 4.2. [S. l.], 2023. Disponível
 em: https://godotengine.org/article/platform-state-in-csharp-for-godot-4-2/.
 Acesso em: 22 nov. 2026.

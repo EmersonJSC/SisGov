@@ -26,3 +26,6 @@ canal/
 
 # backups locais (pesado)
 arquivo/
+
+# o jogo em Godot tem repositório próprio
+sis-gov/
