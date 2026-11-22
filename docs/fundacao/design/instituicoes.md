@@ -69,7 +69,8 @@ Três casos (21/nov):
 - **Terra:** a regra de quem é dono (obrigar a fazenda parada a produzir) é
   Regula. Comprar terra e dar lotes fica para a próxima fase (autor).
 - **Energia:** usinas, linhas e o apagão quando falta são Atende; o preço da
-  conta de luz é uma lei Regula. Proposta da IA.
+  conta de luz é uma lei Regula. Proposta da IA, aceita na conferência do
+  Atende (autor, 21/nov).
 
 ## De onde vem
 
@@ -92,7 +93,17 @@ e ver se cabem nela (autor, 21/nov).
 
 - A tabela das 37 foi montada pela IA; o autor aceitou o conjunto, mas
   ainda não conferiu linha por linha. Conferir um molde por vez, com o
-  teste.
+  teste. **Atende conferido (autor, 21/nov):** as nove ficam. Justiça e
+  prisões é uma instituição só, com duas filas (processos e prisão): não
+  compensa separar. A defesa civil não age só no desastre: ela também
+  reduz o dano antes, deixando as casas mais duráveis (autor).
+- Para o andar de baixo (achados da conferência do Atende, 21/nov):
+  - o que atende pode se gastar a cada turno (consulta, energia) ou ficar
+    por anos (casa, vaga na escola, vaga na prisão);
+  - prevenir: a polícia que diminui o crime, a defesa civil que diminui o
+    dano, a saúde que cuida cedo. A instituição mexe em quem vai precisar
+    amanhã. Proposta da IA: uma quarta coluna na ficha. Falta a palavra
+    do autor, e falta fonte para cada caso.
 
 - A regra do Atende: estudo de como os jogos fazem
   (`../estudo/servico-nos-jogos.md`, 21/nov), cinco sugestões para o autor.
