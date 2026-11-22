@@ -83,7 +83,16 @@ Três casos (21/nov):
 - Decisões: 002 (a lei mexe nas peças) e 004 (a máquina com tamanho e
   força).
 
+## O teste
+
+Toda regra geral passa por um teste: pegar três instituições bem diferentes
+e ver se cabem nela (autor, 21/nov).
+
 ## Em aberto
+
+- A tabela das 37 foi montada pela IA; o autor aceitou o conjunto, mas
+  ainda não conferiu linha por linha. Conferir um molde por vez, com o
+  teste.
 
 - A regra do Atende: estudo de como os jogos fazem
   (`../estudo/servico-nos-jogos.md`, 21/nov), cinco sugestões para o autor.
