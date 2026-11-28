@@ -1,6 +1,8 @@
 # Onde parei
 
-**22/nov/2026: o trabalho mudou para `sis-gov/`** (jogo em Godot, decisão 008). Retomar por `sis-gov/RETOMAR.md`. Este repositório é o acervo; o texto abaixo é histórico.
+**22/nov/2026: o trabalho mudou para `sis-gov/`** (jogo em Godot, decisão 008). Este repositório é o acervo; o texto abaixo é histórico.
+
+**28/nov/2026: retomar por `sis-gov/progresso.md`** (a entrada do topo), e não por um RETOMAR: o `sis-gov` usa o `progresso.md` no lugar dele. O ciclo 1 do jogo fechou: motor, conteúdo e telas prontos, 44 testes, 0 falhas; dá para jogar com F5. Depois do ciclo, a pedido do autor, as leis que não valem saíram do mapa e ficam numa lista na conversa do ministro. O `sis-gov` ganhou repositório próprio e privado no GitHub (`EmersonJSC/sis-gov`), com o código e os documentos enviados. **Próximo:** o autor joga uns 10 turnos depois da posse e conta o que ficou estranho; o relato, `sis-gov/testes/DUVIDAS.md` e os achados em `sis-gov/docs/tecnico/achados-ciclo-1.md` abrem o ciclo 2.
 
 Reescrito do zero a cada rodada; o anterior vai para o topo de
 [docs/historico/retomar.md](docs/historico/retomar.md) (não abrir sem precisar).
